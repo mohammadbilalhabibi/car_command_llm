@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should the car do?</title>
+<style>
+  :root { color-scheme: light; --ink: #16202b; --soft: #5b6875; --line: #d9e0e7; --blue: #1f6fcc; --back: #f4f6f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--back); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; color: var(--soft); }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 28px 20px; margin: 16px 0; }
+  #text { font-size: 24px; line-height: 1.35; color: var(--ink); min-height: 66px; margin: 0; text-align: center; }
+  .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  button { font: inherit; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); padding: 12px 8px;
+           cursor: pointer; }
+  button:hover { border-color: var(--blue); }
+  button b { display: block; }
+  button small { color: var(--soft); }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--blue); }
+  .row { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-top: 14px; }
+  .main { background: var(--blue); color: #fff; border-color: var(--blue); padding: 10px 16px; }
+  details { margin-top: 20px; color: var(--soft); }
+  @media (max-width: 480px) { .choices { grid-template-columns: 1fr; } #text { font-size: 20px; } }
+</style>
+<main>
+  <h1>What should the car do?</h1>
+  <p>A driver says a sentence. Choose what a good car would do. You can stop at any time and save; your answers stay in this
+    browser.</p>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="card"><p id="text"></p></div>
+  <div class="choices">
+    <button data-kind="act"><b>1 · Do it</b><small>clear, and the car has it</small></button>
+    <button data-kind="ask"><b>2 · Ask</b><small>something is missing</small></button>
+    <button data-kind="decline"><b>3 · Do nothing</b><small>not possible or not a command</small></button>
+  </div>
+  <div class="row"><button id="back">Back</button><span id="count"></span><button id="save" class="main">Save answers</button></div>
+  <details><summary>What the car can do</summary><ul><!--FUNCTIONS--></ul></details>
+</main>
+<script>
+const items = /*SENTENCES*/[];
+const answers = JSON.parse(localStorage.getItem("t5") || "{}");
+const $ = id => document.getElementById(id);
+let at = items.findIndex(item => !answers[item.id]);
+if (at < 0) at = items.length;
+function show() {
+  const done = Object.keys(answers).length;
+  $("text").textContent = at < items.length ? items[at].text : "That was the last sentence. Thank you! Please save the answers.";
+  $("count").textContent = `${done} of ${items.length}`;
+  $("bar").style.width = `${100 * done / items.length}%`;
+}
+function choose(kind) {
+  if (at >= items.length) return;
+  answers[items[at].id] = kind;
+  localStorage.setItem("t5", JSON.stringify(answers));
+  at += 1;
+  show();
+}
+document.querySelectorAll("[data-kind]").forEach(b => b.addEventListener("click", () => choose(b.dataset.kind)));
+document.addEventListener("keydown", e => { const kind = { 1: "act", 2: "ask", 3: "decline" }[e.key]; if (kind) choose(kind); });
+$("back").addEventListener("click", () => { at = Math.max(0, at - 1); show(); });
+$("save").addEventListener("click", () => {
+  const lines = ["id,decision", ...items.filter(i => answers[i.id]).map(i => `${i.id},${answers[i.id]}`)];
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = "t5_check.csv";
+  link.click();
+});
+show();
+</script>
+</html>

@@ -1,0 +1,7 @@
+text,language,decision,function,arguments
+Mach bitte das Fenster auf der Fahrerseite einen Spalt auf,de,act,set_window,change=ajar; zone=driver
+Stell die Sitzheizung hinten auf Stufe eins,de,act,set_seat_heating,value=1; zone=rear
+Ruf bitte an,de,ask,call_contact,
+Gestern war die Heizung kaputt,de,decline,,
+Take me to the nearest hospital,en,act,navigate,destination=nearest hospital
+Fold in the mirrors,en,decline,,

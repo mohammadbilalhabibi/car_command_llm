@@ -1,0 +1,1576 @@
+{
+ "tests": {
+  "written at": "2026-12-26 14:47",
+  "sha256": {
+   "t1": "d2350af56019baa6e61a4e2dd1ac647cc7b27cc98d2c8049ca2ef5fbb411fc90",
+   "t1b": "e37549e9a710e7f67918c9f0782d4f98a7a716c8eabef0ac6abe7c21434f3545",
+   "t2": "7ac87fa1ee9d1d880820e45ba553f68c5eb62393dbb4374b1dae53f8b3844730",
+   "t2b": "d8dc565948ed0e8e11f6ce432e5dcc26957d4fcf97e95297ab2763566e147838",
+   "t3": "3f72574dd813557c785c96c5f3638404a62f618fa93ca58a8311c870391b393b",
+   "t3b": "41ac3ffc4122c6eab8eb0dc109f8bd5f9f1e1b974843ff2cb42f797134f7dd6a",
+   "t4": "e94824b59027b6bc6fe36e1e27ec4f304ecfb67595150e3f4681be3740b1ed98",
+   "t5": "9119583b3e71dddf5e1a3d7a261e3d3595694ef856384e153ca2d2f554bc2ec5"
+  }
+ },
+ "code": {
+  "collect.py": "ea76c6b2e64b67e83b223f6a01b20535b62cc36fe524bdb71d615ee8f1671ca7",
+  "llama.py": "e8a04526a2177cc1a8d619c526430be5d45274ef7b8dd6dfd0e6537ece10423f",
+  "embed.py": "e66b086d3bfb57968414695fdf318c48231f0b0f76ca1840a9e892475ae22792",
+  "prompts.py": "9b3549149e85ef0b5596271a896f68231dfe79788cd3b35f6288c5370afaab13",
+  "functions.py": "da311aadd3a0e0f51d605bbc30b5c9c4dbc2ac01e307ff00176ec599518d3478",
+  "decision.py": "750fb7972920cd395585d0bfea68e51c3a2134813f9b6b282460642b4599d370",
+  "text.py": "23aab01863e1877064cc73a6cdd75f232301ec9d99feb807e650ea238057c257",
+  "rules.py": "1e3ae3481d7a7aa5c550b6f7de1b019f8b2511cccfa1c7d49d12d196f9a653ca",
+  "rules.txt": "1645aa2471477270dd7a34610ebb550286daed0cf22c4e22b699d8459ab2faaf",
+  "validator.py": "dbc0d2b7d3d53f6fbd3641f39c0b79224eaaaaaa08bfd7c42ac7d5c2a4b6126b",
+  "car.py": "a9468f6daf744b0fbb369d1120ec7a1330a3e69844199f8157380d7aa5481615",
+  "metrics.py": "c757692724447f19ce6dd3e7ab39a802efaa17b7f0f824704012d9b20852b9f4",
+  "data/example.py": "e51579d1a763e05c030b4885b7cc459fe45cfabe98ca98647f6fb0d8c356aa0c",
+  "data/frozen.py": "b9f3a7658cd03ebe31896f0d468416035f48cec8c09d16f3d1fec15322bf8054"
+ },
+ "systems": {
+  "rules": {
+   "written at": "2026-12-26 14:47",
+   "made with": "eaf7b246e7251bbfe88a9b61a019529c78f6ff7fdfca5d1a579c74e9aa4fd94d",
+   "confidence": null,
+   "threshold": 0.0,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.8246,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.1145,
+     "wrong action": 0.0542,
+     "coverage": 0.881,
+     "right action": 0.8269,
+     "right reply": 0.822,
+     "right words": 0.4224,
+     "right actions with words": 277,
+     "unwanted actions per 100 sentences": 8.1622,
+     "false action, 95 %": [
+      0.0913,
+      0.1398
+     ],
+     "wrong action, 95 %": [
+      0.0387,
+      0.0696
+     ],
+     "right action, 95 %": [
+      0.8006,
+      0.8531
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.1145,
+     "wrong action": 0.0542,
+     "coverage": 0.881,
+     "right action": 0.8269,
+     "right reply": 0.822,
+     "right words": 0.4224,
+     "right actions with words": 277,
+     "unwanted actions per 100 sentences": 8.1622,
+     "false action, 95 %": [
+      0.0913,
+      0.1398
+     ],
+     "wrong action, 95 %": [
+      0.0387,
+      0.0696
+     ],
+     "right action, 95 %": [
+      0.8006,
+      0.8531
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.094,
+     "wrong action": 0.098,
+     "coverage": 0.809,
+     "right action": 0.7111,
+     "right reply": 0.8826,
+     "right words": 0.4126,
+     "right actions with words": 206,
+     "unwanted actions per 100 sentences": 9.5573,
+     "false action, 95 %": [
+      0.0671,
+      0.1258
+     ],
+     "wrong action, 95 %": [
+      0.0653,
+      0.1357
+     ],
+     "right action, 95 %": [
+      0.6558,
+      0.7638
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.094,
+     "wrong action": 0.098,
+     "coverage": 0.809,
+     "right action": 0.7111,
+     "right reply": 0.8826,
+     "right words": 0.4126,
+     "right actions with words": 206,
+     "unwanted actions per 100 sentences": 9.5573,
+     "false action, 95 %": [
+      0.0671,
+      0.1258
+     ],
+     "wrong action, 95 %": [
+      0.0653,
+      0.1357
+     ],
+     "right action, 95 %": [
+      0.6558,
+      0.7638
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {},
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 1,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 0,
+     "right actions stopped": 0
+    },
+    "other_place": {
+     "mistakes stopped": 0,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "embed": {
+   "written at": "2026-12-26 14:47",
+   "made with": "1c438ede5a13eb6b603cbe3db7a235b5a7e9de1148b5ca39a2daccee6bfaac1c",
+   "confidence": "choice",
+   "threshold": 0.71747,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.8073,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0671,
+     "wrong action": 0.0474,
+     "coverage": 0.8443,
+     "right action": 0.7969,
+     "right reply": 0.8971,
+     "right words": 0.4059,
+     "right actions with words": 303,
+     "unwanted actions per 100 sentences": 5.6345,
+     "false action, 95 %": [
+      0.0498,
+      0.0853
+     ],
+     "wrong action, 95 %": [
+      0.0342,
+      0.0617
+     ],
+     "right action, 95 %": [
+      0.7707,
+      0.8235
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0347,
+     "wrong action": 0.0338,
+     "coverage": 0.764,
+     "right action": 0.7302,
+     "right reply": 0.8994,
+     "right words": 0.3986,
+     "right actions with words": 281,
+     "unwanted actions per 100 sentences": 3.4229,
+     "false action, 95 %": [
+      0.0221,
+      0.0486
+     ],
+     "wrong action, 95 %": [
+      0.0218,
+      0.0459
+     ],
+     "right action, 95 %": [
+      0.7025,
+      0.7583
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0403,
+     "wrong action": 0.0452,
+     "coverage": 0.8819,
+     "right action": 0.8367,
+     "right reply": 0.9446,
+     "right words": 0.4239,
+     "right actions with words": 243,
+     "unwanted actions per 100 sentences": 4.2254,
+     "false action, 95 %": [
+      0.0235,
+      0.0587
+     ],
+     "wrong action, 95 %": [
+      0.0226,
+      0.0729
+     ],
+     "right action, 95 %": [
+      0.7889,
+      0.8819
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0185,
+     "wrong action": 0.0352,
+     "coverage": 0.809,
+     "right action": 0.7739,
+     "right reply": 0.9463,
+     "right words": 0.4185,
+     "right actions with words": 227,
+     "unwanted actions per 100 sentences": 2.5151,
+     "false action, 95 %": [
+      0.0083,
+      0.0319
+     ],
+     "wrong action, 95 %": [
+      0.0151,
+      0.0603
+     ],
+     "right action, 95 %": [
+      0.7236,
+      0.8192
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "choice": 2.52
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 0,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 0,
+     "right actions stopped": 0
+    },
+    "other_place": {
+     "mistakes stopped": 0,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "granite-350m": {
+   "written at": "2026-12-26 14:47",
+   "made with": "7a7d00a498077e9b4a6a4e883baf5dced6226f3474f96c3d1dd5d19c4e61bdbc",
+   "confidence": "all",
+   "threshold": 0.0,
+   "development sentences": 300,
+   "written by people": 150,
+   "coverage of the rules on sentences by people": 0.8929,
+   "reaches this coverage": false,
+   "right answers": 0.1967,
+   "dev": {
+    "always": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.1812,
+     "wrong action": 0.106,
+     "coverage": 0.3113,
+     "right action": 0.2053,
+     "right reply": 0.1879,
+     "right words": 0.6087,
+     "right actions with words": 23,
+     "unwanted actions per 100 sentences": 14.3333,
+     "false action, 95 %": [
+      0.1135,
+      0.2532
+     ],
+     "wrong action, 95 %": [
+      0.0588,
+      0.1569
+     ],
+     "right action, 95 %": [
+      0.137,
+      0.275
+     ]
+    },
+    "threshold": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.1812,
+     "wrong action": 0.106,
+     "coverage": 0.3113,
+     "right action": 0.2053,
+     "right reply": 0.1879,
+     "right words": 0.6087,
+     "right actions with words": 23,
+     "unwanted actions per 100 sentences": 14.3333,
+     "false action, 95 %": [
+      0.1135,
+      0.2532
+     ],
+     "wrong action, 95 %": [
+      0.0588,
+      0.1569
+     ],
+     "right action, 95 %": [
+      0.137,
+      0.275
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.2128,
+     "wrong action": 0.0357,
+     "coverage": 0.4107,
+     "right action": 0.375,
+     "right reply": 0.1383,
+     "right words": 0.6,
+     "right actions with words": 20,
+     "unwanted actions per 100 sentences": 14.6667,
+     "false action, 95 %": [
+      0.1277,
+      0.3085
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1234
+     ],
+     "right action, 95 %": [
+      0.2321,
+      0.5179
+     ]
+    },
+    "threshold": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.2128,
+     "wrong action": 0.0357,
+     "coverage": 0.4107,
+     "right action": 0.375,
+     "right reply": 0.1383,
+     "right words": 0.6,
+     "right actions with words": 20,
+     "unwanted actions per 100 sentences": 14.6667,
+     "false action, 95 %": [
+      0.1277,
+      0.3085
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1234
+     ],
+     "right action, 95 %": [
+      0.2321,
+      0.5179
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 14.67,
+    "least": 14.67,
+    "choice": 14.67
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 8,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 115,
+     "right actions stopped": 0
+    },
+    "other_place": {
+     "mistakes stopped": 17,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "granite-1b": {
+   "written at": "2026-12-26 14:47",
+   "made with": "93c4531c8e3d0824f5e52a6ae3d147ad6a86e230d6dee86b75904951eff74790",
+   "confidence": "all",
+   "threshold": 0.0,
+   "development sentences": 300,
+   "written by people": 150,
+   "coverage of the rules on sentences by people": 0.8929,
+   "reaches this coverage": false,
+   "right answers": 0.4933,
+   "dev": {
+    "always": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.1879,
+     "wrong action": 0.1325,
+     "coverage": 0.4967,
+     "right action": 0.3642,
+     "right reply": 0.6242,
+     "right words": 0.7083,
+     "right actions with words": 24,
+     "unwanted actions per 100 sentences": 16.0,
+     "false action, 95 %": [
+      0.1208,
+      0.2568
+     ],
+     "wrong action, 95 %": [
+      0.0812,
+      0.1905
+     ],
+     "right action, 95 %": [
+      0.2817,
+      0.4474
+     ]
+    },
+    "threshold": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.1879,
+     "wrong action": 0.1325,
+     "coverage": 0.4967,
+     "right action": 0.3642,
+     "right reply": 0.6242,
+     "right words": 0.7083,
+     "right actions with words": 24,
+     "unwanted actions per 100 sentences": 16.0,
+     "false action, 95 %": [
+      0.1208,
+      0.2568
+     ],
+     "wrong action, 95 %": [
+      0.0812,
+      0.1905
+     ],
+     "right action, 95 %": [
+      0.2817,
+      0.4474
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.1596,
+     "wrong action": 0.0536,
+     "coverage": 0.4107,
+     "right action": 0.3571,
+     "right reply": 0.6489,
+     "right words": 0.6111,
+     "right actions with words": 18,
+     "unwanted actions per 100 sentences": 12.0,
+     "false action, 95 %": [
+      0.0851,
+      0.2553
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1429
+     ],
+     "right action, 95 %": [
+      0.2143,
+      0.5
+     ]
+    },
+    "threshold": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.1596,
+     "wrong action": 0.0536,
+     "coverage": 0.4107,
+     "right action": 0.3571,
+     "right reply": 0.6489,
+     "right words": 0.6111,
+     "right actions with words": 18,
+     "unwanted actions per 100 sentences": 12.0,
+     "false action, 95 %": [
+      0.0851,
+      0.2553
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1429
+     ],
+     "right action, 95 %": [
+      0.2143,
+      0.5
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 12.0,
+    "least": 12.0,
+    "choice": 12.0
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 4,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 46,
+     "right actions stopped": 3
+    },
+    "other_place": {
+     "mistakes stopped": 9,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "granite-350m without examples": {
+   "written at": "2026-12-26 14:47",
+   "made with": "5d884543aea9c2cec0fa99e34f85eb7386bed467d2e7c9e444f33eefa4437880",
+   "confidence": "all",
+   "threshold": 0.0,
+   "development sentences": 300,
+   "written by people": 150,
+   "coverage of the rules on sentences by people": 0.8929,
+   "reaches this coverage": false,
+   "right answers": 0.2433,
+   "dev": {
+    "always": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.2282,
+     "wrong action": 0.0728,
+     "coverage": 0.3046,
+     "right action": 0.2318,
+     "right reply": 0.255,
+     "right words": 0.4231,
+     "right actions with words": 26,
+     "unwanted actions per 100 sentences": 15.0,
+     "false action, 95 %": [
+      0.1575,
+      0.3057
+     ],
+     "wrong action, 95 %": [
+      0.0327,
+      0.1173
+     ],
+     "right action, 95 %": [
+      0.1575,
+      0.3077
+     ]
+    },
+    "threshold": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.2282,
+     "wrong action": 0.0728,
+     "coverage": 0.3046,
+     "right action": 0.2318,
+     "right reply": 0.255,
+     "right words": 0.4231,
+     "right actions with words": 26,
+     "unwanted actions per 100 sentences": 15.0,
+     "false action, 95 %": [
+      0.1575,
+      0.3057
+     ],
+     "wrong action, 95 %": [
+      0.0327,
+      0.1173
+     ],
+     "right action, 95 %": [
+      0.1575,
+      0.3077
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.2553,
+     "wrong action": 0.0179,
+     "coverage": 0.3571,
+     "right action": 0.3393,
+     "right reply": 0.2447,
+     "right words": 0.5,
+     "right actions with words": 18,
+     "unwanted actions per 100 sentences": 16.6667,
+     "false action, 95 %": [
+      0.1596,
+      0.3617
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1234
+     ],
+     "right action, 95 %": [
+      0.1964,
+      0.4821
+     ]
+    },
+    "threshold": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.2553,
+     "wrong action": 0.0179,
+     "coverage": 0.3571,
+     "right action": 0.3393,
+     "right reply": 0.2447,
+     "right words": 0.5,
+     "right actions with words": 18,
+     "unwanted actions per 100 sentences": 16.6667,
+     "false action, 95 %": [
+      0.1596,
+      0.3617
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1234
+     ],
+     "right action, 95 %": [
+      0.1964,
+      0.4821
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 16.67,
+    "least": 16.67,
+    "choice": 16.67
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 14,
+     "right actions stopped": 3
+    },
+    "not_said": {
+     "mistakes stopped": 103,
+     "right actions stopped": 2
+    },
+    "other_place": {
+     "mistakes stopped": 3,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "granite-1b without examples": {
+   "written at": "2026-12-26 14:47",
+   "made with": "026facf9b92f60a53eadbb9f63308b7999a70884d28039801adc3c4fbf470e79",
+   "confidence": "all",
+   "threshold": 0.0,
+   "development sentences": 300,
+   "written by people": 150,
+   "coverage of the rules on sentences by people": 0.8929,
+   "reaches this coverage": false,
+   "right answers": 0.3467,
+   "dev": {
+    "always": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.3624,
+     "wrong action": 0.0662,
+     "coverage": 0.457,
+     "right action": 0.3907,
+     "right reply": 0.302,
+     "right words": 0.6667,
+     "right actions with words": 27,
+     "unwanted actions per 100 sentences": 21.3333,
+     "false action, 95 %": [
+      0.2739,
+      0.4521
+     ],
+     "wrong action, 95 %": [
+      0.0314,
+      0.1081
+     ],
+     "right action, 95 %": [
+      0.3061,
+      0.4722
+     ]
+    },
+    "threshold": {
+     "sentences": 300,
+     "commands": 151,
+     "false action": 0.3624,
+     "wrong action": 0.0662,
+     "coverage": 0.457,
+     "right action": 0.3907,
+     "right reply": 0.302,
+     "right words": 0.6667,
+     "right actions with words": 27,
+     "unwanted actions per 100 sentences": 21.3333,
+     "false action, 95 %": [
+      0.2739,
+      0.4521
+     ],
+     "wrong action, 95 %": [
+      0.0314,
+      0.1081
+     ],
+     "right action, 95 %": [
+      0.3061,
+      0.4722
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.3511,
+     "wrong action": 0.0179,
+     "coverage": 0.4107,
+     "right action": 0.3929,
+     "right reply": 0.234,
+     "right words": 0.5714,
+     "right actions with words": 21,
+     "unwanted actions per 100 sentences": 22.6667,
+     "false action, 95 %": [
+      0.234,
+      0.4681
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1234
+     ],
+     "right action, 95 %": [
+      0.25,
+      0.5357
+     ]
+    },
+    "threshold": {
+     "sentences": 150,
+     "commands": 56,
+     "false action": 0.3511,
+     "wrong action": 0.0179,
+     "coverage": 0.4107,
+     "right action": 0.3929,
+     "right reply": 0.234,
+     "right words": 0.5714,
+     "right actions with words": 21,
+     "unwanted actions per 100 sentences": 22.6667,
+     "false action, 95 %": [
+      0.234,
+      0.4681
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.1234
+     ],
+     "right action, 95 %": [
+      0.25,
+      0.5357
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 22.67,
+    "least": 22.67,
+    "choice": 22.67
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 5,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 92,
+     "right actions stopped": 3
+    },
+    "other_place": {
+     "mistakes stopped": 5,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "tuned-f16": {
+   "written at": "2026-12-26 14:47",
+   "made with": "73217d0b0b619edd33f59a52bc41cc7df5f5931bf39cbbce728942fd2ff19a5e",
+   "confidence": "choice",
+   "threshold": 0.94649,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.7878,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0532,
+     "wrong action": 0.0754,
+     "coverage": 0.8578,
+     "right action": 0.7824,
+     "right reply": 0.926,
+     "right words": 0.8147,
+     "right actions with words": 313,
+     "unwanted actions per 100 sentences": 6.5298,
+     "false action, 95 %": [
+      0.0381,
+      0.0692
+     ],
+     "wrong action, 95 %": [
+      0.0587,
+      0.0929
+     ],
+     "right action, 95 %": [
+      0.7553,
+      0.8088
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0035,
+     "wrong action": 0.028,
+     "coverage": 0.6934,
+     "right action": 0.6654,
+     "right reply": 0.9341,
+     "right words": 0.8462,
+     "right actions with words": 260,
+     "unwanted actions per 100 sentences": 1.6851,
+     "false action, 95 %": [
+      0.0,
+      0.0081
+     ],
+     "wrong action, 95 %": [
+      0.0183,
+      0.0393
+     ],
+     "right action, 95 %": [
+      0.6334,
+      0.6964
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0252,
+     "wrong action": 0.0377,
+     "coverage": 0.9548,
+     "right action": 0.9171,
+     "right reply": 0.9748,
+     "right words": 0.7718,
+     "right actions with words": 241,
+     "unwanted actions per 100 sentences": 3.0181,
+     "false action, 95 %": [
+      0.0117,
+      0.0403
+     ],
+     "wrong action, 95 %": [
+      0.0176,
+      0.0628
+     ],
+     "right action, 95 %": [
+      0.8819,
+      0.9472
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0,
+     "wrong action": 0.0126,
+     "coverage": 0.809,
+     "right action": 0.7965,
+     "right reply": 0.9748,
+     "right words": 0.8079,
+     "right actions with words": 203,
+     "unwanted actions per 100 sentences": 0.503,
+     "false action, 95 %": [
+      0.0,
+      0.0123
+     ],
+     "wrong action, 95 %": [
+      0.0025,
+      0.0251
+     ],
+     "right action, 95 %": [
+      0.7487,
+      0.8442
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 1.61,
+    "least": 1.81,
+    "choice": 0.5
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 3,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 8,
+     "right actions stopped": 1
+    },
+    "other_place": {
+     "mistakes stopped": 89,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "tuned-q8": {
+   "written at": "2026-12-26 14:47",
+   "made with": "07f48ae39768f632db1ad230f74797cbda3dbe985ad4e5850f4677ea7e53c203",
+   "confidence": "choice",
+   "threshold": 0.93943,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.7904,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0509,
+     "wrong action": 0.0735,
+     "coverage": 0.854,
+     "right action": 0.7805,
+     "right reply": 0.9283,
+     "right words": 0.8077,
+     "right actions with words": 312,
+     "unwanted actions per 100 sentences": 6.3191,
+     "false action, 95 %": [
+      0.0362,
+      0.0667
+     ],
+     "wrong action, 95 %": [
+      0.0571,
+      0.091
+     ],
+     "right action, 95 %": [
+      0.7544,
+      0.8066
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0035,
+     "wrong action": 0.029,
+     "coverage": 0.6963,
+     "right action": 0.6673,
+     "right reply": 0.9376,
+     "right words": 0.8359,
+     "right actions with words": 262,
+     "unwanted actions per 100 sentences": 1.7378,
+     "false action, 95 %": [
+      0.0,
+      0.0081
+     ],
+     "wrong action, 95 %": [
+      0.0191,
+      0.0403
+     ],
+     "right action, 95 %": [
+      0.635,
+      0.698
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0235,
+     "wrong action": 0.0352,
+     "coverage": 0.9497,
+     "right action": 0.9146,
+     "right reply": 0.9765,
+     "right words": 0.7676,
+     "right actions with words": 241,
+     "unwanted actions per 100 sentences": 2.8169,
+     "false action, 95 %": [
+      0.0101,
+      0.0386
+     ],
+     "wrong action, 95 %": [
+      0.0151,
+      0.0578
+     ],
+     "right action, 95 %": [
+      0.8819,
+      0.9447
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0,
+     "wrong action": 0.0126,
+     "coverage": 0.809,
+     "right action": 0.7965,
+     "right reply": 0.9765,
+     "right words": 0.799,
+     "right actions with words": 204,
+     "unwanted actions per 100 sentences": 0.503,
+     "false action, 95 %": [
+      0.0,
+      0.0123
+     ],
+     "wrong action, 95 %": [
+      0.0025,
+      0.0251
+     ],
+     "right action, 95 %": [
+      0.7487,
+      0.8442
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 1.71,
+    "least": 1.81,
+    "choice": 0.5
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 3,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 8,
+     "right actions stopped": 1
+    },
+    "other_place": {
+     "mistakes stopped": 90,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "tuned-q4": {
+   "written at": "2026-12-26 14:47",
+   "made with": "97a6c45633d7c477e8b0fe551f869a181d5c385f0fb3a89b59c032d4ce756a27",
+   "confidence": "choice",
+   "threshold": 0.90743,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.7809,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0439,
+     "wrong action": 0.0687,
+     "coverage": 0.8269,
+     "right action": 0.7582,
+     "right reply": 0.9306,
+     "right words": 0.7908,
+     "right actions with words": 306,
+     "unwanted actions per 100 sentences": 5.7399,
+     "false action, 95 %": [
+      0.0296,
+      0.059
+     ],
+     "wrong action, 95 %": [
+      0.0531,
+      0.0856
+     ],
+     "right action, 95 %": [
+      0.7307,
+      0.7862
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0092,
+     "wrong action": 0.029,
+     "coverage": 0.6799,
+     "right action": 0.6509,
+     "right reply": 0.9364,
+     "right words": 0.8206,
+     "right actions with words": 262,
+     "unwanted actions per 100 sentences": 2.0011,
+     "false action, 95 %": [
+      0.0035,
+      0.0164
+     ],
+     "wrong action, 95 %": [
+      0.0186,
+      0.041
+     ],
+     "right action, 95 %": [
+      0.6197,
+      0.6823
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0235,
+     "wrong action": 0.0352,
+     "coverage": 0.9372,
+     "right action": 0.902,
+     "right reply": 0.9765,
+     "right words": 0.7553,
+     "right actions with words": 237,
+     "unwanted actions per 100 sentences": 2.8169,
+     "false action, 95 %": [
+      0.0101,
+      0.0386
+     ],
+     "wrong action, 95 %": [
+      0.0151,
+      0.0578
+     ],
+     "right action, 95 %": [
+      0.8643,
+      0.9347
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0017,
+     "wrong action": 0.0151,
+     "coverage": 0.809,
+     "right action": 0.794,
+     "right reply": 0.9765,
+     "right words": 0.797,
+     "right actions with words": 202,
+     "unwanted actions per 100 sentences": 0.7042,
+     "false action, 95 %": [
+      0.0,
+      0.0123
+     ],
+     "wrong action, 95 %": [
+      0.0025,
+      0.0327
+     ],
+     "right action, 95 %": [
+      0.7437,
+      0.8393
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 1.81,
+    "least": 1.91,
+    "choice": 0.7
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 4,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 10,
+     "right actions stopped": 1
+    },
+    "other_place": {
+     "mistakes stopped": 90,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "two must agree": {
+   "written at": "2026-12-26 14:47",
+   "confidence": "choice",
+   "threshold": 0.82175,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.7762,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0162,
+     "wrong action": 0.0338,
+     "coverage": 0.7205,
+     "right action": 0.6867,
+     "right reply": 0.9341,
+     "right words": 0.7895,
+     "right actions with words": 285,
+     "unwanted actions per 100 sentences": 2.5803,
+     "false action, 95 %": [
+      0.0081,
+      0.0256
+     ],
+     "wrong action, 95 %": [
+      0.0234,
+      0.0455
+     ],
+     "right action, 95 %": [
+      0.6564,
+      0.7165
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0092,
+     "wrong action": 0.0271,
+     "coverage": 0.6702,
+     "right action": 0.6431,
+     "right reply": 0.9353,
+     "right words": 0.8137,
+     "right actions with words": 263,
+     "unwanted actions per 100 sentences": 1.8957,
+     "false action, 95 %": [
+      0.0034,
+      0.0172
+     ],
+     "wrong action, 95 %": [
+      0.0174,
+      0.0378
+     ],
+     "right action, 95 %": [
+      0.612,
+      0.6759
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0084,
+     "wrong action": 0.0126,
+     "coverage": 0.8643,
+     "right action": 0.8518,
+     "right reply": 0.9765,
+     "right words": 0.76,
+     "right actions with words": 225,
+     "unwanted actions per 100 sentences": 1.006,
+     "false action, 95 %": [
+      0.0017,
+      0.0185
+     ],
+     "wrong action, 95 %": [
+      0.0025,
+      0.0251
+     ],
+     "right action, 95 %": [
+      0.8065,
+      0.8945
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0034,
+     "wrong action": 0.0101,
+     "coverage": 0.809,
+     "right action": 0.799,
+     "right reply": 0.9765,
+     "right words": 0.7913,
+     "right actions with words": 206,
+     "unwanted actions per 100 sentences": 0.6036,
+     "false action, 95 %": [
+      0.0,
+      0.0123
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.0226
+     ],
+     "right action, 95 %": [
+      0.7513,
+      0.8467
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 0.8,
+    "least": 0.91,
+    "choice": 0.6
+   }
+  },
+  "without exits": {
+   "written at": "2026-12-26 14:47",
+   "made with": "8c54f172aacab9737e2d6e0a82355f4dfd91e188d9cd105f264cf69ac4a7ab0f",
+   "confidence": "choice",
+   "threshold": 0.90613,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.4086,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.9503,
+     "wrong action": 0.0967,
+     "coverage": 0.8985,
+     "right action": 0.8017,
+     "right reply": 0.0289,
+     "right words": 0.7877,
+     "right actions with words": 325,
+     "unwanted actions per 100 sentences": 48.5519,
+     "false action, 95 %": [
+      0.9351,
+      0.9646
+     ],
+     "wrong action, 95 %": [
+      0.078,
+      0.1155
+     ],
+     "right action, 95 %": [
+      0.7767,
+      0.8272
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.0092,
+     "wrong action": 0.0309,
+     "coverage": 0.6857,
+     "right action": 0.6547,
+     "right reply": 0.1145,
+     "right words": 0.8276,
+     "right actions with words": 261,
+     "unwanted actions per 100 sentences": 2.1064,
+     "false action, 95 %": [
+      0.0035,
+      0.0164
+     ],
+     "wrong action, 95 %": [
+      0.0204,
+      0.0429
+     ],
+     "right action, 95 %": [
+      0.6234,
+      0.6861
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.9732,
+     "wrong action": 0.0427,
+     "coverage": 0.9824,
+     "right action": 0.9397,
+     "right reply": 0.0017,
+     "right words": 0.753,
+     "right actions with words": 247,
+     "unwanted actions per 100 sentences": 60.0604,
+     "false action, 95 %": [
+      0.9597,
+      0.9849
+     ],
+     "wrong action, 95 %": [
+      0.0201,
+      0.0678
+     ],
+     "right action, 95 %": [
+      0.9121,
+      0.9648
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.0017,
+     "wrong action": 0.0151,
+     "coverage": 0.809,
+     "right action": 0.794,
+     "right reply": 0.0117,
+     "right words": 0.806,
+     "right actions with words": 201,
+     "unwanted actions per 100 sentences": 0.7042,
+     "false action, 95 %": [
+      0.0,
+      0.0123
+     ],
+     "wrong action, 95 %": [
+      0.0025,
+      0.0327
+     ],
+     "right action, 95 %": [
+      0.7462,
+      0.8417
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 1.61,
+    "least": 2.11,
+    "choice": 0.7
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 4,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 34,
+     "right actions stopped": 1
+    },
+    "other_place": {
+     "mistakes stopped": 107,
+     "right actions stopped": 0
+    }
+   }
+  },
+  "act-only": {
+   "written at": "2026-12-26 14:47",
+   "made with": "26759d0b775aac9ecb019582d0040fef667cd01dd402f2e18b6fc01dcd666684",
+   "confidence": "choice",
+   "threshold": 0.96049,
+   "development sentences": 1899,
+   "written by people": 994,
+   "coverage of the rules on sentences by people": 0.809,
+   "reaches this coverage": true,
+   "right answers": 0.4381,
+   "dev": {
+    "always": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.9538,
+     "wrong action": 0.0822,
+     "coverage": 0.9342,
+     "right action": 0.852,
+     "right reply": 0.0173,
+     "right words": 0.7874,
+     "right actions with words": 334,
+     "unwanted actions per 100 sentences": 47.92,
+     "false action, 95 %": [
+      0.9393,
+      0.9669
+     ],
+     "wrong action, 95 %": [
+      0.0646,
+      0.1005
+     ],
+     "right action, 95 %": [
+      0.8281,
+      0.8732
+     ]
+    },
+    "threshold": {
+     "sentences": 1899,
+     "commands": 1034,
+     "false action": 0.2821,
+     "wrong action": 0.028,
+     "coverage": 0.793,
+     "right action": 0.765,
+     "right reply": 0.0474,
+     "right words": 0.7958,
+     "right actions with words": 284,
+     "unwanted actions per 100 sentences": 14.376,
+     "false action, 95 %": [
+      0.248,
+      0.3157
+     ],
+     "wrong action, 95 %": [
+      0.0187,
+      0.0394
+     ],
+     "right action, 95 %": [
+      0.7367,
+      0.7915
+     ]
+    }
+   },
+   "dev, written by people": {
+    "always": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.9765,
+     "wrong action": 0.0402,
+     "coverage": 0.9874,
+     "right action": 0.9472,
+     "right reply": 0.0,
+     "right words": 0.7344,
+     "right actions with words": 256,
+     "unwanted actions per 100 sentences": 60.161,
+     "false action, 95 %": [
+      0.9631,
+      0.9883
+     ],
+     "wrong action, 95 %": [
+      0.0201,
+      0.0628
+     ],
+     "right action, 95 %": [
+      0.9221,
+      0.9698
+     ]
+    },
+    "threshold": {
+     "sentences": 994,
+     "commands": 398,
+     "false action": 0.2131,
+     "wrong action": 0.0101,
+     "coverage": 0.809,
+     "right action": 0.799,
+     "right reply": 0.0067,
+     "right words": 0.7381,
+     "right actions with words": 210,
+     "unwanted actions per 100 sentences": 13.1791,
+     "false action, 95 %": [
+      0.1745,
+      0.255
+     ],
+     "wrong action, 95 %": [
+      0.0,
+      0.0226
+     ],
+     "right action, 95 %": [
+      0.7513,
+      0.8442
+     ]
+    }
+   },
+   "unwanted actions on sentences by people with every kind of confidence": {
+    "all": 27.46,
+    "least": 28.07,
+    "choice": 13.18
+   },
+   "stopped by the validator": {
+    "out_of_range": {
+     "mistakes stopped": 1,
+     "right actions stopped": 0
+    },
+    "not_said": {
+     "mistakes stopped": 38,
+     "right actions stopped": 0
+    },
+    "other_place": {
+     "mistakes stopped": 68,
+     "right actions stopped": 0
+    }
+   }
+  }
+ },
+ "the worse prompt on the development sentences": [
+  "granite-350m",
+  "granite-1b without examples"
+ ]
+}

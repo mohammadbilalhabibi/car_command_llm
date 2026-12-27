@@ -1,0 +1,17 @@
+{
+ "f16": {
+  "sentences": 50,
+  "same answer": 50,
+  "largest difference of a probability": 0.0024
+ },
+ "Q8_0": {
+  "sentences": 50,
+  "same answer": 50,
+  "largest difference of a probability": 0.0712
+ },
+ "Q4_K_M": {
+  "sentences": 50,
+  "same answer": 47,
+  "largest difference of a probability": 0.4655
+ }
+}
