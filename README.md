@@ -566,7 +566,8 @@ pip install -r requirements-train.txt
   from a language model (T4) and from a set that was made for this project (T5).
 - **No real car.** The car is simulated. Nothing here says that such a system is safe enough for a real one.
 - **Bavarian only without car functions.** T2 and T2b are about alarms, weather, music and similar things. Whether "windows
-  down" works in Bavarian is not shown. The Bavarian sentences in the demo are only examples.
+  down" works in Bavarian is not shown. The Bavarian sentences in the demo were written for the demo page, not taken from
+  NaLiBaSID, and are only examples.
 - **One training run.** I did not repeat the training with other random numbers, so I do not know how much the results would
   change.
 - **Labels without a check by a person.** They were made by scripts and checked in two automatic passes, but no person has

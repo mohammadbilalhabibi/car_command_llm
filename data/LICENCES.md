@@ -14,7 +14,8 @@ They keep the licences of their sources.
 Winkler et al. 2024, CC BY-SA 4.0), MASSIVE and [xSID 0.7](https://github.com/mainlp/xsid) (commit 362a48e6, van der Goot et al.
 2021, CC BY-SA 4.0). `python -m car_llm.download data` and `python -m car_llm.data.build --password ...` make them on your computer.
 The authors of NaLiBaSID give the password on their page. The files in
-`results/answers` contain only function names, choices, numbers and results for these sentences, not the sentences.
+`results/answers` contain only function names, choices, numbers, results and the class that the data set gives each sentence
+(CC BY-SA 4.0), not the sentences. The reasons in `car_llm/data/label_changes.tsv` describe some of these sentences in English.
 
 For the other tests, `results/answers` also contains the words that a system took out of a sentence (titles, names, places and
 times). They come from the files in the table above and keep the same licences.
