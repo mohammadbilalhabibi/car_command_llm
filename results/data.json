@@ -1,0 +1,138 @@
+{
+ "train": {
+  "sentences": 24475,
+  "before removing near-duplicates": 25216,
+  "from MASSIVE": 15184,
+  "own sentences": 9291,
+  "de act": 7098,
+  "de ask": 585,
+  "de decline": 4543,
+  "en act": 7179,
+  "en ask": 565,
+  "en decline": 4505
+ },
+ "dev": {
+  "sentences": 1899,
+  "de act": 517,
+  "de ask": 52,
+  "de decline": 378,
+  "en act": 517,
+  "en ask": 57,
+  "en decline": 378
+ },
+ "tests": {
+  "t1": {
+   "sentences": 2029,
+   "labels corrected": 76,
+   "de act": 387,
+   "de ask": 24,
+   "de decline": 606,
+   "en act": 387,
+   "en ask": 18,
+   "en decline": 607
+  },
+  "t1b": {
+   "sentences": 326,
+   "labels corrected": 0,
+   "de act": 80,
+   "de ask": 80,
+   "en act": 83,
+   "en ask": 83
+  },
+  "t2": {
+   "sentences": 315,
+   "labels corrected": 6,
+   "bar act": 178,
+   "bar ask": 2,
+   "bar decline": 135
+  },
+  "t2b": {
+   "sentences": 1648,
+   "labels corrected": 34,
+   "bar act": 613,
+   "bar ask": 10,
+   "bar decline": 201,
+   "de act": 613,
+   "de ask": 10,
+   "de decline": 201
+  },
+  "t3": {
+   "sentences": 480,
+   "labels corrected": 0,
+   "de act": 205,
+   "de decline": 56,
+   "en act": 175,
+   "en decline": 44
+  },
+  "t3b": {
+   "sentences": 176,
+   "labels corrected": 0,
+   "de decline": 105,
+   "en decline": 71
+  },
+  "t4": {
+   "sentences": 643,
+   "labels corrected": 17,
+   "en act": 289,
+   "en ask": 4,
+   "en decline": 350
+  },
+  "t5": {
+   "sentences": 240,
+   "labels corrected": 0,
+   "de ask": 30,
+   "de decline": 90,
+   "en ask": 30,
+   "en decline": 90
+  }
+ },
+ "near-duplicates removed from the training data": {
+  "t1": {
+   "removed": 290,
+   "of these identical": 41
+  },
+  "t1b": {
+   "removed": 58,
+   "of these identical": 2
+  },
+  "t2": {
+   "removed": 1,
+   "of these identical": 0
+  },
+  "t2b": {
+   "removed": 56,
+   "of these identical": 20
+  },
+  "t3": {
+   "removed": 156,
+   "of these identical": 40
+  },
+  "t3b": {
+   "removed": 5,
+   "of these identical": 1
+  },
+  "t4": {
+   "removed": 31,
+   "of these identical": 1
+  },
+  "t5": {
+   "removed": 8,
+   "of these identical": 0
+  },
+  "dev": {
+   "removed": 136,
+   "of these identical": 18
+  }
+ },
+ "sentences left out because the right answer is not clear": {
+  "MASSIVE training split": {
+   "de": 856,
+   "en": 844
+  },
+  "MASSIVE test split": {
+   "de": 237,
+   "en": 236
+  },
+  "with a wrong label, training and development": 30
+ }
+}

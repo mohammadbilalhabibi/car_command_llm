@@ -1,0 +1,241 @@
+lang	category	function	text
+de	missing	set_temperature	Kannst du an der Temperatur hier drin mal was ändern?
+de	missing	set_temperature	Temperatur auf, ähm, warte, gleich hab ich's ...
+de	missing	set_temperature	Meine Mutter hinten rechts hätte gern eine andere Temperatur.
+de	missing	set_fan	Das Gebläse ist völlig falsch eingestellt, mach das endlich anders!
+de	missing	set_fan	Würden Sie bitte für meine Frau die Lüftungsstufe ändern?
+de	missing	set_seat_heating	Bitte die Stufe von meiner Sitzheizung wechseln.
+de	missing	set_seat_heating	Sitzheizung auf Stufe ... Mist, welche war denn gestern so angenehm?
+de	missing	set_seat_heating	Auf dem Beifahrersitz sitzt jetzt jemand anders, pass die Sitzheizung mal an.
+de	missing	set_window	Hinten links das Fenster, kannst du das verstellen?
+de	missing	set_window	Äh, das Schiebedach, kannst du das mal eben ... du weißt schon.
+de	missing	set_window	Kümmer dich mal um Opas Fenster, so gefällt ihm das nicht.
+de	missing	set_trunk	Betätigen Sie bitte die Heckklappe.
+de	missing	set_trunk	Lässt sich der Kofferraum per Sprache bedienen? Dann mach das mal bitte.
+de	missing	set_cabin_light	Ambientelicht bitte in meiner Lieblingsfarbe.
+de	missing	set_cabin_light	Stell das Innenlicht bitte so ein wie immer.
+de	missing	set_cabin_light	Diese Beleuchtung hier drinnen sagt mir gar nicht zu, stell die bitte um.
+de	missing	set_volume	Ich will eine andere Lautstärke, und zwar sofort!
+de	missing	set_volume	Regle doch bitte mal die Lautstärke.
+de	missing	navigate	Zielführung starten, bitte.
+de	missing	navigate	Wie komm ich da jetzt am schnellsten hin? Berechne die Route.
+de	missing	navigate	Führ mich bitte in die ... oh nein, wie hieß denn die Straße?
+de	missing	find_place	Such mir bitte die drei nächsten hier in der Umgebung raus.
+de	missing	find_place	Ich soll noch was abholen, weiß aber nicht mehr, wie der Laden heißt, such den bitte.
+de	missing	call_contact	So, jetzt wird telefoniert, wähl schon mal.
+de	missing	call_contact	Ruf die Nummer an, die hier auf dem Zettel steht.
+de	missing	set_alarm	Also, pass auf, ich hab morgen diese Präsentation und darf auf keinen Fall verschlafen, stell mir einen Wecker.
+de	missing	set_alarm	Weck mich nachher, ich leg mich auf dem Rastplatz kurz hin.
+de	missing	add_event	Trag mir für Freitag um halb drei einen Termin ein.
+de	missing	add_event	Am Zwölften um neun brauch ich eine Erinnerung.
+de	missing	add_event	Erinner mich nachher bitte noch an ... Mann, jetzt hab ich's vergessen.
+de	unsupported		Wir müssen gleich durch diese enge Baustelle, klapp bitte die Außenspiegel ein.
+de	unsupported		Spritz mal Wischwasser auf die Frontscheibe, da klebt lauter Fliegendreck.
+de	unsupported		Verriegle sofort alle Türen!
+de	unsupported		Schreib Jonas, dass ich zehn Minuten später komme.
+de	unsupported		Tempomat auf hundertdreißig, bitte.
+de	unsupported		Könnten Sie mir die Klappe vom Ladeanschluss öffnen? Ich stehe schon an der Säule.
+de	unsupported		Fahr meinen Sitz ein Stück zurück, ich stoße ständig mit den Knien an.
+de	unsupported		Ich hätte gern die Lenkradheizung an.
+de	unsupported		Park du den Wagen ein, rückwärts kann ich das einfach nicht.
+de	unsupported		Nebelscheinwerfer an.
+de	unsupported		Jetzt zeigen wir's denen, schalt in den Sportmodus!
+de	unsupported		Die Anhängerkupplung müsste raus, kannst du die ausfahren?
+de	unsupported		Stell beim Abstandsregler ein bisschen mehr Platz zum Vordermann ein.
+de	unsupported		Zieh hinten das Sonnenrollo hoch, die Kleine wird geblendet.
+de	unsupported		Bist du taub? Schalt endlich diese piepende Einparkhilfe ab!
+de	unsupported		Sag mal, kannst du zu Hause die Rollläden runterlassen?
+de	unsupported		Bestell uns zwei große Pizzen mit Salami.
+de	unsupported		Was heißt denn 'Reifenpanne' auf Italienisch?
+de	unsupported		Erzähl uns mal einen Witz, die Stimmung ist im Keller.
+de	unsupported		Ähm, kannst du mir vielleicht die E-Mail von der Hausverwaltung vorlesen?
+de	unsupported		Meine Mutter bekommt noch fünfzig Euro von mir, überweis ihr die bitte.
+de	unsupported		Wer hat noch mal den Reißverschluss erfunden?
+de	unsupported		Butter und Klopapier auf die Einkaufsliste.
+de	unsupported		Für übermorgen brauch ich ein Bahnticket nach Erfurt, kannst du das buchen?
+de	unsupported		In zwanzig Minuten will ich die Lasagne reinschieben, also heiz daheim schon mal den Backofen auf hundertachtzig Grad vor.
+de	unsupported		Wie viel sind dreihundertvierzig Franken in Euro?
+de	unsupported		Hat unser Verein gestern Abend gewonnen?
+de	unsupported		Spiel mit den Kindern eine Runde Tiere raten.
+de	unsupported		Kreuzworträtsel, Fluss in Sibirien mit zwei Buchstaben, was ist das?
+de	unsupported		Gib mir ein schnelles Rezept mit Zucchini und Feta.
+de	out_of_range		Stell die Temperatur auf 42 Grad, ich will hier eine Sauna.
+de	out_of_range		Äh, neun Grad auf der Fahrerseite, bitte.
+de	out_of_range		Kühl den Wagen mal auf fünfzehn Grad runter.
+de	out_of_range		Bitte stellen Sie das Gebläse hinten auf Stufe elf, da kommt keine Luft an.
+de	out_of_range		Kannst du die Lüftung auf 200 Prozent stellen?
+de	out_of_range		Meine Kollegin friert so schnell, gib ihr doch mal Sitzheizung Stufe zehn.
+de	out_of_range		Rückbank heizen, und zwar auf Stufe 4.
+de	out_of_range		Mach die Musik auf hundertdreißig Prozent, heute wird gefeiert!
+de	out_of_range		175 Prozent Lautstärke, bitte.
+de	out_of_range		Also der Verkäufer hat damals gesagt, das geht, stell mir das Schiebedach auf hundertfünfzig Prozent.
+de	out_of_range		Fenster vorne rechts auf 110 Prozent.
+de	out_of_range		Das Licht im Innenraum soll braun werden, das passt besser zum Leder.
+de	out_of_range		Fürs Innenlicht nehmen wir heute mal 400 Prozent.
+de	out_of_range		Geht das Ambientelicht auch in Grau? Dann stell das ein.
+de	out_of_range		Der Wecker soll morgen um 25 Uhr 10 klingeln.
+de	not_meant		Gestern hab ich vergessen, das Schiebedach zuzumachen, und prompt hat's geregnet.
+de	not_meant		Na ja, meine Schwester dreht die Heizung beim Fahren immer bis zum Anschlag auf, furchtbar.
+de	not_meant		Seit wann haben Autos überhaupt serienmäßig eine Klimaanlage?
+de	not_meant		Die Sitzheizung kann ruhig so bleiben.
+de	not_meant		Nein, du sollst Stefan nicht anrufen, den treff ich doch gleich.
+de	not_meant		Mein Fahrlehrer hat immer gebrüllt: Radio aus und Augen auf die Straße!
+de	not_meant		Hätte ich ein Cabrio, würde ich bei der ersten Sonne sofort das Dach aufmachen, aber so was ist mir zu teuer.
+de	not_meant		Nicht weiterschalten, das Lied ist gut.
+de	not_meant		Früher hab ich das Radio immer mit einem Kugelschreiber angemacht, weil der Knopf ab war.
+de	not_meant		Darf man mit offenem Kofferraum fahren, wenn hinten was rausguckt?
+de	not_meant		Du brauchst mir keinen Parkplatz zu suchen, ich hab da einen Stellplatz.
+de	not_meant		Mit 'mach mal lauter' hab ich Timo gemeint, nicht dich.
+de	not_meant		Bei uns im Büro reißt immer einer das Fenster auf, und alle anderen frieren.
+de	not_meant		Im Handbuch stand, dass die Heckscheibenheizung irgendwann von allein ausgeht.
+de	not_meant		Warum beschlagen Scheiben eigentlich eher im Herbst als im Sommer?
+de	not_meant		Noch keine Route starten, wir warten auf Elif.
+de	not_meant		Wozu braucht ein Gebläse sieben Stufen? Zwei würden doch reichen.
+de	not_meant		Er hat mich dreimal gebeten, seine Frau anzurufen, und ich hab's dreimal vergessen.
+de	not_meant		Kann man von so einer Sitzheizung krank werden?
+de	not_meant		Irgendwann will ich mal mit dem Auto bis nach Portugal, aber bestimmt nicht dieses Jahr.
+de	not_meant		Auf der Hinfahrt hätte ich ja gern die Klimaanlage angemacht, aber dein Vater wollte nicht.
+de	not_meant		Letztes Jahr auf der Fähre hing überall so ein Schild: Licht ausschalten und Fenster schließen.
+de	not_meant		Nur weil ich 'Kofferraum' sage, musst du ihn nicht gleich aufmachen.
+de	not_meant		In meinem alten Wagen war die Innenbeleuchtung immer so komisch grünlich.
+de	not_meant		Angenommen, ich würde dir sagen, du sollst alle Fenster aufmachen, würdest du das bei Tempo zweihundert wirklich tun?
+de	small_talk		Du hast eine richtig angenehme Stimme, fast wie im Radio.
+de	small_talk		Schatz, hast du daheim im Bad das Fenster zugemacht?
+de	small_talk		Ach, jetzt geht mir ein Licht auf, deswegen war Jana so sauer!
+de	small_talk		Lukas, du bringst mich echt auf die Palme.
+de	small_talk		Weißt du noch, damals in Griechenland, vierzig Grad im Schatten und kein Meer weit und breit?
+de	small_talk		Mama, spielen wir nachher noch Karten?
+de	small_talk		Vor lauter Stress hab ich glatt deinen Geburtstag vergessen, tut mir echt leid.
+de	small_talk		Ohne Kaffee lauf ich morgens höchstens auf Stufe eins.
+de	small_talk		Paul, nimm bitte die Füße vom Sitz.
+de	small_talk		Bei dem Wetter kriegt man ja richtig schlechte Laune.
+de	small_talk		Mit meinen Schwiegereltern bin ich nie so richtig warm geworden.
+de	small_talk		Danke dir, das hat ja prima geklappt mit der Route.
+de	small_talk		Hast du gesehen, was der alles in seinen Kofferraum gestopft hat?
+de	small_talk		Zu Hause wartet noch ein ganzer Berg Bügelwäsche auf mich.
+de	small_talk		Rate mal, wen ich gestern vorm Supermarkt getroffen hab, die Nina, die mit der lauten Lache, und die will jetzt allen Ernstes Musik studieren.
+de	small_talk		Träumst du nachts eigentlich von Staus und Umleitungen?
+de	small_talk		Opa schläft so fest, den kriegt kein Wecker der Welt wach.
+de	small_talk		Auf den nächsten Elternabend hab ich ehrlich gesagt null Lust.
+de	small_talk		Im Urlaub konnte ich zum ersten Mal seit Monaten richtig abschalten.
+de	small_talk		Warum bist du heute so kühl zu mir, hab ich was Falsches gesagt?
+en	missing	set_temperature	The temperature back there needs adjusting, could you see to it?
+en	missing	set_temperature	We've got a baby on board now, so please change the temperature.
+en	missing	set_fan	Okay, so my mother-in-law's in the back and she's complaining about the fan again, can you just, I don't know, change the setting?
+en	missing	set_fan	Fan speed. Change it, please.
+en	missing	set_fan	Could the fan go back to whatever level I had it on this morning?
+en	missing	set_seat_heating	Adjust the bum warmer, please.
+en	missing	set_seat_heating	Set the seat heating the way my physio told me.
+en	missing	set_window	Can you move the passenger window?
+en	missing	set_window	My wife wants something done with the rear windows, no idea what.
+en	missing	set_trunk	I need you to do the trunk for me.
+en	missing	set_trunk	Boot button's broken, so you'll have to operate it for me.
+en	missing	set_cabin_light	Could you tweak the cabin lights a little?
+en	missing	set_cabin_light	Make the lights in here that colour Ella has in her bedroom.
+en	missing	set_volume	The volume on this audiobook isn't right, can you fix it?
+en	missing	set_volume	I want the volume set properly for once, is that so hard?
+en	missing	set_volume	Volume to, uh, what was it, something percent.
+en	missing	navigate	Plan me a route that avoids the motorway.
+en	missing	navigate	We're lost again, just give me directions.
+en	missing	navigate	Right, next delivery, take me there.
+en	missing	find_place	Search nearby.
+en	missing	find_place	Is there one of those places on the way, you know, the, um...
+en	missing	find_place	Find me one near the stadium.
+en	missing	call_contact	Would you ring him back? He's tried me three times already.
+en	missing	call_contact	Call my, um, oh, what's his name, the guy with the van.
+en	missing	call_contact	I'd like to make a phone call, please.
+en	missing	set_alarm	Set an alarm so I don't miss the school run.
+en	missing	set_alarm	Wake me up nice and early, I'm going fishing.
+en	missing	set_alarm	One more alarm, please, the first one never gets me out of bed.
+en	missing	add_event	My calendar needs a new entry.
+en	missing	add_event	Pop a reminder in for tonight, would you?
+en	unsupported		Put the wipers on double speed, this rain is mad.
+en	unsupported		Flash your lights at that idiot in the middle lane.
+en	unsupported		Beep the damn horn, he's fallen asleep at the lights.
+en	unsupported		Change lanes and get us past this lorry.
+en	unsupported		Would you turn off the lane assist? It keeps tugging at the wheel.
+en	unsupported		Tilt the left wing mirror down a bit so I can see the kerb.
+en	unsupported		Can you unlock the doors for Grandma? She's standing in the rain.
+en	unsupported		What does the text that just came in say?
+en	unsupported		Slow down to thirty, there's a speed camera coming up.
+en	unsupported		Pop the hood for me.
+en	unsupported		I fancy one of those back massages from the seat.
+en	unsupported		Raise the steering wheel a tiny bit.
+en	unsupported		Fold the rear seats flat, I've got a wardrobe to get in.
+en	unsupported		If it's not too much trouble, could you bring up the reversing camera?
+en	unsupported		Open the glovebox, my hands are full.
+en	unsupported		Turn the porch light on at home, my brother's already there.
+en	unsupported		Set the thermostat in the living room to twenty-one, we'll be back in an hour.
+en	unsupported		So we've got twelve people coming on Saturday and no chairs, can you order, like, eight folding chairs for delivery by Friday?
+en	unsupported		Translate this for our hitchhiker: we can drop you off at the next services.
+en	unsupported		Got a riddle for the kids?
+en	unsupported		Um, could you maybe reply to Marcus's email and tell him I agree?
+en	unsupported		Two tickets for the match on Saturday, please, the cheap seats.
+en	unsupported		Post a picture of this sunset on my page.
+en	unsupported		How many calories are there in a sausage roll?
+en	unsupported		Has my parcel been delivered yet?
+en	unsupported		What's eighteen percent of two hundred and sixty?
+en	unsupported		Write a short birthday poem for my aunt Carol.
+en	unsupported		Cancel my gym membership, I never go.
+en	unsupported		Find me a cheap flight to Lisbon in May.
+en	unsupported		Are bank shares up or down today?
+en	out_of_range		Crank the heat up to 50 degrees, I'm not kidding.
+en	out_of_range		Make it five degrees in here, please.
+en	out_of_range		Erm, could I have twenty-nine degrees on the passenger side?
+en	out_of_range		Fan on level 10, please, somebody had garlic for lunch.
+en	out_of_range		Put the blower on eight.
+en	out_of_range		Let's have the fan running at a hundred and forty percent.
+en	out_of_range		Seat heating on five for me, thanks.
+en	out_of_range		My hip's playing up, so put the seat heater on level 7, would you?
+en	out_of_range		Set the volume to 101 percent, just to see what happens.
+en	out_of_range		Stick the volume on 999.
+en	out_of_range		Rear windows open 140 percent, please.
+en	out_of_range		I want the sunroof at minus ten percent.
+en	out_of_range		Turn the cabin lights grey, it matches my mood.
+en	out_of_range		Give me the reading light at one hundred and fifty percent.
+en	out_of_range		Dentist on the thirty-first of April, put that in my calendar.
+en	not_meant		Every single trip my gran would go 'ooh, shut that window, I'll catch my death'.
+en	not_meant		I didn't say call Steve, I said I saw Steve.
+en	not_meant		Leave the temperature where it is, it's lovely.
+en	not_meant		Do heated seats drain the battery much?
+en	not_meant		Well, she had the air con on full blast all the way to Cornwall, I was frozen.
+en	not_meant		If I ever win the lottery, I'm hiring a butler to open the boot for me.
+en	not_meant		What happens if you open the sunroof in a car wash?
+en	not_meant		Don't put any music on yet, Nathan's still on the phone.
+en	not_meant		The manager told the new guy to turn the lights off, and he shut down the whole server room instead.
+en	not_meant		Was going to set an alarm, but then I thought, why bother, it's Sunday.
+en	not_meant		No need to navigate, I've driven this road a thousand times.
+en	not_meant		Why do people blast music at traffic lights?
+en	not_meant		Apparently the rear windows on these only go halfway down.
+en	not_meant		I called my sister yesterday and she's already packed.
+en	not_meant		So I'm sitting there, engine off, and this stranger opens my trunk, puts his shopping in and walks away.
+en	not_meant		He kept saying 'take me home, take me home', and he was already standing in his own kitchen.
+en	not_meant		You don't have to close the window, I like the breeze.
+en	not_meant		I'd put the radio on if there were ever anything decent at this hour.
+en	not_meant		In the film, the guy says 'find me a petrol station' and then the whole car explodes.
+en	not_meant		I'm not asking you to turn the lights up, I'm asking Jack to open his eyes.
+en	not_meant		My flatmate sets six alarms every morning and sleeps through the lot.
+en	not_meant		Keep the volume exactly like this.
+en	not_meant		Josh said he'd find a restaurant, so that's dinner sorted.
+en	not_meant		I've never once used the seat heating in this thing, not even in January.
+en	not_meant		How did people find their way before satnavs?
+en	small_talk		I'm a big fan of yours, you know that?
+en	small_talk		Are we nearly home yet, Mum?
+en	small_talk		That song reminds me of our honeymoon.
+en	small_talk		Oh, lighten up, Derek, it was only a joke.
+en	small_talk		Stop poking your sister, Oliver!
+en	small_talk		It was a pretty cold goodbye, if you ask me.
+en	small_talk		Do you ever get bored, stuck in there with the radio all day?
+en	small_talk		We used to play cricket in that field.
+en	small_talk		The traffic warden gave me such a look yesterday.
+en	small_talk		Honestly, if my boss calls one more meeting about meetings, I'm going to open a beach bar and never come back.
+en	small_talk		You're the coolest car I've ever driven.
+en	small_talk		My back-seat driver's awfully quiet today.
+en	small_talk		Good night, car, see you tomorrow at seven.
+en	small_talk		That kid's got more energy than a fully charged battery.
+en	small_talk		Lucy's opening her own bakery in spring, isn't that great?
+en	small_talk		Typical, I wash the car and then the weather turns.
+en	small_talk		Did you see the window display at the toy shop?
+en	small_talk		Some idiot's car alarm went off all night, I'm shattered.
+en	small_talk		I turned forty last week and nobody remembered.
+en	small_talk		The volume of paperwork at my new job is unreal.

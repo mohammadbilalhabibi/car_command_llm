@@ -1,0 +1,1007 @@
+# English sentences for the functions that MASSIVE does not have, and sentences where the car must not act.
+#
+# = decision            the right answer for the sentences below it; {a|b} is the list value that was used,
+#                       *8 means eight times as many sentences as usual
+# (a|b)                 one of these            [a|b]   one of these or nothing
+# {seat}                a value from the lists; "on the driver side > driver" is said > meant, "-" means nothing
+# ~ sentence            only for the development set (new wording), never for training
+# : list, :dev list     values for training, extra values that only the development set uses
+
+: seat
+on the driver side > driver
+on the driver's side > driver
+for the driver > driver
+on my side > driver
+front left > driver
+on the passenger side > passenger
+on the passenger's side > passenger
+for the passenger > passenger
+front right > passenger
+in the front > front
+up front > front
+in the back > rear
+in the rear > rear
+for the back seats > rear
+for the kids in the back > rear
+in the whole car > all
+everywhere > all
+for everyone > all
+:dev seat
+at the driver's seat > driver
+at the passenger seat > passenger
+in the second row > rear
+
+: chair
+the driver seat > driver
+the driver's seat > driver
+the passenger seat > passenger
+my seat > driver
+the back seats > rear
+the rear seats > rear
+all seats > all
+
+: window
+the window > -
+the window > -
+the window > -
+the driver window > driver
+the driver's window > driver
+the window on the driver side > driver
+my window > driver
+the passenger window > passenger
+the passenger's window > passenger
+the window on the passenger side > passenger
+the rear left window > rear_left
+the left window in the back > rear_left
+the rear right window > rear_right
+the right window in the back > rear_right
+the back windows > rear
+the rear windows > rear
+the windows in the back > rear
+the front windows > front
+the windows in the front > front
+all windows > all
+all the windows > all
+the windows > all
+the sunroof > sunroof
+the roof window > sunroof
+the panoramic roof > sunroof
+:dev window
+the front left window > driver
+the front right window > passenger
+both rear windows > rear
+the moonroof > sunroof
+
+: temp
+{n:16-28}
+{n:18-25}
+{h:17-25}
+
+: diff
+{n:2-5}
+
+: percent
+{t:10-100}
+{n:5-95}
+
+: step
+{t:5-30}
+{n:5-25}
+
+: level
+{n:1-7}
+
+: heat
+{n:1-3}
+
+: color
+red
+green
+blue
+yellow
+orange
+purple
+violet > purple
+pink
+white
+
+: city
+munich
+nuremberg
+augsburg
+stuttgart
+frankfurt
+cologne
+hamburg
+leipzig
+vienna
+salzburg
+london
+boston
+chicago
+seattle
+denver
+manchester
+new york
+san diego
+:dev city
+berlin
+glasgow
+portland
+zurich
+
+: street
+main street
+station road
+oak avenue
+park lane
+high street
+church road
+maple drive
+second avenue
+:dev street
+mill lane
+sunset boulevard
+
+: goal
+to {city} > {city}
+to {city} > {city}
+to {city} > {city}
+to {n:1-120} {street} > {n} {street}
+to {street} in {city} > {street} in {city}
+to the train station > train station
+to the airport > airport
+to {city} airport > {city} airport
+to the central station in {city} > central station in {city}
+to the hospital > hospital
+to the football stadium > football stadium
+to the office > office
+to the kindergarten > kindergarten
+to the hardware store > hardware store
+to work > work
+to school > school
+to the university > university
+to the nearest petrol station > nearest petrol station
+to the nearest gas station > nearest gas station
+to the next charging station > next charging station
+to the next rest stop > next rest stop
+to {who} > {who}
+to my parents > my parents
+home > home
+home > home
+:dev goal
+to the zoo > zoo
+to the post office > post office
+to the swimming pool > swimming pool
+
+: who
+mom
+dad
+grandma
+grandpa
+anna
+lucas
+sophie
+felix
+katherine
+michael smith
+julia baker
+thomas walker
+uncle peter
+aunt monica
+doctor hoffman
+:dev who
+jonas
+miriam
+missis carter
+
+: person
+{who}
+{who}
+{who}
+{who}
+my wife
+my husband
+my mother
+my father
+my brother
+my sister
+my boss
+the office
+the garage
+roadside assistance
+the hotel
+the dentist
+mister krause
+:dev person
+my girlfriend
+customer service
+
+: poi
+a petrol station > petrol station
+a gas station > gas station
+a charging station > charging station
+a rest stop > rest stop
+a parking space > parking space
+a parking garage > parking garage
+a car repair shop > car repair shop
+a pharmacy > pharmacy
+a supermarket > supermarket
+a bakery > bakery
+an a t m > a t m
+a hotel > hotel
+a coffee shop > coffee shop
+an italian restaurant > italian restaurant
+a good restaurant > restaurant
+a car wash > car wash
+:dev poi
+a toilet > toilet
+a burger place > burger place
+
+: nearest
+the nearest petrol station > petrol station
+the nearest gas station > gas station
+the closest charging station > charging station
+the next rest stop > rest stop
+the nearest car park > car park
+the nearest parking garage > parking garage
+the closest repair shop > repair shop
+the nearest pharmacy > pharmacy
+the closest supermarket > supermarket
+the nearest bakery > bakery
+the nearest hospital > hospital
+:dev nearest
+the nearest toilet > toilet
+the closest hardware store > hardware store
+
+: road
+the a {n:1-99} > a {n}
+the m {n:1-60} > m {n}
+highway {n:1-99} > highway {n}
+interstate {n:5-95} > interstate {n}
+the ring road > ring road
+the motorway to {city} > motorway to {city}
+
+: before
+hey car
+hello car
+okay
+um
+so
+well
+now
+
+: after
+please
+thanks
+now
+
+: can
+can you
+can you please
+could you
+could you please
+would you
+would you please
+
+: bit
+a bit
+a little
+a little bit
+slightly
+# --- climate ------------------------------------------------------------------------------------------
+
+= set_temperature value={temp} zone={seat}
+[please] (set|turn|put|change) the (temperature|heating|air conditioning|ac|climate) [{seat}] to {temp} [degrees]
+[{seat}] {temp} degrees [please]
+temperature [{seat}] [to] {temp} [degrees]
+{can} set the temperature [{seat}] to {temp} [degrees]
+(i would like|i'd like|i want) [it] {temp} degrees [{seat}]
+heat [it] [the car] [{seat}] to {temp} degrees
+cool [it] [the car] [{seat}] [down] to {temp} degrees
+make it {temp} degrees [{seat}]
+the temperature [{seat}] should be {temp} [degrees]
+~ get the cabin to {temp} degrees
+~ keep it at {temp} degrees [{seat}]
+
+= set_temperature change=up zone={seat}
+make it [{bit}] warmer [{seat}] [please]
+[{bit}] warmer [{seat}] [please]
+[please] (raise|increase) the temperature [{seat}] [{bit}]
+[please] turn the (heat|heating|temperature) [{seat}] up [{bit}]
+turn up the (heat|heating|temperature) [{seat}] [{bit}] [please]
+{can} make it [{bit}] warmer [{seat}]
+i'd like it [{bit}] warmer [{seat}]
+~ more heat [{seat}] please
+
+= set_temperature change=down zone={seat}
+make it [{bit}] (colder|cooler) [{seat}] [please]
+[{bit}] (colder|cooler) [{seat}] [please]
+[please] (lower|reduce|decrease) the temperature [{seat}] [{bit}]
+[please] turn the (heat|heating|temperature) [{seat}] down [{bit}]
+turn down the (heat|heating|temperature) [{seat}] [{bit}] [please]
+{can} make it [{bit}] (colder|cooler) [{seat}]
+i'd like it [{bit}] cooler [{seat}]
+~ less heat [{seat}] please
+
+= set_temperature change=up value={diff} zone={seat}
+(raise|increase) the temperature [{seat}] by {diff} degrees
+[make it] {diff} degrees (warmer|hotter) [{seat}] [please]
+turn the (temperature|heating) [{seat}] up [by] {diff} degrees
+{can} raise the temperature [{seat}] by {diff} degrees
+
+= set_temperature change=down value={diff} zone={seat}
+(lower|reduce|decrease) the temperature [{seat}] by {diff} degrees
+[make it] {diff} degrees (colder|cooler) [{seat}] [please]
+turn the (temperature|heating) [{seat}] down [by] {diff} degrees
+{can} lower the temperature [{seat}] by {diff} degrees
+
+= set_temperature change=max zone={seat}
+(set|turn|put) the (heating|heat|temperature) [{seat}] to (maximum|the highest setting|full power|the warmest setting)
+(heating|heat) [{seat}] (all the way up|to the maximum|on full)
+make it as warm as possible [{seat}]
+
+= set_temperature change=min zone={seat}
+(set|turn|put) the temperature [{seat}] to (minimum|the lowest setting|the coldest setting)
+make it as cold as possible [{seat}]
+temperature [{seat}] all the way down
+
+= set_climate change=on
+[please] (turn|switch) on the (air conditioning|ac|heating|heater|climate control)
+(turn|switch) the (air conditioning|ac|heating|heater|climate control) on [please]
+(air conditioning|ac|heating|heater) on [please]
+{can} (turn|switch) on the (air conditioning|ac|heating|heater)
+i (need|want) the (air conditioning|ac|heater|heating) [on]
+(activate|start) the (air conditioning|heating|climate control)
+~ get the ac running
+
+= set_climate change=off
+[please] (turn|switch) off the (air conditioning|ac|heating|heater|climate control)
+(turn|switch) the (air conditioning|ac|heating|heater|climate control) off [again|please]
+(air conditioning|ac|heating|heater) off [please]
+{can} (turn|switch) off the (air conditioning|ac|heating|heater)
+(deactivate|stop) the (air conditioning|heating|climate control)
+~ we don't need the ac any more switch it off
+
+= set_fan value={level} zone={seat}
+[please] (set|turn|put) the (fan|ventilation|blower|fan speed) [{seat}] to [level|speed] {level}
+(fan|ventilation|blower|fan speed) [{seat}] [to|on] [level] {level} [please]
+{can} set the (fan|ventilation) [{seat}] to level {level}
+~ fan level {level} [{seat}] please
+
+= set_fan value={percent} unit=percent zone={seat}
+(set|turn|put) the (fan|ventilation|blower|fan speed) [{seat}] to {percent} percent
+(fan|ventilation|fan speed) [{seat}] [to|at] {percent} percent [please]
+{can} set the (fan|ventilation) [{seat}] to {percent} percent
+
+= set_fan change=up zone={seat}
+[please] turn the (fan|ventilation|blower) [{seat}] up [{bit}]
+turn up the (fan|ventilation|blower|fan speed) [{seat}] [{bit}] [please]
+(increase|raise) the (fan speed|ventilation) [{seat}] [{bit}]
+[please] more air [{seat}]
+(fan|ventilation) [{seat}] [{bit}] (stronger|higher|faster) [please]
+~ i need more air flow [{seat}]
+
+= set_fan change=down zone={seat}
+[please] turn the (fan|ventilation|blower) [{seat}] down [{bit}]
+turn down the (fan|ventilation|blower|fan speed) [{seat}] [{bit}] [please]
+(decrease|reduce|lower) the (fan speed|ventilation) [{seat}] [{bit}]
+[please] less air [{seat}]
+(fan|ventilation) [{seat}] [{bit}] (weaker|lower|slower) [please]
+~ the fan [{seat}] is too strong make it weaker
+
+= set_fan change=on zone={seat}
+[please] (turn|switch) on the (fan|ventilation|blower|fans) [{seat}]
+(turn|switch) the (fan|ventilation|blower|fans) [{seat}] on [please]
+(fan|ventilation|blower) [{seat}] on [please]
+
+= set_fan change=off zone={seat}
+[please] (turn|switch) off the (fan|ventilation|blower|fans) [{seat}]
+(turn|switch) the (fan|ventilation|blower|fans) [{seat}] off [please]
+(fan|ventilation|blower) [{seat}] off [please]
+
+= set_fan change=max zone={seat}
+(fan|ventilation) [{seat}] to (maximum|full power|the highest setting)
+(set|turn|put) the (fan|ventilation|blower) [{seat}] (to maximum|to full power|all the way up|on full blast)
+
+= set_seat_heating change=on zone={seat|chair}
+[please] (turn|switch) on the (seat heating|seat heater|heated seats|seat warmer) [{seat}]
+(turn|switch) the (seat heating|seat heater|seat warmer) [{seat}] on [please]
+(seat heating|seat heater|heated seats) [{seat}] on [please]
+{can} (turn|switch) on the (seat heating|seat heater) [{seat}]
+[please] (heat|warm) [up] {chair}
+i want the seat heating [{seat}] [on]
+~ {can} warm {chair}
+
+= set_seat_heating change=off zone={seat}
+[please] (turn|switch) off the (seat heating|seat heater|heated seats|seat warmer) [{seat}]
+(turn|switch) the (seat heating|seat heater|seat warmer) [{seat}] off [again|please]
+(seat heating|seat heater|heated seats) [{seat}] off [please]
+{can} (turn|switch) off the (seat heating|seat heater) [{seat}]
+~ no more seat heating [{seat}] please
+
+= set_seat_heating value={heat} zone={seat}
+[please] (set|turn|put) the (seat heating|seat heater) [{seat}] to [level] {heat}
+(seat heating|seat heater) [{seat}] [to|on] level {heat} [please]
+{can} set the seat heating [{seat}] to level {heat}
+
+= set_seat_heating change=up zone={seat}
+[please] turn the (seat heating|seat heater) [{seat}] up [{bit}]
+turn up the (seat heating|seat heater) [{seat}] [{bit}] [please]
+(seat heating|seat heater) [{seat}] [{bit}] (higher|warmer) [please]
+
+= set_seat_heating change=down zone={seat}
+[please] turn the (seat heating|seat heater) [{seat}] down [{bit}]
+turn down the (seat heating|seat heater) [{seat}] [{bit}] [please]
+(seat heating|seat heater) [{seat}] [{bit}] lower [please]
+
+= set_seat_heating change=max zone={seat}
+(set|turn|put) the seat heating [{seat}] (to maximum|to the highest level|all the way up)
+seat heating [{seat}] to (maximum|full power|the highest level)
+
+= defrost change=on zone={glass|heater}
+[please] (defrost|defog|de ice|demist) {glass}
+[please] (clear|clean) the (ice|fog|frost) (off|from) {glass}
+[please] (turn|switch) on the {heater}
+(turn|switch) the {heater} on [please]
+{heater} on [please]
+{can} (defrost|defog|clear) {glass}
+~ get the ice off {glass}
+
+= defrost change=off zone={heater|glass}
+[please] (turn|switch) off the {heater}
+(turn|switch) the {heater} off [again|please]
+{heater} off [please]
+stop defrosting {glass}
+
+: glass
+the windscreen > front
+the windshield > front
+the front window > front
+the front windshield > front
+the rear windshield > rear
+the back window > rear
+the rear screen > rear
+
+: heater
+defroster > -
+defrost > -
+front defroster > front
+windscreen heater > front
+rear defroster > rear
+rear window heater > rear
+rear window defroster > rear
+
+# --- windows, boot, light -----------------------------------------------------------------------------
+
+= set_window change=open zone={window}
+[please] open {window}
+[please] roll {window} down
+roll down {window} [please]
+{window} (open|down) [please]
+{can} (open|roll down) {window}
+i (want|would like) to open {window}
+(lower|put down) {window} [please]
+~ let some fresh air in open {window}
+~ wind down {window}
+
+= set_window change=close zone={window}
+[please] (close|shut) {window} [again]
+[please] roll {window} [back] up
+roll up {window} [please]
+{window} (closed|up|shut) [please]
+{can} (close|shut|roll up) {window}
+i (want|would like) to close {window}
+(raise|put up) {window} [please]
+~ there is a draft close {window}
+~ it's getting loud please shut {window}
+
+= set_window value={percent} zone={window}
+(open|set|put) {window} [to] {percent} percent
+{window} [to|at] {percent} percent [open]
+{can} (open|set) {window} to {percent} percent
+
+= set_window value=50 zone={window}
+(open|roll down) {window} (halfway|half way|half)
+{window} (halfway|half) (down|open) [please]
+{can} open {window} halfway
+
+= set_window change=ajar zone={window}
+(open|roll down) {window} (a crack|just a crack|a tiny bit|just a little)
+crack {window} [open] [please]
+{window} (a crack|just a little) open [please]
+{can} (crack {window}|open {window} a crack)
+~ just a small gap for {window} please
+
+= set_trunk change=open
+[please] (open|unlock|pop) the (trunk|boot|tailgate)
+(trunk|boot|tailgate) open [please]
+{can} (open|pop) the (trunk|boot|tailgate)
+i (want|need) to open the (trunk|boot)
+~ let the tailgate up
+
+= set_trunk change=close
+[please] (close|shut) the (trunk|boot|tailgate|trunk lid|boot lid) [again]
+(trunk|boot|tailgate) (closed|shut) [please]
+{can} (close|shut) the (trunk|boot|tailgate) [again]
+i (want|need) to close the (trunk|boot)
+~ put the tailgate down
+
+: lamp
+the light
+the lights
+the interior light
+the interior lights
+the cabin light
+the cabin lights
+the dome light
+the reading light
+the ambient light
+the ambient lighting
+
+: lampword
+light
+lights
+interior light
+interior lights
+cabin light
+dome light
+reading light
+ambient light
+ambient lighting
+
+= set_cabin_light change=on zone={seat}
+[please] (turn|switch) on {lamp} [{seat}]
+(turn|switch) {lamp} [{seat}] on [please]
+{lampword} [{seat}] on [please]
+{can} (turn|switch) on {lamp} [{seat}]
+~ i need some light [{seat}] to read
+
+= set_cabin_light change=off zone={seat}
+[please] (turn|switch) off {lamp} [{seat}]
+(turn|switch) {lamp} [{seat}] off [again|please]
+{lampword} [{seat}] off [please]
+{can} (turn|switch) off {lamp} [{seat}]
+~ no more light [{seat}] please
+
+= set_cabin_light change=up zone={seat}
+[please] (make|turn) {lamp} [{seat}] [{bit}] (brighter|up)
+{lampword} [{seat}] [{bit}] brighter [please]
+[a bit|a little] more light [{seat}] [please]
+brighten {lamp} [{seat}] [{bit}]
+
+= set_cabin_light change=down zone={seat}
+[please] make {lamp} [{seat}] [{bit}] (darker|dimmer)
+{lampword} [{seat}] [{bit}] (darker|dimmer) [please]
+[please] dim {lamp} [{seat}] [{bit}]
+[a bit|a little] less light [{seat}] [please]
+
+= set_cabin_light value={percent} zone={seat}
+(set|dim|turn|put) {lamp} [{seat}] to {percent} percent
+{lampword} [{seat}] [to|at] {percent} percent [please]
+set the brightness [of the interior light] [{seat}] to {percent} percent
+
+= set_cabin_light color={color} zone={seat}
+(set|change|turn|switch|make) {lamp} [{seat}] [to] {color}
+{lampword} [{seat}] [to|in] {color} [please]
+i (want|would like) {lamp} [{seat}] in {color}
+~ paint the ambient lighting [{seat}] {color}
+
+# --- what the car knows -------------------------------------------------------------------------------
+
+= get_vehicle_status item=fuel
+how much (fuel|gas|petrol|diesel) (is left|do we have left|do i have left|is in the tank)
+how full is the tank
+do (i|we) need to (refuel|get gas|fill up) [soon|now]
+(show me|what is) the fuel level
+~ is there enough petrol in the car
+
+= get_vehicle_status item=battery
+how full is the battery
+(show me|what is) the (state of charge|battery level|charge level)
+how much (charge|battery|power) (is left|do we have left|do i have left)
+do i need to charge [soon|now]
+~ is the car charged enough
+
+= get_vehicle_status item=range
+how far can (i|we) [still] (go|drive|get) [on this tank|with this charge]
+(what is|show me) the [remaining|current] range
+how many (miles|kilometers) (are left|can i still drive|do we have left)
+[remaining|current] range [please]
+~ will (the tank|the battery) last another hundred kilometers
+
+= get_vehicle_status item=tire_pressure
+[please] (what is|check|show me|how is) the (tire|tyre) pressure
+is the (tire|tyre) pressure (okay|right|fine)
+do the (tires|tyres) have enough air
+~ display the tyre pressure
+
+= get_vehicle_status item=oil
+[please] (what is|check|show me|how is) the oil level
+do (i|we) need to (add|top up|refill) [the] oil
+is there enough oil [in the engine]
+~ display the oil level
+
+= get_vehicle_status item=inside_temperature
+how warm is it (in here|in the car|inside the car) [right now]
+what temperature do we have (in here|in the car|inside)
+(what is|show me) the (inside|interior|cabin) temperature
+~ how many degrees is it in here
+
+= get_vehicle_status item=windows
+are [all] [the] windows (closed|open|shut)
+is (the sunroof|a window|the back window) [still] (open|closed)
+~ did i leave a window open
+
+= get_vehicle_status item=doors
+are [all] [the] doors (closed|locked|open)
+is (a door|the trunk|the boot|the tailgate) [still] (open|closed)
+~ did i leave a door open
+
+= get_vehicle_status item=speed
+how fast (am i|are we) (going|driving) [right now]
+(what is|show me) (my|the current) speed
+~ what does the speedometer say
+
+= get_vehicle_status item=service
+when is (the next inspection|the next service|the next oil change) [due]
+when does the car need (a service|an inspection|maintenance)
+~ is a check up due soon
+
+= get_vehicle_status
+(show me|what is) the (vehicle status|car status|status of the car|condition of the car)
+is everything (okay|alright|fine) with the car
+how is the car doing
+(vehicle|car) status [please]
+are there any (warnings|error messages) [from the car]
+
+# --- music, phone, navigation -------------------------------------------------------------------------
+
+= media_control action=pause
+[please] pause [the music|the song|the playback|the podcast|the audiobook]
+{can} pause [the music]
+put the music on (pause|hold)
+music pause [please]
+~ hold the music for a moment
+
+= media_control action=resume
+[please] (resume|continue) [the music|the song|the playback|the podcast|the audiobook]
+(keep|continue) playing
+play on [please]
+go on with (the music|the podcast|the audiobook)
+~ let the music run again
+
+= media_control action=stop
+[please] stop [the music|the playback|the podcast|the radio]
+(music|radio|playback) (off|stop) [please]
+[please] (turn|switch) off the (music|radio|podcast)
+(turn|switch) the (music|radio) off
+end the playback
+~ stop playing music
+
+= media_control action=next
+[play] [please] the next (song|track|title)
+next (song|track|title) [please]
+[please] skip [this song|the song|this track]
+{can} skip this (song|track)
+go to the next (song|track)
+~ i don't like this one play the next
+
+= media_control action=previous
+[play] [please] the previous (song|track|title)
+previous (song|track) [please]
+go back (one song|one track|to the last song|to the previous track)
+play the last song again
+~ the song before this one again
+
+= media_control action=repeat
+[please] repeat (the song|this song|this track|that)
+play (this song|the song|that) (again|one more time) [please]
+put this song on repeat
+~ loop this track
+
+= media_control action=shuffle
+(turn|switch) on shuffle [please]
+[please] shuffle (the songs|the playlist|my music|all songs)
+play [the songs|everything] in random order
+~ mix up the songs
+
+= set_volume value={percent}
+[please] (set|turn|put) the (volume|music|sound) to {percent} [percent]
+volume [to|at] {percent} [percent] [please]
+{can} set the volume to {percent} percent
+
+= set_volume change=up value={step}
+turn the (music|volume) up by {step} percent
+(increase|raise) the volume by {step} percent
+
+= set_volume change=down value={step}
+turn the (music|volume) down by {step} percent
+(lower|decrease|reduce) the volume by {step} percent
+
+= set_volume change=up
+[please] turn the (music|radio|sound) up [{bit}]
+[{bit}] louder [please]
+
+= set_volume change=down
+[please] turn the (music|radio|sound) down [{bit}]
+[{bit}] quieter [please]
+
+= set_volume change=unmute
+(unmute|turn the sound back on) [please]
+(turn|switch) the sound on again [please]
+unmute the (music|sound|radio)
+
+= navigate destination={goal|city}
+navigate [me] [please] {goal}
+(take|bring|drive|guide) (me|us) {goal} [please]
+[please] start [the] navigation {goal}
+(route|navigation|directions) {goal} [please]
+i (want|need|would like) to (go|drive|get) {goal}
+we (want|need) to (go|drive|get) {goal}
+how do i get {goal} [from here]
+{can} (navigate|take|guide) me {goal}
+(show me|find) the (fastest|shortest|best) (way|route) {goal}
+~ set {city} as the destination
+~ let's go {goal}
+
+= call_contact name={person|who}
+[please] call {person}
+(phone|ring) {person} [please]
+{can} call {person}
+[please] dial the number of {who}
+i (want|need|would like) to (talk|speak) to {who}
+(make|start) a call to {who}
+i (want|need|have) to call {person}
+~ get {who} on the phone
+~ give {who} a ring
+
+= find_place what={poi}
+(find|search for|look for) [me] {poi} [nearby|near me|on the way|along the route|around here]
+is there {poi} [nearby|near here|around here]
+{can} find [me] {poi} [nearby]
+i need {poi} [nearby]
+show me {poi} (nearby|on the route|near me)
+~ where can i find {poi} around here
+
+= find_place what={nearest}
+where is {nearest}
+how far is [it to] {nearest}
+(find|show me) {nearest}
+
+= find_place what={poi} place={city}
+(find|search for|look for) [me] {poi} in {city}
+is there {poi} in {city}
+where can i find {poi} in {city}
+
+= get_traffic place={road}
+is there [any] (traffic|congestion) on {road}
+is there a traffic jam on {road}
+how is [the] traffic on {road} [right now]
+traffic on {road} [please]
+what does it look like on {road}
+
+= get_traffic place={city}
+how is [the] traffic (in|around) {city}
+is there [any|a lot of] traffic (in|around) {city}
+are there [any] traffic jams (in|around) {city}
+~ is it busy on the roads in {city}
+
+= get_traffic
+is there [any] traffic (on the route|ahead|on the way) [right now]
+are there [any] (traffic jams|delays) (on the route|ahead|on the way) [right now]
+how is [the] traffic [right now|ahead]
+[current] traffic (report|news|information) [please]
+
+# --- something is missing: the car has to ask ---------------------------------------------------------
+
+= ask set_temperature
+[please] (set|change|adjust) the temperature [{seat}]
+temperature [{seat}] [please]
+{can} (change|adjust|set) the temperature [{seat}]
+i want (to change the temperature|a different temperature) [{seat}]
+~ do something about the temperature [{seat}]
+
+= ask set_fan
+[please] (set|change|adjust) the (fan|ventilation|fan speed) [{seat}]
+{can} (change|adjust|set) the (fan|ventilation) [{seat}]
+the (fan|ventilation) [{seat}] please
+~ different fan speed [{seat}] please
+
+= ask set_seat_heating
+[please] (set|change|adjust) the seat heating [{seat}]
+{can} (change|adjust|set) the seat heating [{seat}]
+~ different seat heating level [{seat}] please
+
+= ask set_window
+{window} [please]
+[please] (move|adjust|change) {window}
+{can} (move|adjust) {window}
+~ do something with {window}
+
+= ask set_trunk
+[the] (trunk|boot|tailgate) [please]
+(move|operate) the (trunk|boot|tailgate) [please]
+
+= ask set_cabin_light
+[please] (set|change|adjust) {lamp} [{seat}]
+{can} (change|adjust|set) {lamp} [{seat}]
+~ different (light|lighting) [{seat}] please
+
+= ask set_volume
+[please] (set|change|adjust) the volume
+{can} (change|adjust|set) the volume
+
+= ask navigate
+navigate [me] [please]
+[please] (start|open) [the] (navigation|route guidance|sat nav|navi)
+(navigation|route guidance|sat nav) [on|please]
+[please] (i need|plan|calculate|show me) a [new] route
+(enter|set) a [new] destination
+i (want|need) to (go|drive) somewhere
+~ take me somewhere
+
+= ask find_place
+(find|search for|look for) (something|a place|places) (nearby|around here)
+{can} find something nearby
+what is there around here
+~ look for something along the route
+
+= ask call_contact
+call [somebody|someone] [please]
+[please] (start|make|place) a [phone] call
+i (want|need) to (make a call|call somebody|phone someone)
+[please] dial a number
+phone [call] [please]
+~ i urgently need to reach someone make a call
+
+= ask set_alarm
+(set|create) [me|us] an alarm [please]
+wake (me|us) [up] [please]
+{can} (wake me up|set an alarm [for me])
+i need an alarm [tomorrow|today|on {day}]
+set an alarm for (tomorrow|today|{day})
+~ i want the alarm to go off
+
+: day
+monday
+tuesday
+wednesday
+thursday
+friday
+saturday
+sunday
+
+= ask add_event
+remind me [please] [(tomorrow|today|on {day}|at {n:6-20}|later)]
+(set|create|make) [me] [please] a reminder [(for tomorrow|for {day}|for {n:6-20} o'clock)]
+[please] (add|create|make) an appointment [(for tomorrow|on {day})]
+{can} remind me [of something|about something]
+[please] put a new entry in my calendar [(for tomorrow|for {day})]
+~ i need a memory aid for {day}
+
+# --- the car must not act -----------------------------------------------------------------------------
+
+= decline *14
+# functions that this car does not offer
+[please] (turn|switch) (on|off) the (windshield wipers|wipers|headlights|high beams|fog lights|hazard lights|cruise control|steering wheel heating|lane assist|seat ventilation|seat massage|parking lights|engine)
+(wipers|headlights|high beam|fog lights|hazard lights|cruise control|steering wheel heating|seat massage|engine|parking assistant) (on|off) [please]
+(signal|indicate) (left|right)
+[please] (fold|unfold) the (mirrors|side mirrors|rear seats|back seats)
+[please] (move|adjust) (my seat|the seat|the driver's seat|the steering wheel|the rear view mirror) (forward|back|backwards|up|down)
+[please] (lock|unlock) (the doors|the car|the door|my door)
+(doors|car) (lock|unlock) [please]
+[please] open the (fuel cap|hood|bonnet|glove box|door|driver's door|doors)
+(honk|honk the horn|sound the horn) [please]
+[please] (park|unpark) [the car] [here|there]
+(drive|go|slow down|brake|speed up|pull over) [please|now] [faster|slower]
+overtake (the truck|the car in front|this guy) [please]
+set the (cruise control|speed) to {n:40-120}
+[please] (switch|shift) (to sport mode|to eco mode|to comfort mode|into third gear|into reverse)
+[please] (cancel|stop|end) the (navigation|route guidance|route)
+(hang up|end the call|answer the call|take the call) [please]
+read [me] [please] (my messages|the last message|the text from {who}) [to me]
+(send|text|write) {who} [please] a (message|text|voice message)
+[please] (start|turn on) (the dashcam|the rear view camera|a video recording)
+take a (photo|picture|video) [please]
+[please] (connect|pair) my phone [to the car]
+(wash|wipe) the (windshield|windscreen) [please]
+~ (raise|lower) the suspension [please]
+~ (activate|deactivate) the (child lock|alarm system|start stop system)
+# things at home or somewhere else
+(turn|switch) (on|off) the (lights|heating|fan|air conditioning) (in the living room|in the kitchen|in the bedroom|at home|in the office|in the bathroom|in the basement|in the kids room)
+(open|close) the (window|windows|blinds|shutters|curtains) (in the living room|in the kitchen|in the bedroom|at home|in the office|in the bathroom)
+set the heating (in the living room|in the kitchen|in the bedroom|at home|in the bathroom) to {temp} degrees
+[please] (open|close) the (garage door|front gate|garden gate)
+(turn|switch) (on|off) the (tv|television|washing machine|oven|stove|coffee machine|vacuum cleaner)
+~ is the (light|heating|stove) at home still on
+# told, not asked for
+(yesterday|this morning|last week|earlier) (the window|the trunk|the sunroof|the tailgate) was open [all night|again]
+(yesterday|last winter|earlier) the (heating|air conditioning|seat heating|fan) (was broken|broke down|was too loud|stopped working)
+(my brother|my wife|my husband|my colleague|my daughter|my boss) always (has the window open|has the heating on full|turns the music up|leaves the light on|opens the sunroof)
+(my neighbor|my sister|he|she) (said|told me) (open the window|call me|the music is too loud|navigate to {city}|turn up the heating)
+it (was|is) (always|too|really) (cold|warm|loud|dark) (at the hotel|at the office|on the train|on the plane|in our office)
+(the window|the air conditioning|the alarm|the radio|the seat heating|the music) (annoyed me|looks nice|is new|was expensive|is practical|was already on yesterday)
+we (were|went|are going|always go) to {city} (last year|in the summer|every year|again soon)
+i (was|used to be|was often) in {city} (yesterday|last year|as a child)
+i [already] (called {who}|talked to {who}|set the alarm|filled up the tank|washed the car) (yesterday|this morning|earlier)
+(the weather forecast|the music|the audiobook|the podcast) (yesterday|earlier|this morning) was (good|boring|exciting|wrong)
+(i used to live|my sister lives|it is nice|there was traffic) in {city}
+~ (last time|back then|the other day) (the window|the tailgate|the sunroof) got stuck
+~ {who} (is always cold|likes loud music|often drives to {city})
+# the opposite of a command
+(do not|don't|please don't|never) (open|close|touch|roll down) {window} [now|yet]
+leave (the window|the windows|the sunroof|the tailgate|the trunk) (closed|open|as it is|alone)
+leave (the heating|the temperature|the music|the light|the volume|the air conditioning) (as it is|alone|on|like that)
+(do not|don't|please don't) (turn off|turn on|turn up|turn down) (the heating|the music|the fan|the air conditioning|the light|the radio)
+(do not|don't|please don't) call {person} [now|yet]
+(do not|don't|please don't) (navigate|drive|take me) {goal}
+(i don't want|you don't need) to (open|close|change|touch) (the window|the heating|the light|the music|the alarm)
+you should not (open|close|change|touch) (the window|the heating|the light|the music|the alarm)
+no not (the window|the heating|the music|the light)
+~ hands off (the heating|the window|the air conditioning|the radio)
+~ (the window|the heating|the light) stays (closed|off|on|like this)
+# questions about things, not requests
+(how does|why does) (an air conditioner|a seat heater|a sunroof|a tailgate|a heat pump) (work|break|make noise)
+(what does|how much does) (a new windshield|a seat heater|a sunroof|a set of tires|a new tailgate) cost
+who invented the (window|air conditioner|seat heater|radio|windshield wiper)
+why is (the heating|the window|the air conditioning|the light) [always] (so loud|broken|not working|so slow)
+(can you|may one|should you) (open the window|open the sunroof|open the trunk) (in winter|while driving|on the motorway)
+what (color|material) is (the window|the tailgate|the seat|the sunroof)
+(is a seat heater|are air conditioners|are sunroofs) (healthy|harmful|useful|expensive)
+~ (does|do) (the seat heating|the air conditioning|the lights) use much power
+# talk in the car
+look at (that house|that car|the dog|the mountain|the bridge) over there
+(i am|we are|the kids are) (tired|hungry|almost there|late|in a good mood|on vacation)
+(thanks|thank you|great|all right|perfect|okay|fine) [that's enough|that's all|car]
+(good morning|hello|good evening|hi there|bye|see you later) [car|everybody]
+(how are you|what are you doing|who are you|what's your name|do you like me|are you a human)
+tell me (a joke|something funny|a poem|what you can do)
+(the food|the movie|the game|the party) (yesterday|today|last night) was (great|boring|delicious|long)
+(do you have|did we pack|did you forget) (the keys|the milk|the sunglasses|the charger|the jackets)
+(we have to|i have to) (go shopping|get the milk|take out the trash|go to the hairdresser|pack) (later|tomorrow|today)
+~ (watch out|careful|attention) (the light is red|he is braking|there is a cyclist)
+~ (are you|is anybody) (hungry|thirsty|tired)
+
+# --- second version: more kinds of sentences, written after the first training had been checked on the development set ---
+# (only for training; the development set did not change, so both trainings can be compared)
+
+= decline *11
+# the thing is only described
+(the window|the sunroof|the trunk|the tailgate) is (already|finally) (open|closed)
+(the heating|the light|the music|the radio|the fan|the air conditioning) is (already|finally) (on|off|running)
+(the heating|the music|the light|the fan|the window|the sunroof) can stay (on|off|open|closed|like that)
+(keep|leave) (the window|the sunroof|the trunk) (shut|closed|open) [for now|please]
+i (like|love|hate|miss) (the light in here|the music|the new seats|this song|the sunroof|the seat heating)
+(the window|the trunk|the sunroof|the fan) (makes a strange noise|is dirty|has a scratch|is leaking|needs to be cleaned)
+(somebody|the garage|my dad) (has to|should|will) (repair|clean|check) (the window|the heating|the air conditioning|the trunk)
+who (opened the window|turned on the light|turned up the heating|changed the station|closed the trunk)
+why did you (open the window|turn on the light|stop the music|turn off the heating|call him)
+(when it rains|when i get tired|when it gets dark|in the winter) i [usually] (close the window|turn on the light|turn the music up|use the seat heating)
+(maybe|perhaps) (we should|i will|we could) (open the window|turn on the heating|listen to music|stop somewhere) (later|tomorrow|after the break)
+i thought (the window|the trunk|the light|the radio) was (open|closed|on|off)
+# questions about the car
+how (often|long) (does the air conditioning need a service|does the battery last|may i use the seat heating|does the defroster take)
+is it (allowed|dangerous|legal|bad) to (drive with an open window|open the sunroof in the rain|leave the light on|drive with loud music)
+(which|what) (button|switch|lever) is for (the seat heating|the window|the light|the fan|the trunk)
+where is the (switch|button|fuse) for (the seat heating|the sunroof|the interior light|the trunk|the fan)
+does (this car|the car|your car) have (a sunroof|seat heating|a radio|air conditioning|ambient light)
+# more functions that this car does not offer
+[please] (turn|switch) (on|off) the (massage function|head up display|rain sensor|parking sensors|auto hold|traction control|wifi|hotspot|bluetooth|turn signal|trailer mode|night vision|mirror heating|instrument cluster|screen)
+[please] (open|close) the (charging port|charging flap|center console|cup holder|roof box|roller cover)
+[please] (start|stop) (charging|the engine|the parking assistant|the update|the automatic car wash mode)
+[please] (order|get) me a (taxi|pizza|coffee|burger)
+[please] (book|reserve) (a table|a hotel room|a parking space|a charging station) [for tonight|for tomorrow|for two]
+(pay for the parking|pay the toll|buy a ticket|pay for the fuel)
+how do you say (good morning|thank you|where is the station) in (french|italian|spanish)
+(what|how much) is {n:2-90} (plus|times|minus) {n:2-30}
+[please] (save|remember) (this place|my seat position|this station|where i parked)
+# things of other people and other devices
+in (my old car|the rental car|the other car) (the window|the seat heating|the trunk|the radio) (was better|never worked|opened by itself)
+(my phone|my laptop|the tablet) is (too loud|too bright|empty|off)
+[please] (turn|switch) (on|off) (my phone|my laptop|the tablet|the headphones)
+(the neighbors|the people over there|the guy next to us) (have their window open|play loud music|have their lights on)
+(she|he) (asked|wants to know) (if the window is open|where we are going|whether the heating is on)
+# taken back
+(actually|no|stop|wait|oh) (forget it|never mind|not now|leave it)
+(that was wrong|i did not mean that|that was not for you|i was not talking to you)

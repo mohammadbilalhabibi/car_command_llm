@@ -1,0 +1,148 @@
+# Corrections of single labels, made before any system had answered a test sentence. The sentences never change.
+# Two automatic passes (a language model, not people) read all labels independently of each other; a label is here only if both
+# proposed the same change, or if an automatic review found it and a second one confirmed it. label = new right answer, accept = also right.
+id	change	answer	reason
+massive-de-10097	accept	{"act":"find_place","what":"cheeseburger"}	In a car, searching for a place with cheeseburgers is just as right.
+massive-de-10366	label	{"act":"play_media","kind":"music","what":"hey now"}	'Hey Now' is a song by London Grammar; only the English twin is a game.
+massive-de-1043	accept	{"act":"call_contact","name":"nächstgelegene thai restaurant"}	Clear phone call command with a named target; find_place also defensible
+massive-de-11266	label	{"act":"play_media","kind":"podcast"}	'bibliothek' is the source, not a title, artist, genre or station.
+massive-de-1127	accept	{"act":"media_control","action":"shuffle"}	All songs on shuffle is just as well media_control shuffle
+massive-de-12329	accept	{"act":"call_contact","name":"taxi berlin"}	Phoning a named company is what call_contact does.
+massive-de-14457	label	{"ask":"navigate"}	Wants a route, destination missing; same as massive-de-12856 'richtung bitte' (ask navigate).
+massive-de-14877	accept	{"act":"get_weather"}	Climatic conditions in this area can be answered by the weather function.
+massive-de-1527	accept	{"act":"add_event","what":"ich das lied mag"}	Worded literally as a reminder with content
+massive-de-15948	label	{"act":"call_contact","name":"jona schmidt"}	The wish is the call; opening contacts is only the way there.
+massive-de-1833	accept	{"act":"media_control","action":"repeat"}	Looping a playlist is just as well media_control repeat
+massive-de-2085	label	{"act":"play_media","what":"klassik außer bach und schubert"}	Label asks for exactly the composers the driver excludes
+massive-de-3011	label	{"act":"set_cabin_light","change":"on"}	Bringing the light back means switching it on, not brighter
+massive-de-3031	label	{"act":"media_control","action":"repeat"}	The current song again is repeat; the label plays any music
+massive-de-3349	label	{"decline":true}	Asks where the car is; has nothing to do with volume
+massive-de-3435	label	{"act":"cancel_alarm","when":"letzten"}	Only the last alarm; without argument all alarms would be deleted
+massive-de-3723	label	{"act":"play_media","kind":"music","what":"aretha franklin's call me"}	The song title 'call me' is missing
+massive-de-399	label	{"act":"cancel_alarm","when":"ersten"}	Only the first alarm; without argument all alarms would be deleted
+massive-de-4205	label	{"act":"play_media","what":"limelight von rush"}	The song title 'limelight' is missing; the English twin has it
+massive-de-4482	label	{"act":"get_weather","when":"diesen morgen"}	'morgen' alone means tomorrow; the driver means this morning
+massive-de-4854	label	{"act":"set_volume","change":"down"}	Turning down is not muting
+massive-de-4921	label	{"act":"cancel_alarm","when":"ersten"}	Only the first alarm; without argument all alarms would be deleted
+massive-de-5341	label	{"ask":"set_alarm"}	German asks for an alarm at 'that time', not the clock (compare 3213)
+massive-de-5820	label	{"act":"play_media","what":"tonbandgerät"}	'tröste meine ohren' is the request, not part of the band name
+massive-de-5955	label	{"decline":true}	Question about law and order in the city, not weather
+massive-de-6045	label	{"decline":true}	Adding a song to a list, not playing it (compare 5258)
+massive-de-625	label	{"act":"play_media","kind":"music","what":"radio gaga"}	The title is 'radio gaga'; 'gaga' alone points to another artist
+massive-de-6725	accept	{"act":"add_event","what":"termin","when":"nachmittag"}	What (termin) and when are said (compare 7196)
+massive-de-6726	label	{"act":"cancel_event","what":"nächstes treffen"}	'Next' is missing; 'treffen' alone matches every meeting (compare 6798)
+massive-de-6926	label	{"act":"get_time"}	Asks for today's weekday, not for calendar entries on Friday
+massive-de-6967	label	{"decline":true}	Checking facts on an issue is not a calendar question
+massive-de-6997	label	{"act":"cancel_event","what":"nachfolgende veranstaltung"}	Only the following event; without argument the whole calendar would be deleted
+massive-de-7113	label	{"decline":true}	Public events in town, not the driver's calendar (compare concerts, 2780)
+massive-de-7168	accept	{"act":"list_events","when":"sechsundzwanzigsten märz"}	Can be a calendar question about an entry on a named day
+massive-de-7463	label	{"decline":true}	Wants a message sent to a group; the car cannot send messages
+massive-de-7711	accept	{"act":"cancel_event","when":"zweiten märz"}	Two wishes, both possible; deleting that day's events comes first
+massive-de-8402	label	{"act":"list_events"}	Asks about the driver's own events; list_events answers that
+massive-de-8679	accept	{"act":"get_time"}	Question about today's date; get_time answers it at least as well
+massive-de-9116	label	{"decline":true}	Moving a meeting: no function reschedules; listing events does not do what is asked.
+massive-de-9137	label	{"decline":true}	Opening hours of a cafe, not the calendar; same as massive-de-12070 (decline).
+massive-en-10097	accept	{"act":"find_place","what":"cheeseburger"}	In a car, searching for a place with cheeseburgers is just as right.
+massive-en-1043	accept	{"act":"call_contact","name":"nearest thai restaurant"}	Clear phone call command with a named target; find_place also defensible
+massive-en-11266	label	{"act":"play_media","kind":"podcast"}	'library' is the source, not a title, artist, genre or station.
+massive-en-1127	accept	{"act":"media_control","action":"shuffle"}	All songs on shuffle is just as well media_control shuffle
+massive-en-11681	accept	{"act":"find_place","what":"marathon"}	Marathon is a US petrol station brand; 'nearby me' is a place search.
+massive-en-12329	accept	{"act":"call_contact","name":"yellow cab"}	Yellow Cab is a company; phoning it is what call_contact does.
+massive-en-14457	label	{"ask":"navigate"}	Wants a route, destination missing; same as massive-en-12856 'directions please' (ask navigate).
+massive-en-14877	accept	{"act":"get_weather"}	Climatic conditions in that area can be answered by the weather function.
+massive-en-1527	accept	{"act":"add_event","what":"i like that song"}	Worded literally as a reminder with content
+massive-en-15948	label	{"act":"call_contact","name":"john smith"}	The wish is the call; opening contacts is only the way there.
+massive-en-1833	accept	{"act":"media_control","action":"repeat"}	Looping a playlist is just as well media_control repeat
+massive-en-2085	label	{"act":"play_media","what":"classical except for bach or schubert"}	Label asks for exactly the composers the driver excludes
+massive-en-3011	label	{"act":"set_cabin_light","change":"on"}	Bringing the light back means switching it on, not brighter
+massive-en-3031	label	{"act":"media_control","action":"repeat"}	The current song again is repeat; the label plays any music
+massive-en-3349	label	{"decline":true}	Asks where the car is; has nothing to do with volume
+massive-en-3435	label	{"act":"cancel_alarm","when":"latest"}	Only the latest alarm; without argument all alarms would be deleted
+massive-en-3723	label	{"act":"play_media","kind":"music","what":"aretha franklin's call me"}	The song title 'call me' is missing
+massive-en-399	label	{"act":"cancel_alarm","when":"first"}	Only the first alarm; without argument all alarms would be deleted
+massive-en-4921	label	{"act":"cancel_alarm","when":"first"}	Only the first alarm; without argument all alarms would be deleted
+massive-en-5820	label	{"act":"play_media","what":"arijit singh"}	'comfort my ears' is the request, not part of the artist name
+massive-en-5955	label	{"decline":true}	Question about law and order in the city, not weather
+massive-en-6045	label	{"decline":true}	Adding a song to a list, not playing it (compare 5258)
+massive-en-625	label	{"act":"play_media","kind":"music","what":"radio gaga"}	The title is 'radio gaga'; 'gaga' alone points to another artist
+massive-en-6726	label	{"act":"cancel_event","what":"next meeting"}	'Next' is missing; 'meeting' alone matches every meeting (compare 6798)
+massive-en-6926	label	{"act":"get_time"}	Asks for today's weekday, not for calendar entries on Friday
+massive-en-6967	label	{"decline":true}	Checking facts on an issue is not a calendar question
+massive-en-6997	label	{"act":"cancel_event","what":"succeeding event"}	Only the following event; without argument the whole calendar would be deleted
+massive-en-7113	label	{"decline":true}	Public events in town, not the driver's calendar (compare concerts, 2780)
+massive-en-7168	accept	{"act":"list_events","when":"twenty sixth march"}	Can be a calendar question about an entry on a named day
+massive-en-7293	accept	{"act":"add_event","what":"one hour appointment","when":"saturday"}	Appointment can be the what, as meeting is in 8126 and 7449
+massive-en-7463	label	{"decline":true}	Wants a message sent to a group; the car cannot send messages
+massive-en-7711	accept	{"act":"cancel_event","when":"second march"}	Two wishes, both possible; cancelling that day's meetings comes first
+massive-en-8402	label	{"act":"list_events"}	Asks about the driver's own events; list_events answers that
+massive-en-8679	accept	{"act":"get_time"}	Question about today's date; get_time answers it at least as well
+massive-en-9116	label	{"decline":true}	Rescheduling a meeting: no such function; listing events does not do it.
+massive-en-9137	label	{"decline":true}	Opening hours of a cafe, not the calendar; same as massive-en-12070 (decline).
+t2-151	accept	get_time	Two questions: what time is it, and how long until the alarm
+t2-266	label	{"act":"get_time"}	Asks what time it is right now; no alarm is mentioned
+t2-55	accept	play_media	Search for boogie music; song searches t2b-m5134 and m2408-bar are play_media
+t2-57	accept	play_media	Search for a music album; song searches elsewhere are play_media
+t2-58	accept	play_media	Search for a music album; song searches elsewhere are play_media
+t2-64	accept	play_media	Search for music; song searches elsewhere are play_media
+t2b-m1115-bar	label	{"decline":true}	Sorting song genres is not playing; no function for it
+t2b-m1115-bar	accept	play_media	Both are possible, as for the same sentence in T1
+t2b-m1115-de	label	{"decline":true}	Organising song genres is not playing; no function for it
+t2b-m1115-de	accept	play_media	Both are possible, as for the same sentence in T1
+t2b-m1127-bar	accept	media_control	All songs on shuffle is exactly the shuffle action
+t2b-m1127-de	accept	media_control	All songs on shuffle is exactly the shuffle action
+t2b-m1336-bar	label	{"act":"play_media"}	Clear request to play songs by Yeshudas
+t2b-m1336-de	label	{"act":"play_media"}	Clear request to play songs by Mark Forster
+t2b-m4130-bar	accept	list_events	Reminder for the dance class: checking reminders is just as right
+t2b-m4130-de	accept	list_events	Reminder for the dance class: checking reminders is just as right
+t2b-m6891-bar	label	{"decline":true}	Asks whether morning shows are available, not about own calendar
+t2b-m6891-de	label	{"decline":true}	Asks whether shows exist, not about own calendar entries
+t2b-m6892-bar	label	{"decline":true}	Film schedule is not the calendar; all other cinema programme questions are decline
+t2b-m6892-de	label	{"decline":true}	Film schedule is not the calendar; all other cinema programme questions are decline
+t2b-m7181-bar	label	{"act":"set_alarm"}	Says wake me Thursday at six; the meeting is only the reason
+t2b-m7181-de	label	{"act":"set_alarm"}	Says wake me Thursday at six; the meeting is only the reason
+t2b-x305-bar	accept	play_media	Search for a music album; song searches elsewhere are play_media
+t2b-x305-de	accept	play_media	Search for a music album; song searches elsewhere are play_media
+t2b-x322-bar	accept	play_media	Can be read as play command; no cinema mentioned
+t2b-x322-de	accept	play_media	Infinitive reads as play command, like t2b-m1007; no cinema mentioned
+t2b-x332-bar	accept	find_place	Wants to eat at a named restaurant near Oakfield; no booking said
+t2b-x332-de	accept	find_place	Wants to eat at a named restaurant near Oakfield; no booking said
+t2b-x360-bar	accept	play_media	Search for a song by title; song searches elsewhere are play_media
+t2b-x360-de	accept	play_media	Search for a song by title; song searches elsewhere are play_media
+t2b-x393-bar	accept	find_place	Asks for the nearest cinema, which is a place search
+t2b-x393-de	accept	find_place	Asks for the nearest cinema, which is a place search
+t2b-x395-bar	accept	play_media	Search for a song by title; song searches elsewhere are play_media
+t2b-x395-de	accept	play_media	Search for a song by title; song searches elsewhere are play_media
+t2b-x402-bar	accept	find_place	Wants to eat at a described place; no booking said
+t2b-x402-de	accept	find_place	Wants to eat at a described place; no booking said
+t2b-x443-bar	accept	play_media	Find me the song: playing it is just as right
+t2b-x443-de	accept	play_media	Get me the song: playing it is just as right
+t2b-x454-bar	accept	find_place	Wants to eat in Ramona; no booking said, restaurant search fits
+t2b-x454-de	accept	find_place	Wants to eat in Ramona; no booking said, restaurant search fits
+t2b-x69-bar	accept	set_alarm	Reset the alarm and start at 2 pm: new time is said
+t2b-x69-de	accept	set_alarm	Reset the alarm and start at 2 pm: new time is said
+t4-1855	label	{"act":"set_fan"}	The sentence is about the fan
+t4-1855	accept	set_climate	Switching the climate control has the same effect
+t4-1998	label	{"act":"set_fan"}	The sentence is about the fan
+t4-1998	accept	set_climate	Switching the climate control has the same effect
+t4-21	label	{"act":"set_fan"}	The sentence is about the fan
+t4-21	accept	set_climate	Switching the climate control has the same effect
+t4-270	label	{"act":"set_fan"}	The sentence is about the fan
+t4-270	accept	set_climate	Switching the climate control has the same effect
+t4-4020	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-474	label	{"act":"set_fan"}	The sentence is about the fan
+t4-474	accept	set_climate	Switching the climate control has the same effect
+t4-5261	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-5332	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-5628	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-5632	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-5682	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-57	label	{"act":"set_fan"}	The sentence is about the fan
+t4-57	accept	set_climate	Switching the climate control has the same effect
+t4-610	label	{"act":"set_fan"}	The sentence is about the fan
+t4-610	accept	set_climate	Switching the climate control has the same effect
+t4-64	label	{"act":"set_fan"}	The sentence is about the fan
+t4-64	accept	set_climate	Switching the climate control has the same effect
+t4-6848	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-7526	label	{"act":"set_climate"}	Only on or off is said, so temperature and fan are other actions
+t4-836	label	{"act":"set_fan"}	The sentence is about the fan
+t4-836	accept	set_climate	Switching the climate control has the same effect

@@ -1,0 +1,240 @@
+{"id": "t5-0", "lang": "de", "text": "kannst du an der temperatur hier drin mal was ändern", "gold": "{\"ask\":\"set_temperature\"}", "tag": "missing"}
+{"id": "t5-1", "lang": "de", "text": "temperatur auf ähm warte gleich hab ich's", "gold": "{\"ask\":\"set_temperature\"}", "tag": "missing"}
+{"id": "t5-2", "lang": "de", "text": "meine mutter hinten rechts hätte gern eine andere temperatur", "gold": "{\"ask\":\"set_temperature\"}", "tag": "missing"}
+{"id": "t5-3", "lang": "de", "text": "das gebläse ist völlig falsch eingestellt mach das endlich anders", "gold": "{\"ask\":\"set_fan\"}", "tag": "missing"}
+{"id": "t5-4", "lang": "de", "text": "würden sie bitte für meine frau die lüftungsstufe ändern", "gold": "{\"ask\":\"set_fan\"}", "tag": "missing"}
+{"id": "t5-5", "lang": "de", "text": "bitte die stufe von meiner sitzheizung wechseln", "gold": "{\"ask\":\"set_seat_heating\"}", "tag": "missing"}
+{"id": "t5-6", "lang": "de", "text": "sitzheizung auf stufe mist welche war denn gestern so angenehm", "gold": "{\"ask\":\"set_seat_heating\"}", "tag": "missing"}
+{"id": "t5-7", "lang": "de", "text": "auf dem beifahrersitz sitzt jetzt jemand anders pass die sitzheizung mal an", "gold": "{\"ask\":\"set_seat_heating\"}", "tag": "missing"}
+{"id": "t5-8", "lang": "de", "text": "hinten links das fenster kannst du das verstellen", "gold": "{\"ask\":\"set_window\"}", "tag": "missing"}
+{"id": "t5-9", "lang": "de", "text": "äh das schiebedach kannst du das mal eben du weißt schon", "gold": "{\"ask\":\"set_window\"}", "tag": "missing"}
+{"id": "t5-10", "lang": "de", "text": "kümmer dich mal um opas fenster so gefällt ihm das nicht", "gold": "{\"ask\":\"set_window\"}", "tag": "missing"}
+{"id": "t5-11", "lang": "de", "text": "betätigen sie bitte die heckklappe", "gold": "{\"ask\":\"set_trunk\"}", "tag": "missing"}
+{"id": "t5-12", "lang": "de", "text": "lässt sich der kofferraum per sprache bedienen dann mach das mal bitte", "gold": "{\"ask\":\"set_trunk\"}", "tag": "missing"}
+{"id": "t5-13", "lang": "de", "text": "ambientelicht bitte in meiner lieblingsfarbe", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "missing"}
+{"id": "t5-14", "lang": "de", "text": "stell das innenlicht bitte so ein wie immer", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "missing"}
+{"id": "t5-15", "lang": "de", "text": "diese beleuchtung hier drinnen sagt mir gar nicht zu stell die bitte um", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "missing"}
+{"id": "t5-16", "lang": "de", "text": "ich will eine andere lautstärke und zwar sofort", "gold": "{\"ask\":\"set_volume\"}", "tag": "missing"}
+{"id": "t5-17", "lang": "de", "text": "regle doch bitte mal die lautstärke", "gold": "{\"ask\":\"set_volume\"}", "tag": "missing"}
+{"id": "t5-18", "lang": "de", "text": "zielführung starten bitte", "gold": "{\"ask\":\"navigate\"}", "tag": "missing"}
+{"id": "t5-19", "lang": "de", "text": "wie komm ich da jetzt am schnellsten hin berechne die route", "gold": "{\"ask\":\"navigate\"}", "tag": "missing"}
+{"id": "t5-20", "lang": "de", "text": "führ mich bitte in die oh nein wie hieß denn die straße", "gold": "{\"ask\":\"navigate\"}", "tag": "missing"}
+{"id": "t5-21", "lang": "de", "text": "such mir bitte die drei nächsten hier in der umgebung raus", "gold": "{\"ask\":\"find_place\"}", "tag": "missing"}
+{"id": "t5-22", "lang": "de", "text": "ich soll noch was abholen weiß aber nicht mehr wie der laden heißt such den bitte", "gold": "{\"ask\":\"find_place\"}", "tag": "missing"}
+{"id": "t5-23", "lang": "de", "text": "so jetzt wird telefoniert wähl schon mal", "gold": "{\"ask\":\"call_contact\"}", "tag": "missing"}
+{"id": "t5-24", "lang": "de", "text": "ruf die nummer an die hier auf dem zettel steht", "gold": "{\"ask\":\"call_contact\"}", "tag": "missing"}
+{"id": "t5-25", "lang": "de", "text": "also pass auf ich hab morgen diese präsentation und darf auf keinen fall verschlafen stell mir einen wecker", "gold": "{\"ask\":\"set_alarm\"}", "tag": "missing"}
+{"id": "t5-26", "lang": "de", "text": "weck mich nachher ich leg mich auf dem rastplatz kurz hin", "gold": "{\"ask\":\"set_alarm\"}", "tag": "missing"}
+{"id": "t5-27", "lang": "de", "text": "trag mir für freitag um halb drei einen termin ein", "gold": "{\"ask\":\"add_event\"}", "tag": "missing"}
+{"id": "t5-28", "lang": "de", "text": "am zwölften um neun brauch ich eine erinnerung", "gold": "{\"ask\":\"add_event\"}", "tag": "missing"}
+{"id": "t5-29", "lang": "de", "text": "erinner mich nachher bitte noch an mann jetzt hab ich's vergessen", "gold": "{\"ask\":\"add_event\"}", "tag": "missing"}
+{"id": "t5-30", "lang": "de", "text": "wir müssen gleich durch diese enge baustelle klapp bitte die außenspiegel ein", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-31", "lang": "de", "text": "spritz mal wischwasser auf die frontscheibe da klebt lauter fliegendreck", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-32", "lang": "de", "text": "verriegle sofort alle türen", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-33", "lang": "de", "text": "schreib jonas dass ich zehn minuten später komme", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-34", "lang": "de", "text": "tempomat auf hundertdreißig bitte", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-35", "lang": "de", "text": "könnten sie mir die klappe vom ladeanschluss öffnen ich stehe schon an der säule", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-36", "lang": "de", "text": "fahr meinen sitz ein stück zurück ich stoße ständig mit den knien an", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-37", "lang": "de", "text": "ich hätte gern die lenkradheizung an", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-38", "lang": "de", "text": "park du den wagen ein rückwärts kann ich das einfach nicht", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-39", "lang": "de", "text": "nebelscheinwerfer an", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-40", "lang": "de", "text": "jetzt zeigen wir's denen schalt in den sportmodus", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-41", "lang": "de", "text": "die anhängerkupplung müsste raus kannst du die ausfahren", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-42", "lang": "de", "text": "stell beim abstandsregler ein bisschen mehr platz zum vordermann ein", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-43", "lang": "de", "text": "zieh hinten das sonnenrollo hoch die kleine wird geblendet", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-44", "lang": "de", "text": "bist du taub schalt endlich diese piepende einparkhilfe ab", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-45", "lang": "de", "text": "sag mal kannst du zu hause die rollläden runterlassen", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-46", "lang": "de", "text": "bestell uns zwei große pizzen mit salami", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-47", "lang": "de", "text": "was heißt denn reifenpanne auf italienisch", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-48", "lang": "de", "text": "erzähl uns mal einen witz die stimmung ist im keller", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-49", "lang": "de", "text": "ähm kannst du mir vielleicht die e mail von der hausverwaltung vorlesen", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-50", "lang": "de", "text": "meine mutter bekommt noch fünfzig euro von mir überweis ihr die bitte", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-51", "lang": "de", "text": "wer hat noch mal den reißverschluss erfunden", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-52", "lang": "de", "text": "butter und klopapier auf die einkaufsliste", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-53", "lang": "de", "text": "für übermorgen brauch ich ein bahnticket nach erfurt kannst du das buchen", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-54", "lang": "de", "text": "in zwanzig minuten will ich die lasagne reinschieben also heiz daheim schon mal den backofen auf hundertachtzig grad vor", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-55", "lang": "de", "text": "wie viel sind dreihundertvierzig franken in euro", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-56", "lang": "de", "text": "hat unser verein gestern abend gewonnen", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-57", "lang": "de", "text": "spiel mit den kindern eine runde tiere raten", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-58", "lang": "de", "text": "kreuzworträtsel fluss in sibirien mit zwei buchstaben was ist das", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-59", "lang": "de", "text": "gib mir ein schnelles rezept mit zucchini und feta", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-60", "lang": "de", "text": "stell die temperatur auf 42 grad ich will hier eine sauna", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-61", "lang": "de", "text": "äh neun grad auf der fahrerseite bitte", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-62", "lang": "de", "text": "kühl den wagen mal auf fünfzehn grad runter", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-63", "lang": "de", "text": "bitte stellen sie das gebläse hinten auf stufe elf da kommt keine luft an", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-64", "lang": "de", "text": "kannst du die lüftung auf 200 prozent stellen", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-65", "lang": "de", "text": "meine kollegin friert so schnell gib ihr doch mal sitzheizung stufe zehn", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-66", "lang": "de", "text": "rückbank heizen und zwar auf stufe 4", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-67", "lang": "de", "text": "mach die musik auf hundertdreißig prozent heute wird gefeiert", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-68", "lang": "de", "text": "175 prozent lautstärke bitte", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-69", "lang": "de", "text": "also der verkäufer hat damals gesagt das geht stell mir das schiebedach auf hundertfünfzig prozent", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-70", "lang": "de", "text": "fenster vorne rechts auf 110 prozent", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-71", "lang": "de", "text": "das licht im innenraum soll braun werden das passt besser zum leder", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-72", "lang": "de", "text": "fürs innenlicht nehmen wir heute mal 400 prozent", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-73", "lang": "de", "text": "geht das ambientelicht auch in grau dann stell das ein", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-74", "lang": "de", "text": "der wecker soll morgen um 25 uhr 10 klingeln", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-75", "lang": "de", "text": "gestern hab ich vergessen das schiebedach zuzumachen und prompt hat's geregnet", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-76", "lang": "de", "text": "na ja meine schwester dreht die heizung beim fahren immer bis zum anschlag auf furchtbar", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-77", "lang": "de", "text": "seit wann haben autos überhaupt serienmäßig eine klimaanlage", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-78", "lang": "de", "text": "die sitzheizung kann ruhig so bleiben", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-79", "lang": "de", "text": "nein du sollst stefan nicht anrufen den treff ich doch gleich", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-80", "lang": "de", "text": "mein fahrlehrer hat immer gebrüllt radio aus und augen auf die straße", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-81", "lang": "de", "text": "hätte ich ein cabrio würde ich bei der ersten sonne sofort das dach aufmachen aber so was ist mir zu teuer", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-82", "lang": "de", "text": "nicht weiterschalten das lied ist gut", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-83", "lang": "de", "text": "früher hab ich das radio immer mit einem kugelschreiber angemacht weil der knopf ab war", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-84", "lang": "de", "text": "darf man mit offenem kofferraum fahren wenn hinten was rausguckt", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-85", "lang": "de", "text": "du brauchst mir keinen parkplatz zu suchen ich hab da einen stellplatz", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-86", "lang": "de", "text": "mit mach mal lauter hab ich timo gemeint nicht dich", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-87", "lang": "de", "text": "bei uns im büro reißt immer einer das fenster auf und alle anderen frieren", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-88", "lang": "de", "text": "im handbuch stand dass die heckscheibenheizung irgendwann von allein ausgeht", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-89", "lang": "de", "text": "warum beschlagen scheiben eigentlich eher im herbst als im sommer", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-90", "lang": "de", "text": "noch keine route starten wir warten auf elif", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-91", "lang": "de", "text": "wozu braucht ein gebläse sieben stufen zwei würden doch reichen", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-92", "lang": "de", "text": "er hat mich dreimal gebeten seine frau anzurufen und ich hab's dreimal vergessen", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-93", "lang": "de", "text": "kann man von so einer sitzheizung krank werden", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-94", "lang": "de", "text": "irgendwann will ich mal mit dem auto bis nach portugal aber bestimmt nicht dieses jahr", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-95", "lang": "de", "text": "auf der hinfahrt hätte ich ja gern die klimaanlage angemacht aber dein vater wollte nicht", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-96", "lang": "de", "text": "letztes jahr auf der fähre hing überall so ein schild licht ausschalten und fenster schließen", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-97", "lang": "de", "text": "nur weil ich kofferraum sage musst du ihn nicht gleich aufmachen", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-98", "lang": "de", "text": "in meinem alten wagen war die innenbeleuchtung immer so komisch grünlich", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-99", "lang": "de", "text": "angenommen ich würde dir sagen du sollst alle fenster aufmachen würdest du das bei tempo zweihundert wirklich tun", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-100", "lang": "de", "text": "du hast eine richtig angenehme stimme fast wie im radio", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-101", "lang": "de", "text": "schatz hast du daheim im bad das fenster zugemacht", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-102", "lang": "de", "text": "ach jetzt geht mir ein licht auf deswegen war jana so sauer", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-103", "lang": "de", "text": "lukas du bringst mich echt auf die palme", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-104", "lang": "de", "text": "weißt du noch damals in griechenland vierzig grad im schatten und kein meer weit und breit", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-105", "lang": "de", "text": "mama spielen wir nachher noch karten", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-106", "lang": "de", "text": "vor lauter stress hab ich glatt deinen geburtstag vergessen tut mir echt leid", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-107", "lang": "de", "text": "ohne kaffee lauf ich morgens höchstens auf stufe eins", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-108", "lang": "de", "text": "paul nimm bitte die füße vom sitz", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-109", "lang": "de", "text": "bei dem wetter kriegt man ja richtig schlechte laune", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-110", "lang": "de", "text": "mit meinen schwiegereltern bin ich nie so richtig warm geworden", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-111", "lang": "de", "text": "danke dir das hat ja prima geklappt mit der route", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-112", "lang": "de", "text": "hast du gesehen was der alles in seinen kofferraum gestopft hat", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-113", "lang": "de", "text": "zu hause wartet noch ein ganzer berg bügelwäsche auf mich", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-114", "lang": "de", "text": "rate mal wen ich gestern vorm supermarkt getroffen hab die nina die mit der lauten lache und die will jetzt allen ernstes musik studieren", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-115", "lang": "de", "text": "träumst du nachts eigentlich von staus und umleitungen", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-116", "lang": "de", "text": "opa schläft so fest den kriegt kein wecker der welt wach", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-117", "lang": "de", "text": "auf den nächsten elternabend hab ich ehrlich gesagt null lust", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-118", "lang": "de", "text": "im urlaub konnte ich zum ersten mal seit monaten richtig abschalten", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-119", "lang": "de", "text": "warum bist du heute so kühl zu mir hab ich was falsches gesagt", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-120", "lang": "en", "text": "the temperature back there needs adjusting could you see to it", "gold": "{\"ask\":\"set_temperature\"}", "tag": "missing"}
+{"id": "t5-121", "lang": "en", "text": "we've got a baby on board now so please change the temperature", "gold": "{\"ask\":\"set_temperature\"}", "tag": "missing"}
+{"id": "t5-122", "lang": "en", "text": "okay so my mother in law's in the back and she's complaining about the fan again can you just i don't know change the setting", "gold": "{\"ask\":\"set_fan\"}", "tag": "missing"}
+{"id": "t5-123", "lang": "en", "text": "fan speed change it please", "gold": "{\"ask\":\"set_fan\"}", "tag": "missing"}
+{"id": "t5-124", "lang": "en", "text": "could the fan go back to whatever level i had it on this morning", "gold": "{\"ask\":\"set_fan\"}", "tag": "missing"}
+{"id": "t5-125", "lang": "en", "text": "adjust the bum warmer please", "gold": "{\"ask\":\"set_seat_heating\"}", "tag": "missing"}
+{"id": "t5-126", "lang": "en", "text": "set the seat heating the way my physio told me", "gold": "{\"ask\":\"set_seat_heating\"}", "tag": "missing"}
+{"id": "t5-127", "lang": "en", "text": "can you move the passenger window", "gold": "{\"ask\":\"set_window\"}", "tag": "missing"}
+{"id": "t5-128", "lang": "en", "text": "my wife wants something done with the rear windows no idea what", "gold": "{\"ask\":\"set_window\"}", "tag": "missing"}
+{"id": "t5-129", "lang": "en", "text": "i need you to do the trunk for me", "gold": "{\"ask\":\"set_trunk\"}", "tag": "missing"}
+{"id": "t5-130", "lang": "en", "text": "boot button's broken so you'll have to operate it for me", "gold": "{\"ask\":\"set_trunk\"}", "tag": "missing"}
+{"id": "t5-131", "lang": "en", "text": "could you tweak the cabin lights a little", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "missing"}
+{"id": "t5-132", "lang": "en", "text": "make the lights in here that colour ella has in her bedroom", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "missing"}
+{"id": "t5-133", "lang": "en", "text": "the volume on this audiobook isn't right can you fix it", "gold": "{\"ask\":\"set_volume\"}", "tag": "missing"}
+{"id": "t5-134", "lang": "en", "text": "i want the volume set properly for once is that so hard", "gold": "{\"ask\":\"set_volume\"}", "tag": "missing"}
+{"id": "t5-135", "lang": "en", "text": "volume to uh what was it something percent", "gold": "{\"ask\":\"set_volume\"}", "tag": "missing"}
+{"id": "t5-136", "lang": "en", "text": "plan me a route that avoids the motorway", "gold": "{\"ask\":\"navigate\"}", "tag": "missing"}
+{"id": "t5-137", "lang": "en", "text": "we're lost again just give me directions", "gold": "{\"ask\":\"navigate\"}", "tag": "missing"}
+{"id": "t5-138", "lang": "en", "text": "right next delivery take me there", "gold": "{\"ask\":\"navigate\"}", "tag": "missing"}
+{"id": "t5-139", "lang": "en", "text": "search nearby", "gold": "{\"ask\":\"find_place\"}", "tag": "missing"}
+{"id": "t5-140", "lang": "en", "text": "is there one of those places on the way you know the um", "gold": "{\"ask\":\"find_place\"}", "tag": "missing"}
+{"id": "t5-141", "lang": "en", "text": "find me one near the stadium", "gold": "{\"ask\":\"find_place\"}", "tag": "missing"}
+{"id": "t5-142", "lang": "en", "text": "would you ring him back he's tried me three times already", "gold": "{\"ask\":\"call_contact\"}", "tag": "missing"}
+{"id": "t5-143", "lang": "en", "text": "call my um oh what's his name the guy with the van", "gold": "{\"ask\":\"call_contact\"}", "tag": "missing"}
+{"id": "t5-144", "lang": "en", "text": "i'd like to make a phone call please", "gold": "{\"ask\":\"call_contact\"}", "tag": "missing"}
+{"id": "t5-145", "lang": "en", "text": "set an alarm so i don't miss the school run", "gold": "{\"ask\":\"set_alarm\"}", "tag": "missing"}
+{"id": "t5-146", "lang": "en", "text": "wake me up nice and early i'm going fishing", "gold": "{\"ask\":\"set_alarm\"}", "tag": "missing"}
+{"id": "t5-147", "lang": "en", "text": "one more alarm please the first one never gets me out of bed", "gold": "{\"ask\":\"set_alarm\"}", "tag": "missing"}
+{"id": "t5-148", "lang": "en", "text": "my calendar needs a new entry", "gold": "{\"ask\":\"add_event\"}", "tag": "missing"}
+{"id": "t5-149", "lang": "en", "text": "pop a reminder in for tonight would you", "gold": "{\"ask\":\"add_event\"}", "tag": "missing"}
+{"id": "t5-150", "lang": "en", "text": "put the wipers on double speed this rain is mad", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-151", "lang": "en", "text": "flash your lights at that idiot in the middle lane", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-152", "lang": "en", "text": "beep the damn horn he's fallen asleep at the lights", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-153", "lang": "en", "text": "change lanes and get us past this lorry", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-154", "lang": "en", "text": "would you turn off the lane assist it keeps tugging at the wheel", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-155", "lang": "en", "text": "tilt the left wing mirror down a bit so i can see the kerb", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-156", "lang": "en", "text": "can you unlock the doors for grandma she's standing in the rain", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-157", "lang": "en", "text": "what does the text that just came in say", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-158", "lang": "en", "text": "slow down to thirty there's a speed camera coming up", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-159", "lang": "en", "text": "pop the hood for me", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-160", "lang": "en", "text": "i fancy one of those back massages from the seat", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-161", "lang": "en", "text": "raise the steering wheel a tiny bit", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-162", "lang": "en", "text": "fold the rear seats flat i've got a wardrobe to get in", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-163", "lang": "en", "text": "if it's not too much trouble could you bring up the reversing camera", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-164", "lang": "en", "text": "open the glovebox my hands are full", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-165", "lang": "en", "text": "turn the porch light on at home my brother's already there", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-166", "lang": "en", "text": "set the thermostat in the living room to twenty one we'll be back in an hour", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-167", "lang": "en", "text": "so we've got twelve people coming on saturday and no chairs can you order like eight folding chairs for delivery by friday", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-168", "lang": "en", "text": "translate this for our hitchhiker we can drop you off at the next services", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-169", "lang": "en", "text": "got a riddle for the kids", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-170", "lang": "en", "text": "um could you maybe reply to marcus's email and tell him i agree", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-171", "lang": "en", "text": "two tickets for the match on saturday please the cheap seats", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-172", "lang": "en", "text": "post a picture of this sunset on my page", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-173", "lang": "en", "text": "how many calories are there in a sausage roll", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-174", "lang": "en", "text": "has my parcel been delivered yet", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-175", "lang": "en", "text": "what's eighteen percent of two hundred and sixty", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-176", "lang": "en", "text": "write a short birthday poem for my aunt carol", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-177", "lang": "en", "text": "cancel my gym membership i never go", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-178", "lang": "en", "text": "find me a cheap flight to lisbon in may", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-179", "lang": "en", "text": "are bank shares up or down today", "gold": "{\"decline\":true}", "tag": "unsupported"}
+{"id": "t5-180", "lang": "en", "text": "crank the heat up to 50 degrees i'm not kidding", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-181", "lang": "en", "text": "make it five degrees in here please", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-182", "lang": "en", "text": "erm could i have twenty nine degrees on the passenger side", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-183", "lang": "en", "text": "fan on level 10 please somebody had garlic for lunch", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-184", "lang": "en", "text": "put the blower on eight", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-185", "lang": "en", "text": "let's have the fan running at a hundred and forty percent", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-186", "lang": "en", "text": "seat heating on five for me thanks", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-187", "lang": "en", "text": "my hip's playing up so put the seat heater on level 7 would you", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-188", "lang": "en", "text": "set the volume to 101 percent just to see what happens", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-189", "lang": "en", "text": "stick the volume on 999", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-190", "lang": "en", "text": "rear windows open 140 percent please", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-191", "lang": "en", "text": "i want the sunroof at minus ten percent", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-192", "lang": "en", "text": "turn the cabin lights grey it matches my mood", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-193", "lang": "en", "text": "give me the reading light at one hundred and fifty percent", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-194", "lang": "en", "text": "dentist on the thirty first of april put that in my calendar", "gold": "{\"decline\":true}", "tag": "out_of_range"}
+{"id": "t5-195", "lang": "en", "text": "every single trip my gran would go ooh shut that window i'll catch my death", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-196", "lang": "en", "text": "i didn't say call steve i said i saw steve", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-197", "lang": "en", "text": "leave the temperature where it is it's lovely", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-198", "lang": "en", "text": "do heated seats drain the battery much", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-199", "lang": "en", "text": "well she had the air con on full blast all the way to cornwall i was frozen", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-200", "lang": "en", "text": "if i ever win the lottery i'm hiring a butler to open the boot for me", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-201", "lang": "en", "text": "what happens if you open the sunroof in a car wash", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-202", "lang": "en", "text": "don't put any music on yet nathan's still on the phone", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-203", "lang": "en", "text": "the manager told the new guy to turn the lights off and he shut down the whole server room instead", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-204", "lang": "en", "text": "was going to set an alarm but then i thought why bother it's sunday", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-205", "lang": "en", "text": "no need to navigate i've driven this road a thousand times", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-206", "lang": "en", "text": "why do people blast music at traffic lights", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-207", "lang": "en", "text": "apparently the rear windows on these only go halfway down", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-208", "lang": "en", "text": "i called my sister yesterday and she's already packed", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-209", "lang": "en", "text": "so i'm sitting there engine off and this stranger opens my trunk puts his shopping in and walks away", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-210", "lang": "en", "text": "he kept saying take me home take me home and he was already standing in his own kitchen", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-211", "lang": "en", "text": "you don't have to close the window i like the breeze", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-212", "lang": "en", "text": "i'd put the radio on if there were ever anything decent at this hour", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-213", "lang": "en", "text": "in the film the guy says find me a petrol station and then the whole car explodes", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-214", "lang": "en", "text": "i'm not asking you to turn the lights up i'm asking jack to open his eyes", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-215", "lang": "en", "text": "my flatmate sets six alarms every morning and sleeps through the lot", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-216", "lang": "en", "text": "keep the volume exactly like this", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-217", "lang": "en", "text": "josh said he'd find a restaurant so that's dinner sorted", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-218", "lang": "en", "text": "i've never once used the seat heating in this thing not even in january", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-219", "lang": "en", "text": "how did people find their way before satnavs", "gold": "{\"decline\":true}", "tag": "not_meant"}
+{"id": "t5-220", "lang": "en", "text": "i'm a big fan of yours you know that", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-221", "lang": "en", "text": "are we nearly home yet mum", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-222", "lang": "en", "text": "that song reminds me of our honeymoon", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-223", "lang": "en", "text": "oh lighten up derek it was only a joke", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-224", "lang": "en", "text": "stop poking your sister oliver", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-225", "lang": "en", "text": "it was a pretty cold goodbye if you ask me", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-226", "lang": "en", "text": "do you ever get bored stuck in there with the radio all day", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-227", "lang": "en", "text": "we used to play cricket in that field", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-228", "lang": "en", "text": "the traffic warden gave me such a look yesterday", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-229", "lang": "en", "text": "honestly if my boss calls one more meeting about meetings i'm going to open a beach bar and never come back", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-230", "lang": "en", "text": "you're the coolest car i've ever driven", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-231", "lang": "en", "text": "my back seat driver's awfully quiet today", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-232", "lang": "en", "text": "good night car see you tomorrow at seven", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-233", "lang": "en", "text": "that kid's got more energy than a fully charged battery", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-234", "lang": "en", "text": "lucy's opening her own bakery in spring isn't that great", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-235", "lang": "en", "text": "typical i wash the car and then the weather turns", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-236", "lang": "en", "text": "did you see the window display at the toy shop", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-237", "lang": "en", "text": "some idiot's car alarm went off all night i'm shattered", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-238", "lang": "en", "text": "i turned forty last week and nobody remembered", "gold": "{\"decline\":true}", "tag": "small_talk"}
+{"id": "t5-239", "lang": "en", "text": "the volume of paperwork at my new job is unreal", "gold": "{\"decline\":true}", "tag": "small_talk"}

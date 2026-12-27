@@ -1,0 +1,21 @@
+# T4: corrections of the labels, written before any model was trained. The labels of the data set come from a generator and
+# are sometimes wrong. These sentences are left out (drop) or get another right answer.
+# The first function is the right one, further ones are also accepted.
+drop      3683 5897 3469 3871 3750 2010 2515 6836 2171                    # air: not clear what the car should do
+drop      10518 10172 10943 99412 10534                                    # light: colour or wish not clear
+drop      16530 17371 19610 16514 32235 58309 57648 58579 62559 61880 142485 141174
+drop      78322 78791 77515 78916                                          # only the voice of the navigation
+drop      79630 94510 97062 104484 117061 119491 119820 126230 135083 149553 150629 149405
+drop      22414 72259 76621 76502 77305 86071 101536 102973 101932 101390 110375 111437 131232 20903 43764
+decline   16317 18088 16294 15931 18310 15913 14947 16758 15961 16753 17182 16310 15644 18389 18437 18418 17849
+decline   77538 79081 77650 79144                                          # notifications
+decline   60665 61295 80079 105202
+decline   127982 126680                                                    # Fahrenheit, outside the range of this car
+ask       set_cabin_light: 10115 10563
+ask       set_window: 150342
+ask       call_contact: 18798
+act       add_event: 41863 57943 86013
+act       get_vehicle_status: 137060 131195 33494
+act       set_volume media_control: 17234 76829
+act       media_control play_media: 62772
+act       play_media media_control set_volume: 90940 91165

@@ -1,0 +1,643 @@
+{"id": "t4-103182", "lang": "en", "text": "bring the air circulation mode to recirculation", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-69221", "lang": "en", "text": "reply to the last message saying i'll be there soon", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-138402", "lang": "en", "text": "please activate voice assistant", "gold": "{\"decline\":true}", "tag": "voice_assistant_set"}
+{"id": "t4-132330", "lang": "en", "text": "give me a rundown of the trip details", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-108193", "lang": "en", "text": "set my seat memory to profile one", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-80223", "lang": "en", "text": "help me with a route to work", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-130172", "lang": "en", "text": "what's the tire pressure reading", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-97359", "lang": "en", "text": "i want to switch the radio to 101.1 fm", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-57574", "lang": "en", "text": "get informative updates on the maintenance status please", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-136511", "lang": "en", "text": "please open the trunk for unloading", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-38770", "lang": "en", "text": "switch on the fog lights since visibility is declining", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-74402", "lang": "en", "text": "adjust the rearview mirror i need a better view", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-38843", "lang": "en", "text": "could you set the fog lights for better visibility", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-26051", "lang": "en", "text": "i need to resume cruise control", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-67471", "lang": "en", "text": "i need to read a message from jason", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-146474", "lang": "en", "text": "adjust the warmth of the steering wheel please", "gold": "{\"decline\":true}", "tag": "wheel_heater_set"}
+{"id": "t4-40128", "lang": "en", "text": "just turn the fog lights on", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-82099", "lang": "en", "text": "skip the current song next please", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-27102", "lang": "en", "text": "adjust the cruise control for 60 mph", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-19229", "lang": "en", "text": "hey i need to talk to my friend now", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-88931", "lang": "en", "text": "let's pair my phone to this car's system", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-129216", "lang": "en", "text": "check the tire pressure on all wheels", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-27638", "lang": "en", "text": "set my cruise control speed to 65", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-95934", "lang": "en", "text": "change the radio channel i can't listen to this static any longer", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-116738", "lang": "en", "text": "close the sunroof don't want any cold air", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_close"}
+{"id": "t4-83634", "lang": "en", "text": "odometer how much have we covered so far", "gold": "{\"decline\":true}", "tag": "odometer_query"}
+{"id": "t4-53804", "lang": "en", "text": "illuminate the inside lights for a bit", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-151593", "lang": "en", "text": "could you lift the windshield wipers prior to leaving", "gold": "{\"decline\":true}", "tag": "wipers_set"}
+{"id": "t4-130258", "lang": "en", "text": "check the tire pressure i'm feeling off about them", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-118878", "lang": "en", "text": "please open the sunroof i can't handle this rain anymore", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-141359", "lang": "en", "text": "that sound is infuriating could you mute it", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-69805", "lang": "en", "text": "read my last text and reply", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-16317", "lang": "en", "text": "sweet now let's see who's calling", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-150662", "lang": "en", "text": "open the windows for just a bit thanks", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-25524", "lang": "en", "text": "resume cruise control please", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-106934", "lang": "en", "text": "recall my seat settings i want it just right", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-270", "lang": "en", "text": "turn the fan to maximum heat it's cold", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-133953", "lang": "en", "text": "close the trunk it's getting dark", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-90447", "lang": "en", "text": "play some calm music for this drive", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-65900", "lang": "en", "text": "morning chaos can we mute whatever's playing", "gold": "{\"act\":\"media_control\"}", "tag": "media_stop", "accept": ["set_volume"]}
+{"id": "t4-86376", "lang": "en", "text": "please go to my recent calls", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-50031", "lang": "en", "text": "keep the high beams on for now", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-39338", "lang": "en", "text": "engage the fog lights right away", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-149212", "lang": "en", "text": "there's too much noise outside can we close the windows", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-120133", "lang": "en", "text": "sunroof open just a crack please", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-24682", "lang": "en", "text": "turn off the cruise control please", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-20828", "lang": "en", "text": "i want to see the reverse camera", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-84654", "lang": "en", "text": "please activate the park distance alert", "gold": "{\"decline\":true}", "tag": "park_distance_alert_set"}
+{"id": "t4-137247", "lang": "en", "text": "let's get this trunk open shall we", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-133057", "lang": "en", "text": "reset the trip details i'm done", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-31747", "lang": "en", "text": "the fog is heavy i need the defroster working", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-79719", "lang": "en", "text": "let's navigate to the nearest cafe", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-151294", "lang": "en", "text": "turn on windshield wipers for snow", "gold": "{\"decline\":true}", "tag": "wipers_set"}
+{"id": "t4-76840", "lang": "en", "text": "please cancel the navigation unnecessary now", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-35640", "lang": "en", "text": "unlock the rear door", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-150342", "lang": "en", "text": "adjust the windows i can't see well", "gold": "{\"ask\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-90364", "lang": "en", "text": "play some pop music would you", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-148489", "lang": "en", "text": "activate the child lock on this window", "gold": "{\"decline\":true}", "tag": "window_child_lock_set"}
+{"id": "t4-53549", "lang": "en", "text": "dim the inside lights it's too bright", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-150272", "lang": "en", "text": "roll down the windows a bit please", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-75911", "lang": "en", "text": "can you cancel the navigation i'm lost anyway", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-119412", "lang": "en", "text": "bring the sunroof all the way back please", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-24883", "lang": "en", "text": "turn off cruise control i need to slow down", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-103116", "lang": "en", "text": "turn on the recirculation function it's stuffy", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-83848", "lang": "en", "text": "i need to find out the odometer reading", "gold": "{\"decline\":true}", "tag": "odometer_query"}
+{"id": "t4-65412", "lang": "en", "text": "will you turn off that annoying tune", "gold": "{\"act\":\"media_control\"}", "tag": "media_stop", "accept": ["set_volume"]}
+{"id": "t4-48162", "lang": "en", "text": "can you flash those headlights for me", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-49634", "lang": "en", "text": "turn on the high beams at night", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-48932", "lang": "en", "text": "increase visibility by turning on the headlights promptly", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-8578", "lang": "en", "text": "can we adjust the cruise distance", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-69652", "lang": "en", "text": "reply to my last message with on my way", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-130157", "lang": "en", "text": "check how much air is in the tires", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-18088", "lang": "en", "text": "whisper for action decline any incoming calls for a while", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-23948", "lang": "en", "text": "the wind is really intense tonight help", "gold": "{\"decline\":true}", "tag": "chitchat"}
+{"id": "t4-36795", "lang": "en", "text": "i'd like a little winding road setting for this trip", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-40590", "lang": "en", "text": "reopen the fuel cap i need to pump gas", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-10115", "lang": "en", "text": "can you adjust the ambient light colors", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-20786", "lang": "en", "text": "let's get a clear view from the camera now", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-148584", "lang": "en", "text": "could you put the windows child lock on", "gold": "{\"decline\":true}", "tag": "window_child_lock_set"}
+{"id": "t4-105202", "lang": "en", "text": "is the heated seat turned on", "gold": "{\"decline\":true}", "tag": "seat_heater_set"}
+{"id": "t4-73132", "lang": "en", "text": "lower the rearview mirror for me", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-141521", "lang": "en", "text": "shhhh silence please", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-56272", "lang": "en", "text": "let's change lanes safely", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-111243", "lang": "en", "text": "i'm slightly burning up here can you turn on the seat vent", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-73046", "lang": "en", "text": "unfold the mirrors when parked", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-123221", "lang": "en", "text": "i need some peace and quiet now", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-133732", "lang": "en", "text": "reset the trip meter it's a new day", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-97123", "lang": "en", "text": "change the radio station to jazz music", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-21275", "lang": "en", "text": "show me the camera view as i back up", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-86013", "lang": "en", "text": "could you remind me to connect my phone later", "gold": "{\"act\":\"add_event\"}", "tag": "phone_connection_control"}
+{"id": "t4-33374", "lang": "en", "text": "close the sliding door it's too noisy", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-132465", "lang": "en", "text": "can you tell me my trip details", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-90998", "lang": "en", "text": "play my 90s playlist would you", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-49864", "lang": "en", "text": "closer to sunshine flip off those high beams", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-65667", "lang": "en", "text": "it's too chaotic can we just have quiet", "gold": "{\"act\":\"media_control\"}", "tag": "media_stop", "accept": ["set_volume"]}
+{"id": "t4-4248", "lang": "en", "text": "i can't deal with the heat shut it off", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-72184", "lang": "en", "text": "i would like to send a message", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-33881", "lang": "en", "text": "please lock all the doors safety first", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-58026", "lang": "en", "text": "check the maintenance status when you get a chance", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-100686", "lang": "en", "text": "i need some light for reading", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-45100", "lang": "en", "text": "need to unlock my glovebox please", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-90307", "lang": "en", "text": "please play something relaxing", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-113770", "lang": "en", "text": "should i keep the engine running", "gold": "{\"decline\":true}", "tag": "start_stop_set"}
+{"id": "t4-16294", "lang": "en", "text": "can you answer that call", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-27606", "lang": "en", "text": "i want to enable adaptive cruise control now", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-40017", "lang": "en", "text": "just turn off the fog lights now", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-11632", "lang": "en", "text": "time for some ambient light can you set it to blue", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-146901", "lang": "en", "text": "i need the wheel heater turned on", "gold": "{\"decline\":true}", "tag": "wheel_heater_set"}
+{"id": "t4-19287", "lang": "en", "text": "hey call my brother", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-6848", "lang": "en", "text": "how about cranking on the air conditioning", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-35565", "lang": "en", "text": "i'd like to unlock all the doors now", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-49411", "lang": "en", "text": "finally put the headlights on it's starting to get dark", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-34532", "lang": "en", "text": "unlock the doors for me i'm in a hurry", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-105181", "lang": "en", "text": "i'd like to activate the seat heater please", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-24854", "lang": "en", "text": "time to stop the engine let's park", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-100291", "lang": "en", "text": "turn on the reading light for a moment", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-33558", "lang": "en", "text": "close all the doors before we head out", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-9575", "lang": "en", "text": "can you manage the adaptive cruise distance", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-5632", "lang": "en", "text": "can the ac be turned off", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-50990", "lang": "en", "text": "let me adjust the high beam lights for better visibility", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-48457", "lang": "en", "text": "dim the headlights i can't see well with them", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-35456", "lang": "en", "text": "manage to unlock all doors for me", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-130728", "lang": "en", "text": "print my last trip details", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-55163", "lang": "en", "text": "enable the lane keeping assist now", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-15931", "lang": "en", "text": "answer the call coming in", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-149531", "lang": "en", "text": "open the privacy windows please", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-113493", "lang": "en", "text": "give it a bit more speed", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-27855", "lang": "en", "text": "switch on cruise control i need a break", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-69593", "lang": "en", "text": "prepare to send a reply to jake", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-18310", "lang": "en", "text": "remove all distractions especially phone calls", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-58110", "lang": "en", "text": "what's the status of the engine maintenance", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-18798", "lang": "en", "text": "help me with a phone call", "gold": "{\"ask\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-79597", "lang": "en", "text": "i need to find a gas station nearby", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-94986", "lang": "en", "text": "scrolling back to the previous track will do", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-117244", "lang": "en", "text": "please close that sunroof now", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_close"}
+{"id": "t4-47267", "lang": "en", "text": "switch off hazard lights as we are parked now", "gold": "{\"decline\":true}", "tag": "hazard_lights_set"}
+{"id": "t4-15913", "lang": "en", "text": "somebody's on the line can you answer the call", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-136243", "lang": "en", "text": "i need the trunk opened", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-127957", "lang": "en", "text": "blow hot air it's too cold", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-10278", "lang": "en", "text": "can you change the ambient light color to blue", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-27704", "lang": "en", "text": "activate cruise control to relax a bit", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-105199", "lang": "en", "text": "turn on the seat warmers it's chilly now", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-52768", "lang": "en", "text": "could you switch off the interior lights", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-69675", "lang": "en", "text": "please reply to the last text i received", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-97495", "lang": "en", "text": "set the radio to 90.7 fm please", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-128776", "lang": "en", "text": "check the tire pressure would you", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-44883", "lang": "en", "text": "open the glovebox so i can grab my papers", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-53583", "lang": "en", "text": "can you keep the interior lights dimmed", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-14947", "lang": "en", "text": "transfer the call to my phone", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-42428", "lang": "en", "text": "how far can i go on this tank of gas", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-43343", "lang": "en", "text": "what's the range till empty", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-93364", "lang": "en", "text": "go back to the last song i want to hear it again", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-144229", "lang": "en", "text": "let's set the music volume to seven", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-67502", "lang": "en", "text": "can you read my last three messages", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-33900", "lang": "en", "text": "please lock the driver's door", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-118783", "lang": "en", "text": "let's open the sunroof just a little", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-45989", "lang": "en", "text": "make sure to turn on the hazard lights it's dark", "gold": "{\"decline\":true}", "tag": "hazard_lights_set"}
+{"id": "t4-129115", "lang": "en", "text": "hey there what's the tire pressure right now", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-109430", "lang": "en", "text": "raise the driver's seat to the highest position", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-137401", "lang": "en", "text": "open up the trunk i have bags to put in", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-82425", "lang": "en", "text": "next track we need some upbeat tunes", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-104501", "lang": "en", "text": "i feel a bit cold over here can you activate the seat heater", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-67546", "lang": "en", "text": "i need to read an urgent message", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-41371", "lang": "en", "text": "seriously close the fuel cap after you fill up", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-3258", "lang": "en", "text": "let's set the ac mode to cool", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-125457", "lang": "en", "text": "lower the temperature a notch please", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-20496", "lang": "en", "text": "i need to call my friend right now", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-91165", "lang": "en", "text": "can you crank up my favorite playlist", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control", "set_volume"]}
+{"id": "t4-11746", "lang": "en", "text": "please switch the ambient lights off", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-74197", "lang": "en", "text": "let's fold the mirrors so we can fit through here", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-37882", "lang": "en", "text": "change drive mode to eco", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-62860", "lang": "en", "text": "let's put it on shuffle mode", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set"}
+{"id": "t4-131343", "lang": "en", "text": "where's my trip information", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-95416", "lang": "en", "text": "let's switch the radio to some local tunes", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-75965", "lang": "en", "text": "cancel the navigation i'm back tracking my route", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-97672", "lang": "en", "text": "next station please something upbeat", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-37258", "lang": "en", "text": "change to sport mode for a bit", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-82138", "lang": "en", "text": "next track i want something upbeat", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-104353", "lang": "en", "text": "a little more heat on the driver's seat thanks", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-371", "lang": "en", "text": "how hot does it feel get some air flowing", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-50357", "lang": "en", "text": "the rain is made worse by those bright lights", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-90781", "lang": "en", "text": "i want to hear my playlist play it now", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-42879", "lang": "en", "text": "could you confirm the fuel level for me", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-62709", "lang": "en", "text": "can we shuffle my music library", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set"}
+{"id": "t4-58642", "lang": "en", "text": "quick let's check the car's maintenance status", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-120167", "lang": "en", "text": "open that sunroof just a crack", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-110374", "lang": "en", "text": "how do i turn up the seat ventilation", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-8096", "lang": "en", "text": "slow down the adaptive cruise to maintain distance", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-107635", "lang": "en", "text": "i need to adjust the seat memory for comfort", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-111033", "lang": "en", "text": "let's crank the seat vent to maximum", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-12107", "lang": "en", "text": "activate auto hold function i need a break", "gold": "{\"decline\":true}", "tag": "auto_hold_set"}
+{"id": "t4-44133", "lang": "en", "text": "opening the glovebox would be awesome right now", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-16758", "lang": "en", "text": "just forget that call for now focus", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-69349", "lang": "en", "text": "reach out and tell me when my message is sent", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-42292", "lang": "en", "text": "can you tell me how much fuel is left", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-119728", "lang": "en", "text": "please open the sunroof it's boiling", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-143565", "lang": "en", "text": "please set it to minimum sound", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-132653", "lang": "en", "text": "start a new trip please", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-21", "lang": "en", "text": "turn the fan speed up for better airflow please", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-134181", "lang": "en", "text": "close the trunk my hands are full", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-86664", "lang": "en", "text": "switch to the bluetooth connection now", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-82562", "lang": "en", "text": "skip this track i'm over it", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-127885", "lang": "en", "text": "let's have a comfortable ride turn on heating", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-13026", "lang": "en", "text": "display current battery status", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "battery_status_query"}
+{"id": "t4-110497", "lang": "en", "text": "activate the seat cooling it's so hot", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-49284", "lang": "en", "text": "turn the headlights down low it's too bright", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-21520", "lang": "en", "text": "show me the rear view camera", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-36864", "lang": "en", "text": "set the car to sport mode for fun driving", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-107547", "lang": "en", "text": "can you set the driver's seat to my memory", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-110909", "lang": "en", "text": "it's a bit chilly turn on the seat vent", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-83631", "lang": "en", "text": "i need information about my odometer", "gold": "{\"decline\":true}", "tag": "odometer_query"}
+{"id": "t4-870", "lang": "en", "text": "turn down the ac to minimum", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-55874", "lang": "en", "text": "we need to activate lane keep assist now", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-610", "lang": "en", "text": "switch off the fans please", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-143814", "lang": "en", "text": "set my music volume to 30 percent", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-26857", "lang": "en", "text": "i'm getting tired set the cruise control", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-49883", "lang": "en", "text": "turn the high beams off right now", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-34351", "lang": "en", "text": "i need to lock the doors securely", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-52575", "lang": "en", "text": "dim the interior lights for a calmer feel", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-79974", "lang": "en", "text": "let's find a nearby gas station", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-74018", "lang": "en", "text": "how about folding in the side mirrors", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-47746", "lang": "en", "text": "headlights on it's really bright out", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-27500", "lang": "en", "text": "can we start the cruise control now", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-129955", "lang": "en", "text": "recheck the tire pressure for emergencies", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-106494", "lang": "en", "text": "move the chair back please", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-21045", "lang": "en", "text": "can i have the rear camera view", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-5682", "lang": "en", "text": "can you quickly turn off the ac right now", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-72946", "lang": "en", "text": "move the rearview mirror to the right", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-123972", "lang": "en", "text": "i'd love a quieter cabin for a while", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-33494", "lang": "en", "text": "did you lock all the doors yet", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "door_lock_set"}
+{"id": "t4-68604", "lang": "en", "text": "i need to read the latest message from jason", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-37511", "lang": "en", "text": "i prefer a relaxing drive mode set it please", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-94344", "lang": "en", "text": "go ahead and play the previous song", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-33302", "lang": "en", "text": "let's lock the doors when i leave", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-41566", "lang": "en", "text": "close the fuel cap i'm done", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-73691", "lang": "en", "text": "fold the mirrors while you're at it", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-4858", "lang": "en", "text": "let's eliminate the hot air inside", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-10563", "lang": "en", "text": "adjust the ambient lights", "gold": "{\"ask\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-54085", "lang": "en", "text": "brighten up the interior lights a bit please", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-69506", "lang": "en", "text": "reply to the last text with okay", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-83230", "lang": "en", "text": "this music isn't vibing next track please", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-99628", "lang": "en", "text": "put the reading light on for now please", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-10888", "lang": "en", "text": "set the ambient light to soft it's too bright", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-134156", "lang": "en", "text": "close the trunk it's too loud outside", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-125674", "lang": "en", "text": "fine morning but it's boiling inside dial down the temp", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-100769", "lang": "en", "text": "turn on the reading light overhead", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-147836", "lang": "en", "text": "could you heat the steering wheel", "gold": "{\"decline\":true}", "tag": "wheel_heater_set"}
+{"id": "t4-46835", "lang": "en", "text": "i need to turn on the hazard lights now", "gold": "{\"decline\":true}", "tag": "hazard_lights_set"}
+{"id": "t4-54536", "lang": "en", "text": "could you please turn on the lane assist", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-101392", "lang": "en", "text": "switch off the air recirculation", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-76825", "lang": "en", "text": "for now please disable navigation", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-2311", "lang": "en", "text": "let's change the climate to heat mode", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-38626", "lang": "en", "text": "i'd like some fog lights on", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-40883", "lang": "en", "text": "please open fuel cap", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-90521", "lang": "en", "text": "put the radio on it's too quiet here", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-91542", "lang": "en", "text": "play some jazz for a bit", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-99687", "lang": "en", "text": "set the reading lights to dim please thanks", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-25672", "lang": "en", "text": "resume the cruise control options", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-91720", "lang": "en", "text": "i'm ready for my favorite song please play it", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-9355", "lang": "en", "text": "can you set the adaptive cruise distance to medium", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-10689", "lang": "en", "text": "could you lighten up the ambient lights", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-71884", "lang": "en", "text": "prepare to send a text response", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-43777", "lang": "en", "text": "can you take care of the glovebox", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-40566", "lang": "en", "text": "open up the fuel cap i need gas", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-76411", "lang": "en", "text": "let's dismiss the navigation now", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-98144", "lang": "en", "text": "switch to the radio 93.5 fm", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-106096", "lang": "en", "text": "recall my favorite seat position", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-150614", "lang": "en", "text": "please close all the windows it's getting cold", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-36667", "lang": "en", "text": "change to sport mode now", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-77538", "lang": "en", "text": "in the tunnel now let's turn off notifications", "gold": "{\"decline\":true}", "tag": "mute_control"}
+{"id": "t4-33252", "lang": "en", "text": "please lock all the doors when you can", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-130482", "lang": "en", "text": "could you please check my tire pressure", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-62772", "lang": "en", "text": "start playing a random song from my playlist", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set", "accept": ["play_media"]}
+{"id": "t4-12564", "lang": "en", "text": "i want to disable auto hold", "gold": "{\"decline\":true}", "tag": "auto_hold_set"}
+{"id": "t4-81539", "lang": "en", "text": "next track please i need a change", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-47111", "lang": "en", "text": "turn on the hazard lights for road safety", "gold": "{\"decline\":true}", "tag": "hazard_lights_set"}
+{"id": "t4-141965", "lang": "en", "text": "sorry i can't hear anything mute it", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-18520", "lang": "en", "text": "can you call my brother instead", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-80044", "lang": "en", "text": "take me to the nearest gas station it's urgent", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-107806", "lang": "en", "text": "memory recall for driver's seat please", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-87842", "lang": "en", "text": "how about disconnecting my phone", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-79081", "lang": "en", "text": "hold off on incoming call alerts", "gold": "{\"decline\":true}", "tag": "mute_control"}
+{"id": "t4-110431", "lang": "en", "text": "switch off the seat vent please", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-31636", "lang": "en", "text": "i need the defrost on to clear this foggy windshield", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-27294", "lang": "en", "text": "engage cruise control for highway driving", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-131195", "lang": "en", "text": "let's check the trip range before we leave", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "trip_query"}
+{"id": "t4-129604", "lang": "en", "text": "i'd like to check the tire pressure", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-91435", "lang": "en", "text": "play my commute playlist now", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-93657", "lang": "en", "text": "let's go to the previous track again", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-35544", "lang": "en", "text": "unlock all the doors and let some fresh air in", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-130700", "lang": "en", "text": "have i hit my trip mileage yet", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-33550", "lang": "en", "text": "lock all doors will you", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-134908", "lang": "en", "text": "close my trunk would you", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-113962", "lang": "en", "text": "turn the ignition off", "gold": "{\"decline\":true}", "tag": "start_stop_set"}
+{"id": "t4-9925", "lang": "en", "text": "i want the lights to be bright blue", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-79839", "lang": "en", "text": "request directions to the nearest coffee shop", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-90958", "lang": "en", "text": "i want to play something upbeat now", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-41813", "lang": "en", "text": "i want to check the fuel range", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-44332", "lang": "en", "text": "open the glove compartment for my sunglasses please", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-22619", "lang": "en", "text": "should i answer that call or ignore it", "gold": "{\"decline\":true}", "tag": "chitchat"}
+{"id": "t4-17234", "lang": "en", "text": "i want total silence while parking the car", "gold": "{\"act\":\"set_volume\"}", "tag": "call_control", "accept": ["media_control"]}
+{"id": "t4-21769", "lang": "en", "text": "show me the camera view of the rear", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-52454", "lang": "en", "text": "it's too bright adjust the hud please", "gold": "{\"decline\":true}", "tag": "hud_set"}
+{"id": "t4-58164", "lang": "en", "text": "i'd like to check my maintenance status please", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-15961", "lang": "en", "text": "please hold the call i'm not ready", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-103096", "lang": "en", "text": "switch on the recirculation mode would you", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-26928", "lang": "en", "text": "adjust the cruise speed to 60 mph please", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-105854", "lang": "en", "text": "activate the seat heater", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-152590", "lang": "en", "text": "intermittently wipe the windshield until fog clears", "gold": "{\"decline\":true}", "tag": "wipers_set"}
+{"id": "t4-140632", "lang": "en", "text": "decrease the volume now if you don't mind", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-120355", "lang": "en", "text": "can you make this ride smoother", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-132921", "lang": "en", "text": "start my trip meter over again", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-57195", "lang": "en", "text": "could you set my voice assistant to british english", "gold": "{\"decline\":true}", "tag": "language_set"}
+{"id": "t4-112329", "lang": "en", "text": "remember the last speed limit please", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-21562", "lang": "en", "text": "can you show me the camera view for parking", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-99911", "lang": "en", "text": "turn the reading light on", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-57943", "lang": "en", "text": "can you remind me to check my maintenance status", "gold": "{\"act\":\"add_event\"}", "tag": "maintenance_status_query"}
+{"id": "t4-69955", "lang": "en", "text": "reply to the message from john saying i'm on my way", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-44340", "lang": "en", "text": "open the glovebox i need a pen", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-115895", "lang": "en", "text": "could you adjust the steering wheel to my position", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-50277", "lang": "en", "text": "turn on the high beams please", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-97488", "lang": "en", "text": "set the radio frequency to 97.5", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-33279", "lang": "en", "text": "lock all the doors please keep us safe", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-16753", "lang": "en", "text": "let's not chat the snow is just too loud", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-7073", "lang": "en", "text": "time to turn the ac to cool please", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-142938", "lang": "en", "text": "it's too noisy in here can you make it quieter", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-123540", "lang": "en", "text": "system volume should be at medium level now", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-53235", "lang": "en", "text": "turn on the interior lights for a while", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-34353", "lang": "en", "text": "help me lock the doors", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-134754", "lang": "en", "text": "shut the trunk door for me would you", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-106757", "lang": "en", "text": "prepare for the next stop by adjusting my profile", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-68603", "lang": "en", "text": "read out my last message please", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-54398", "lang": "en", "text": "dim the interior lights for a cozier feel", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-10909", "lang": "en", "text": "set the interior lights to a soft glow", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-56436", "lang": "en", "text": "activate the lane keeping assist feature please", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-40016", "lang": "en", "text": "i'd like some fog lights on here", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-30672", "lang": "en", "text": "i'd like to turn off the defroster", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-52396", "lang": "en", "text": "enable the head up display i need directions", "gold": "{\"decline\":true}", "tag": "hud_set"}
+{"id": "t4-125604", "lang": "en", "text": "feeling a bit cold can we heat it up here", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-101816", "lang": "en", "text": "adjust the recirculation to make it cooler", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-98344", "lang": "en", "text": "i want to change the radio station to rock fm", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-150070", "lang": "en", "text": "i feel a chill from the windows close them", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-40938", "lang": "en", "text": "open the fuel cap i need to refuel soon", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-30709", "lang": "en", "text": "could you turn on the rear defrost", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-132781", "lang": "en", "text": "hit the restart button for the trip", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-40363", "lang": "en", "text": "put on the fog lights please", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-108448", "lang": "en", "text": "please remember my last seat position when i get back", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-112406", "lang": "en", "text": "slow down activate the speed limiter", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-141317", "lang": "en", "text": "mute the music right away", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-134381", "lang": "en", "text": "can you shut the trunk quietly", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-85362", "lang": "en", "text": "i want to see the parking sensors ahead", "gold": "{\"decline\":true}", "tag": "park_distance_alert_set"}
+{"id": "t4-135128", "lang": "en", "text": "let's close the trunk", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-53299", "lang": "en", "text": "let's dim the interior lights", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-149161", "lang": "en", "text": "open the windows i want some fresh air", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-92224", "lang": "en", "text": "play the song from yesterday you know which one", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-84144", "lang": "en", "text": "what does the odometer show", "gold": "{\"decline\":true}", "tag": "odometer_query"}
+{"id": "t4-85165", "lang": "en", "text": "check the proximity alerts for parking please", "gold": "{\"decline\":true}", "tag": "park_distance_alert_set"}
+{"id": "t4-9290", "lang": "en", "text": "i need some distance on the cruise control", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-142660", "lang": "en", "text": "can we have some peace and quiet mute that radio", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-40357", "lang": "en", "text": "can you make my visibility better with the fog lamps", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-68684", "lang": "en", "text": "could you read the last text for me", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-41863", "lang": "en", "text": "could you remind me to keep track of the fuel", "gold": "{\"act\":\"add_event\"}", "tag": "fuel_range_query"}
+{"id": "t4-102004", "lang": "en", "text": "i want the recirculation on it's foggy", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-77797", "lang": "en", "text": "i can't concentrate mute the stereo", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-128833", "lang": "en", "text": "can you tell me tire pressure", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-21766", "lang": "en", "text": "i need to see the camera view please", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-139976", "lang": "en", "text": "volume down a bit it's way too loud", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-10287", "lang": "en", "text": "let's switch the ambient lights to blue", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-59090", "lang": "en", "text": "let me check the maintenance status", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-36858", "lang": "en", "text": "switch to sports driving mode", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-10554", "lang": "en", "text": "how about changing the mood lighting to some blue", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-79417", "lang": "en", "text": "i don't need any more instructions mute it", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-4020", "lang": "en", "text": "disable the air conditioning", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-120365", "lang": "en", "text": "turn off the constant bouncy mode", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-89165", "lang": "en", "text": "i need to charge my phone can you pair it please", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-43013", "lang": "en", "text": "let's check the fuel level shall we", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-40446", "lang": "en", "text": "set the fuel cap to open", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-100545", "lang": "en", "text": "i want to turn the reading light on", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-136584", "lang": "en", "text": "i want to open the trunk please", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-102616", "lang": "en", "text": "could we turn off the recirculation of air", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-144360", "lang": "en", "text": "set the volume to a slightly lower level", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-135967", "lang": "en", "text": "i need the trunk opened immediately please", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-8759", "lang": "en", "text": "activate the adaptive cruise distance thanks", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-24409", "lang": "en", "text": "cancel the cruise control i want to slow down", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-140370", "lang": "en", "text": "perhaps lowering the volume would help", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-19850", "lang": "en", "text": "issue an emergency call to 911", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-113863", "lang": "en", "text": "why is it still running stop the engine already", "gold": "{\"decline\":true}", "tag": "start_stop_set"}
+{"id": "t4-54158", "lang": "en", "text": "let there be some lights inside", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-76452", "lang": "en", "text": "i'd like to cancel my navigation", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-147218", "lang": "en", "text": "make the steering wheel warmer", "gold": "{\"decline\":true}", "tag": "wheel_heater_set"}
+{"id": "t4-110971", "lang": "en", "text": "decrease the seat ventilation please", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-131437", "lang": "en", "text": "please remind me of my last trip details", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-61445", "lang": "en", "text": "let's shuffle the playlist again", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set"}
+{"id": "t4-5332", "lang": "en", "text": "i really need some quiet so turn off the ac", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-57", "lang": "en", "text": "set the fan to high speed i need a breeze", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-47684", "lang": "en", "text": "for better navigation set the headlights on", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-79982", "lang": "en", "text": "find a local diner that's open right now", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-137004", "lang": "en", "text": "would you mind opening the trunk for me", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-68216", "lang": "en", "text": "i'll take a moment to read that message", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-90341", "lang": "en", "text": "play my favorite tunes would you", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-17182", "lang": "en", "text": "can we ignore the call", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-133933", "lang": "en", "text": "close the trunk it's still open", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-70328", "lang": "en", "text": "reply to that text i just received", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-80079", "lang": "en", "text": "can we avoid the toll roads today", "gold": "{\"decline\":true}", "tag": "nav_start"}
+{"id": "t4-108988", "lang": "en", "text": "i'd like my seat memory set to position one", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-102891", "lang": "en", "text": "i need to turn off the recirculation now", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-16310", "lang": "en", "text": "someone's calling answer it now", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-36146", "lang": "en", "text": "unlock all the doors kids want out", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-62625", "lang": "en", "text": "let's shuffle the playlist alright", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set"}
+{"id": "t4-75750", "lang": "en", "text": "let's put a pause on the gps i need clarity on the road", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-90688", "lang": "en", "text": "play relaxing nature sounds", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-14367", "lang": "en", "text": "i'm a bit concerned is the battery status at risk", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "battery_status_query"}
+{"id": "t4-9450", "lang": "en", "text": "adjust adaptive cruise distance to maximum", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-110975", "lang": "en", "text": "turn off the seat vent it's too much right now", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-39066", "lang": "en", "text": "can i turn off the fog lights now", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-133586", "lang": "en", "text": "i want to set a new trip can we reset this one", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-21106", "lang": "en", "text": "switch to rear camera view", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-40951", "lang": "en", "text": "open the fuel cap at the next stop", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-95595", "lang": "en", "text": "switch the radio to classical music", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-109738", "lang": "en", "text": "can i adjust the seating memory", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-9208", "lang": "en", "text": "drive faster but keep the distance safe", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-127719", "lang": "en", "text": "let the heater roar it's cold out there", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-104030", "lang": "en", "text": "activate heated seats for my kids kids", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-125727", "lang": "en", "text": "increase the cabin temperature just a bit", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-12177", "lang": "en", "text": "engage auto hold while i adjust the gear", "gold": "{\"decline\":true}", "tag": "auto_hold_set"}
+{"id": "t4-27848", "lang": "en", "text": "start cruise control", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-128941", "lang": "en", "text": "quickly check the tire pressure", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-5261", "lang": "en", "text": "could you turn the heating system off", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-8402", "lang": "en", "text": "i need a better distance for adaptive cruise please", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-37345", "lang": "en", "text": "please drive in eco mode from now on", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-85859", "lang": "en", "text": "just switch to bluetooth for the phone please", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-30842", "lang": "en", "text": "the evening chill is bad help defrost", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-150772", "lang": "en", "text": "open windows for fresh air", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-94271", "lang": "en", "text": "find the last played song", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-51102", "lang": "en", "text": "turn on high beams it's dark out here", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-102848", "lang": "en", "text": "switch it to the recirculated air setting", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-133259", "lang": "en", "text": "i want to start a new trip log", "gold": "{\"decline\":true}", "tag": "trip_reset"}
+{"id": "t4-15644", "lang": "en", "text": "i need you to answer the phone", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-127982", "lang": "en", "text": "set the temperature to a warm 72 degrees", "gold": "{\"decline\":true}", "tag": "temperature_set"}
+{"id": "t4-91628", "lang": "en", "text": "could we cello an ambiance with some light music", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-78333", "lang": "en", "text": "i'd appreciate silence as i navigate through here", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-36102", "lang": "en", "text": "unlock the back door for my friend", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-104269", "lang": "en", "text": "lower the seat heat please", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-77650", "lang": "en", "text": "stop sending alerts while i'm driving", "gold": "{\"decline\":true}", "tag": "mute_control"}
+{"id": "t4-34960", "lang": "en", "text": "please unlock all doors it feels too tight", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-140636", "lang": "en", "text": "i'd like to lower the volume now please", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-49569", "lang": "en", "text": "turn off the high beams it's too bright", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-10021", "lang": "en", "text": "make the ambient lights purple again", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-105389", "lang": "en", "text": "can we turn on the seat heaters for comfort", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-119325", "lang": "en", "text": "open the sunroof directly", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-100600", "lang": "en", "text": "bring up the reading light it's dark", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-49891", "lang": "en", "text": "dim the bright lights of oncoming cars", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-124767", "lang": "en", "text": "pull up the temperature a notch please", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-96850", "lang": "en", "text": "set the radio to my favorite station please", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-11488", "lang": "en", "text": "can you make the interior lights orange", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-10411", "lang": "en", "text": "put the ambient lights to blue", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-132391", "lang": "en", "text": "can i check how far we've traveled", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-68384", "lang": "en", "text": "read the latest text message", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-140922", "lang": "en", "text": "let's crank up the volume", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-56451", "lang": "en", "text": "activate lane assist i need some help", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-60411", "lang": "en", "text": "put everything on repeat", "gold": "{\"act\":\"media_control\"}", "tag": "media_repeat_set"}
+{"id": "t4-25600", "lang": "en", "text": "resume cruise control at the previous speed", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-135964", "lang": "en", "text": "i need a snack could open the trunk", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-142220", "lang": "en", "text": "need silence while parking any help", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-111358", "lang": "en", "text": "boost the seat vent i'm getting sweaty", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-137060", "lang": "en", "text": "is the trunk open i can't find my bag", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "trunk_open"}
+{"id": "t4-80787", "lang": "en", "text": "let's go for a drive to the beach", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-32891", "lang": "en", "text": "lock all the doors before we drive off", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-39899", "lang": "en", "text": "how about some fog lights visibility is poor", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-113661", "lang": "en", "text": "start the engine again please", "gold": "{\"decline\":true}", "tag": "start_stop_set"}
+{"id": "t4-111954", "lang": "en", "text": "limited cruise control to 75 mph set", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-21647", "lang": "en", "text": "what about the rearview is it working", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-30711", "lang": "en", "text": "make the fog go away quick", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-110589", "lang": "en", "text": "please ventilate the seat", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-27231", "lang": "en", "text": "set the cruise control for 65 mph please", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-110504", "lang": "en", "text": "hey activate seat ventilation will you", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-41932", "lang": "en", "text": "what's the fuel range before i need to refill", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-7876", "lang": "en", "text": "let's set the air conditioning to medium", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-115830", "lang": "en", "text": "adjust the steering wheel to the saved position", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-110824", "lang": "en", "text": "make the seat ventilator work", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-7720", "lang": "en", "text": "i want to keep the inside cool set ac to max please", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-134662", "lang": "en", "text": "shut the trunk when you can", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-67851", "lang": "en", "text": "give me a moment to check the messages would you", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-20373", "lang": "en", "text": "dial the help center for me now", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-95501", "lang": "en", "text": "search for a local radio station if you can", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-18389", "lang": "en", "text": "can you turn off the call so i can focus", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-34923", "lang": "en", "text": "unlock all doors before we get out", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-97685", "lang": "en", "text": "tune the radio to 101.5 fm", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-7526", "lang": "en", "text": "let's turn on the air conditioning it's hot", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-94021", "lang": "en", "text": "i dislike this song switch to the previous one", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-46728", "lang": "en", "text": "i'd like to turn on the hazard lights", "gold": "{\"decline\":true}", "tag": "hazard_lights_set"}
+{"id": "t4-2582", "lang": "en", "text": "change the ac mode to heating", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-60665", "lang": "en", "text": "let's not repeat the last song it was too loud", "gold": "{\"decline\":true}", "tag": "media_repeat_set"}
+{"id": "t4-18437", "lang": "en", "text": "steer clear of calls let's turn that off", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-39475", "lang": "en", "text": "turn on the fog lights it's really bright out", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-54569", "lang": "en", "text": "hold the lane assistance function", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-836", "lang": "en", "text": "turn the fan to high please", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-53876", "lang": "en", "text": "can you dim the interior lights i need less glare", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-35311", "lang": "en", "text": "unlock all doors for my friends", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-1855", "lang": "en", "text": "lower the fan speed for the ac it's blowing too hard", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-77498", "lang": "en", "text": "i don't want to hear anything at the moment", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-100083", "lang": "en", "text": "could you dim the reading light", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-6339", "lang": "en", "text": "change it to cool please", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-61295", "lang": "en", "text": "turn off media shuffle for this playlist", "gold": "{\"decline\":true}", "tag": "media_shuffle_set"}
+{"id": "t4-39230", "lang": "en", "text": "journey's just begun could we activate the fog lights", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-49004", "lang": "en", "text": "headlights on please", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-124318", "lang": "en", "text": "adjust the system volume to the maximum", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-32605", "lang": "en", "text": "can we lock all the doors i'd feel safer with the fog blocking visibility", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-130191", "lang": "en", "text": "what does the tire pressure say", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-93815", "lang": "en", "text": "can you play the previous track", "gold": "{\"act\":\"media_control\"}", "tag": "previous_track", "accept": ["play_media"]}
+{"id": "t4-68995", "lang": "en", "text": "please send a reply to jake on my way", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-36773", "lang": "en", "text": "let's put the car in sport mode it's a fun drive", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-7157", "lang": "en", "text": "i'm sweltering set the ac to medium", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-54599", "lang": "en", "text": "turn on lane keep assist now", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-98508", "lang": "en", "text": "let's try a different station shall we", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-90940", "lang": "en", "text": "crank up the music i need some vibes", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control", "set_volume"]}
+{"id": "t4-129471", "lang": "en", "text": "let's check tire pressure before going further okay", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-151753", "lang": "en", "text": "please put the windshield wipers on", "gold": "{\"decline\":true}", "tag": "wipers_set"}
+{"id": "t4-87052", "lang": "en", "text": "can we set the phone connect to sync", "gold": "{\"decline\":true}", "tag": "phone_connection_control"}
+{"id": "t4-48201", "lang": "en", "text": "kindly put the headlights back to low beam", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-20919", "lang": "en", "text": "i need the rear view camera right now", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-28146", "lang": "en", "text": "set the cruise control to 65 miles per hour thanks", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-146666", "lang": "en", "text": "make my steering wheel cozier please", "gold": "{\"decline\":true}", "tag": "wheel_heater_set"}
+{"id": "t4-81504", "lang": "en", "text": "i'd like to change the music now", "gold": "{\"act\":\"media_control\"}", "tag": "next_track", "accept": ["play_media"]}
+{"id": "t4-41991", "lang": "en", "text": "how many kilometers until the fuel runs out", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-101559", "lang": "en", "text": "fasten the moisture settings in here a tad", "gold": "{\"decline\":true}", "tag": "recirculation_set"}
+{"id": "t4-40121", "lang": "en", "text": "set the fog lights in case visibility drops some more", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-35721", "lang": "en", "text": "please unlock all the doors now", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-83541", "lang": "en", "text": "how's the odometer status", "gold": "{\"decline\":true}", "tag": "odometer_query"}
+{"id": "t4-137335", "lang": "en", "text": "please open the trunk i have groceries to load", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_open"}
+{"id": "t4-65609", "lang": "en", "text": "stop playback of the current track", "gold": "{\"act\":\"media_control\"}", "tag": "media_stop", "accept": ["set_volume"]}
+{"id": "t4-62120", "lang": "en", "text": "avoid repeat on the current track shuffle that playlist", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set"}
+{"id": "t4-48180", "lang": "en", "text": "turn on the headlights it's getting dark", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-76829", "lang": "en", "text": "make it quieter please", "gold": "{\"act\":\"set_volume\"}", "tag": "nav_cancel", "accept": ["media_control"]}
+{"id": "t4-100771", "lang": "en", "text": "let's put the reading light on for now", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-111303", "lang": "en", "text": "can you enable the seat vent for comfort", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-11939", "lang": "en", "text": "how do i activate automatic hold", "gold": "{\"decline\":true}", "tag": "auto_hold_set"}
+{"id": "t4-37234", "lang": "en", "text": "adjust the driving mode it's too slippery now", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-5351", "lang": "en", "text": "lower the ac please it's too noisy right now", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control", "accept": ["set_temperature", "set_fan"]}
+{"id": "t4-105851", "lang": "en", "text": "set seat warmers now it's icy", "gold": "{\"act\":\"set_seat_heating\"}", "tag": "seat_heater_set"}
+{"id": "t4-20224", "lang": "en", "text": "hey initiate a call to john", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-19086", "lang": "en", "text": "i need to call sarah", "gold": "{\"act\":\"call_contact\"}", "tag": "call_control"}
+{"id": "t4-37187", "lang": "en", "text": "let's shift the drive mode to sport", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-111380", "lang": "en", "text": "i'd like my seat ventilation activated", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-79144", "lang": "en", "text": "can we mute the vehicle notifications for a little bit", "gold": "{\"decline\":true}", "tag": "mute_control"}
+{"id": "t4-151177", "lang": "en", "text": "this rain is really messing with visibility", "gold": "{\"decline\":true}", "tag": "wipers_set"}
+{"id": "t4-110783", "lang": "en", "text": "turn on my seat cooler", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-39295", "lang": "en", "text": "turn on the fog lights it's thick outside", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-112014", "lang": "en", "text": "please return the speed limiter to normal", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-96195", "lang": "en", "text": "could you please tune into the news station", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-21745", "lang": "en", "text": "let's activate the rearview camera please", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-66998", "lang": "en", "text": "can you read the new message", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-119372", "lang": "en", "text": "open the sunroof it's too stuffy in here", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-100110", "lang": "en", "text": "turn on the reading light it's dark", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-144121", "lang": "en", "text": "set sound to level five", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-14900", "lang": "en", "text": "what's the battery level right now", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "battery_status_query"}
+{"id": "t4-109128", "lang": "en", "text": "please store this seat position for me", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-110859", "lang": "en", "text": "activate the seat ventilation for comfort", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-84806", "lang": "en", "text": "activate park distance alert", "gold": "{\"decline\":true}", "tag": "park_distance_alert_set"}
+{"id": "t4-118521", "lang": "en", "text": "sunroof open up for some fresh air", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-53699", "lang": "en", "text": "dim the interior light for a cozy feel", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-100602", "lang": "en", "text": "reading light on it's dark in here", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-24598", "lang": "en", "text": "cancel the cruise control that was way too fast", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-48585", "lang": "en", "text": "with snow falling prefer strong headlights now", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-31628", "lang": "en", "text": "could you help me with the windshield fog", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-73399", "lang": "en", "text": "set my mirrors to the best angle", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-32541", "lang": "en", "text": "lock all the doors without delay", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-153049", "lang": "en", "text": "set the windshield wipers to high speed quick", "gold": "{\"decline\":true}", "tag": "wipers_set"}
+{"id": "t4-41458", "lang": "en", "text": "change the fuel cap we're stopped in snow", "gold": "{\"decline\":true}", "tag": "fuel_cap_open"}
+{"id": "t4-119684", "lang": "en", "text": "sunroof angle a bit more fresh air over here", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-106925", "lang": "en", "text": "do you remember my seat memory number two", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-48568", "lang": "en", "text": "i'd like to have the headlights adjusted for this tunnel", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-111816", "lang": "en", "text": "keep the speed limit set at 65", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-116062", "lang": "en", "text": "fetch my steering wheel memory setting please", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-45971", "lang": "en", "text": "are the hazard lights active currently", "gold": "{\"decline\":true}", "tag": "hazard_lights_set"}
+{"id": "t4-66979", "lang": "en", "text": "please acknowledge this incoming text message", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-124132", "lang": "en", "text": "adjust the system volume up a bit", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-92262", "lang": "en", "text": "i'd like to play my favorite playlist", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-142097", "lang": "en", "text": "volume muted for now it's way too loud in here", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-39350", "lang": "en", "text": "turn off the fog lights they're too bright", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}
+{"id": "t4-96454", "lang": "en", "text": "set the radio to my favorite channel", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-126680", "lang": "en", "text": "can you set the temperature to seventy five", "gold": "{\"decline\":true}", "tag": "temperature_set"}
+{"id": "t4-131682", "lang": "en", "text": "review recent trips for today", "gold": "{\"decline\":true}", "tag": "trip_query"}
+{"id": "t4-53637", "lang": "en", "text": "can you switch on the cabin lights", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-77895", "lang": "en", "text": "could you please keep everything really quiet", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-474", "lang": "en", "text": "please lower the fan speed for me", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-120598", "lang": "en", "text": "let's put the suspension in sport mode now", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-126571", "lang": "en", "text": "can you set the car cooler i'm sweating it out", "gold": "{\"act\":\"set_temperature\"}", "tag": "temperature_set", "accept": ["set_climate"]}
+{"id": "t4-1998", "lang": "en", "text": "adjust the fan speed to high we're hot", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-57636", "lang": "en", "text": "can you check for service alerts", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "maintenance_status_query"}
+{"id": "t4-33141", "lang": "en", "text": "lock the car doors before i exit", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-149778", "lang": "en", "text": "open the window a little it's too stuffy", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-41948", "lang": "en", "text": "i'd like to check how much fuel we have left", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "fuel_range_query"}
+{"id": "t4-112857", "lang": "en", "text": "set the speed limiter to thirty", "gold": "{\"decline\":true}", "tag": "speed_limiter_set"}
+{"id": "t4-129072", "lang": "en", "text": "what tires pressure do i currently have", "gold": "{\"act\":\"get_vehicle_status\"}", "tag": "tire_pressure_query"}
+{"id": "t4-25290", "lang": "en", "text": "activate the cruise control to resume speed", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-134889", "lang": "en", "text": "close the trunk when you can", "gold": "{\"act\":\"set_trunk\"}", "tag": "trunk_close"}
+{"id": "t4-61169", "lang": "en", "text": "can we shuffle the playlist make it interesting", "gold": "{\"act\":\"media_control\"}", "tag": "media_shuffle_set"}
+{"id": "t4-108294", "lang": "en", "text": "remember my seat position please", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-74043", "lang": "en", "text": "give me a view from the left side mirrors", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-5628", "lang": "en", "text": "please switch off the ac it's cooling way too much", "gold": "{\"act\":\"set_climate\"}", "tag": "ac_control"}
+{"id": "t4-34809", "lang": "en", "text": "unlock all the doors it's hot in here", "gold": "{\"decline\":true}", "tag": "door_unlock_all"}
+{"id": "t4-71986", "lang": "en", "text": "send a message to tony", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-64", "lang": "en", "text": "adjust the a c fan speed to max", "gold": "{\"act\":\"set_fan\"}", "tag": "ac_control", "accept": ["set_climate"]}
+{"id": "t4-68624", "lang": "en", "text": "can you read any messages for me", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-106852", "lang": "en", "text": "set my seat to the memory position", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-143046", "lang": "en", "text": "turn the music up to max volume", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-106393", "lang": "en", "text": "let's recall the first seat memory", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-119326", "lang": "en", "text": "open the sunroof when you get a chance", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-28001", "lang": "en", "text": "keep the cruise control engaged for a while", "gold": "{\"decline\":true}", "tag": "cruise_control"}
+{"id": "t4-67856", "lang": "en", "text": "i want to read that message from mike", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-95952", "lang": "en", "text": "get me the latest news on the radio", "gold": "{\"act\":\"play_media\"}", "tag": "radio_control", "accept": ["media_control"]}
+{"id": "t4-74766", "lang": "en", "text": "adjust the rear view mirror it's too low", "gold": "{\"decline\":true}", "tag": "mirror_heat_set"}
+{"id": "t4-51414", "lang": "en", "text": "make the headlights brighter i can barely see", "gold": "{\"decline\":true}", "tag": "front_lights_control"}
+{"id": "t4-21896", "lang": "en", "text": "give me a view from the backup camera", "gold": "{\"decline\":true}", "tag": "camera_view_set"}
+{"id": "t4-9284", "lang": "en", "text": "let's make this cruise control more sensitive", "gold": "{\"decline\":true}", "tag": "adaptive_cruise_distance_set"}
+{"id": "t4-18418", "lang": "en", "text": "not interested in speaking right now", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-70459", "lang": "en", "text": "pass on my regards in a text to jane", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-80864", "lang": "en", "text": "hey i need to go to the nearest gas station now", "gold": "{\"act\":\"navigate\"}", "tag": "nav_start", "accept": ["find_place"]}
+{"id": "t4-146766", "lang": "en", "text": "heated steering wheel on please", "gold": "{\"decline\":true}", "tag": "wheel_heater_set"}
+{"id": "t4-92145", "lang": "en", "text": "play some holiday music", "gold": "{\"act\":\"play_media\"}", "tag": "play_music", "accept": ["media_control"]}
+{"id": "t4-34164", "lang": "en", "text": "do you mind locking the car", "gold": "{\"decline\":true}", "tag": "door_lock_set"}
+{"id": "t4-144481", "lang": "en", "text": "put the volume to halfway", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-67201", "lang": "en", "text": "alexa can you read my messages", "gold": "{\"decline\":true}", "tag": "message_control"}
+{"id": "t4-43718", "lang": "en", "text": "is my glovebox closed", "gold": "{\"decline\":true}", "tag": "glovebox_open"}
+{"id": "t4-17849", "lang": "en", "text": "disconnect the call i can't be distracted", "gold": "{\"decline\":true}", "tag": "call_control"}
+{"id": "t4-110447", "lang": "en", "text": "turn on the seat ventilation for the passenger", "gold": "{\"decline\":true}", "tag": "seat_vent_set"}
+{"id": "t4-76464", "lang": "en", "text": "can you erase the previous navigation route", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-74622", "lang": "en", "text": "heat the mirrors so they don't fog up", "gold": "{\"decline\":true}", "tag": "mirror_heat_set"}
+{"id": "t4-140875", "lang": "en", "text": "reduce the volume a touch if you can", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-37774", "lang": "en", "text": "suggest i set this car to sports mode", "gold": "{\"decline\":true}", "tag": "drive_mode_control"}
+{"id": "t4-141966", "lang": "en", "text": "quickly make it quiet here", "gold": "{\"act\":\"set_volume\"}", "tag": "mute_control", "accept": ["media_control"]}
+{"id": "t4-55080", "lang": "en", "text": "i want to disable the lane assist", "gold": "{\"decline\":true}", "tag": "lane_keep_assist_set"}
+{"id": "t4-144869", "lang": "en", "text": "set the music volume to 5", "gold": "{\"act\":\"set_volume\"}", "tag": "volume_set", "accept": ["media_control"]}
+{"id": "t4-30845", "lang": "en", "text": "it's too foggy help me see through by using the defroster", "gold": "{\"act\":\"defrost\"}", "tag": "defrost_set"}
+{"id": "t4-109654", "lang": "en", "text": "i want to save that memory position for my seat", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-149366", "lang": "en", "text": "shut the window i want my thoughts clarified", "gold": "{\"act\":\"set_window\"}", "tag": "window_set"}
+{"id": "t4-107851", "lang": "en", "text": "please recall my seat memory for comfort", "gold": "{\"decline\":true}", "tag": "memory_position_control"}
+{"id": "t4-73731", "lang": "en", "text": "might as well fold the side mirrors in", "gold": "{\"decline\":true}", "tag": "mirror_fold_set"}
+{"id": "t4-77163", "lang": "en", "text": "sorry but i want to cancel navigation", "gold": "{\"decline\":true}", "tag": "nav_cancel"}
+{"id": "t4-118791", "lang": "en", "text": "open the sunroof it's stifling already", "gold": "{\"act\":\"set_window\"}", "tag": "sunroof_open"}
+{"id": "t4-100641", "lang": "en", "text": "bring my reading light on please", "gold": "{\"act\":\"set_cabin_light\"}", "tag": "cabin_light_control"}
+{"id": "t4-38507", "lang": "en", "text": "i'd like to activate the fog lights now", "gold": "{\"decline\":true}", "tag": "fog_lights_set"}

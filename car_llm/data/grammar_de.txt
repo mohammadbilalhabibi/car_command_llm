@@ -1,0 +1,1012 @@
+# German sentences for the functions that MASSIVE does not have, and sentences where the car must not act.
+#
+# = decision            the right answer for the sentences below it; {a|b} is the list value that was used,
+#                       *8 means eight times as many sentences as usual
+# (a|b)                 one of these            [a|b]   one of these or nothing
+# {seat}                a value from the lists; "auf der fahrerseite > driver" is said > meant, "-" means nothing
+# ~ sentence            only for the development set (new wording), never for training
+# : list, :dev list     values for training, extra values that only the development set uses
+
+: seat
+auf der fahrerseite > driver
+für den fahrer > driver
+beim fahrer > driver
+auf meiner seite > driver
+vorne links > driver
+auf der beifahrerseite > passenger
+für den beifahrer > passenger
+für die beifahrerin > passenger
+beim beifahrer > passenger
+vorne rechts > passenger
+vorne > front
+hinten > rear
+im fond > rear
+auf der rückbank > rear
+für die kinder hinten > rear
+im ganzen auto > all
+überall > all
+für alle > all
+:dev seat
+am fahrerplatz > driver
+auf dem beifahrersitz > passenger
+auf den rücksitzen > rear
+
+: chair
+den fahrersitz > driver
+den beifahrersitz > passenger
+meinen sitz > driver
+die hinteren sitze > rear
+die sitze hinten > rear
+alle sitze > all
+
+: window
+das fenster > -
+das fenster > -
+das fenster > -
+das fahrerfenster > driver
+das fenster auf der fahrerseite > driver
+mein fenster > driver
+das beifahrerfenster > passenger
+das fenster auf der beifahrerseite > passenger
+das fenster vom beifahrer > passenger
+das fenster hinten links > rear_left
+das linke hintere fenster > rear_left
+das fenster hinten rechts > rear_right
+das rechte hintere fenster > rear_right
+die hinteren fenster > rear
+die fenster hinten > rear
+die vorderen fenster > front
+die fenster vorne > front
+alle fenster > all
+die fenster > all
+sämtliche fenster > all
+das schiebedach > sunroof
+das panoramadach > sunroof
+das dachfenster > sunroof
+:dev window
+das fenster vorne links > driver
+das fenster vorne rechts > passenger
+beide fenster hinten > rear
+das glasdach > sunroof
+
+: temp
+{n:16-28}
+{n:18-25}
+{h:17-25}
+
+: diff
+{n:1-5}
+
+: percent
+{t:10-100}
+{n:5-95}
+
+: step
+{t:5-30}
+{n:5-25}
+
+: level
+{n:1-7}
+
+: heat
+{n:1-3}
+
+: color
+rot > red
+grün > green
+blau > blue
+gelb > yellow
+orange > orange
+lila > purple
+violett > purple
+rosa > pink
+pink > pink
+weiß > white
+
+: city
+münchen
+nürnberg
+augsburg
+regensburg
+ingolstadt
+würzburg
+stuttgart
+frankfurt
+köln
+hamburg
+leipzig
+dresden
+hannover
+bremen
+salzburg
+wien
+bad tölz
+garmisch partenkirchen
+:dev city
+passau
+freiburg
+innsbruck
+kassel
+
+: street
+hauptstraße
+bahnhofstraße
+lindenallee
+goethestraße
+schillerstraße
+ringstraße
+am marktplatz
+gartenweg
+:dev street
+mozartstraße
+schulgasse
+
+: goal
+nach {city} > {city}
+nach {city} > {city}
+nach {city} > {city}
+in die {street} {n:1-120} > {street} {n}
+in die {street} in {city} > {street} in {city}
+zum bahnhof > bahnhof
+zum flughafen > flughafen
+zum flughafen {city} > flughafen {city}
+zum hauptbahnhof in {city} > hauptbahnhof in {city}
+zum krankenhaus > krankenhaus
+zum fußballstadion > fußballstadion
+zum büro > büro
+zum kindergarten > kindergarten
+zum baumarkt > baumarkt
+zum olympiapark > olympiapark
+zur arbeit > arbeit
+zur schule > schule
+zur universität > universität
+zur messe {city} > messe {city}
+zur nächsten tankstelle > nächsten tankstelle
+zur nächsten ladestation > nächsten ladestation
+zum nächsten rastplatz > nächsten rastplatz
+zu {who} > {who}
+zu meinen eltern > meinen eltern
+nach hause > nach hause
+nach hause > nach hause
+:dev goal
+zum zoo > zoo
+zur post > post
+zum schwimmbad > schwimmbad
+
+: who
+mama
+papa
+oma
+opa
+anna
+lukas
+sophie
+felix
+katharina
+michael schneider
+julia becker
+thomas wagner
+onkel peter
+tante monika
+doktor hoffmann
+:dev who
+jonas
+miriam
+frau zimmermann
+
+: person
+{who}
+{who}
+{who}
+{who}
+meine frau
+meinen mann
+meine mutter
+meinen vater
+meinen bruder
+meine schwester
+meinen chef
+das büro
+die werkstatt
+die pannenhilfe
+das hotel
+den zahnarzt
+herrn krause
+:dev person
+meine freundin
+den kundendienst
+
+: poi
+eine tankstelle > tankstelle
+eine ladesäule > ladesäule
+eine ladestation > ladestation
+eine raststätte > raststätte
+einen parkplatz > parkplatz
+ein parkhaus > parkhaus
+eine werkstatt > werkstatt
+eine apotheke > apotheke
+einen supermarkt > supermarkt
+eine bäckerei > bäckerei
+einen geldautomaten > geldautomaten
+ein hotel > hotel
+ein café > café
+ein italienisches restaurant > italienisches restaurant
+ein gutes restaurant > restaurant
+eine waschanlage > waschanlage
+:dev poi
+eine toilette > toilette
+einen imbiss > imbiss
+
+: nearest
+die nächste tankstelle > tankstelle
+die nächste ladesäule > ladesäule
+die nächste raststätte > raststätte
+der nächste parkplatz > parkplatz
+das nächste parkhaus > parkhaus
+die nächste werkstatt > werkstatt
+die nächste apotheke > apotheke
+der nächste supermarkt > supermarkt
+der nächste bäcker > bäcker
+der nächste geldautomat > geldautomat
+das nächste krankenhaus > krankenhaus
+:dev nearest
+die nächste toilette > toilette
+der nächste baumarkt > baumarkt
+
+: road
+der a {n:1-9} > a {n}
+der a {n:10-99} > a {n}
+der b {n:2-99} > b {n}
+dem mittleren ring > mittleren ring
+der autobahn nach {city} > autobahn nach {city}
+
+: before
+hey auto
+hallo auto
+okay
+du
+ähm
+also
+sag mal
+so
+
+: after
+bitte
+danke
+jetzt
+
+: can
+kannst du
+kannst du bitte
+könntest du
+könntest du bitte
+würdest du
+würdest du bitte
+
+: bit
+etwas
+ein bisschen
+ein wenig
+noch etwas
+noch ein bisschen
+deutlich
+
+# --- climate ------------------------------------------------------------------------------------------
+
+= set_temperature value={temp} zone={seat}
+(stell|stelle|setz|regel|dreh|mach) [bitte|mal] die (temperatur|heizung|klimaanlage|klima) [{seat}] auf {temp} grad
+[{seat}] {temp} grad [bitte]
+temperatur [{seat}] [auf] {temp} [grad]
+{can} die temperatur [{seat}] auf {temp} grad (stellen|einstellen|setzen|bringen)
+ich (hätte|möchte|will) [gern|gerne] [{seat}] {temp} grad [haben]
+heiz [bitte] [{seat}] auf {temp} grad [auf|hoch]
+kühl [bitte] [{seat}] auf {temp} grad [runter|ab]
+mach es [bitte] [{seat}] {temp} grad warm
+[{seat}] auf {temp} grad (heizen|kühlen|stellen)
+die temperatur [{seat}] soll [bei] {temp} grad (sein|liegen)
+innenraum auf {temp} grad
+~ reguliere den innenraum auf {temp} grad
+~ es soll [{seat}] {temp} grad haben
+
+= set_temperature change=up zone={seat}
+mach [es] [bitte|mal] [{seat}] [{bit}] wärmer
+[{bit}] wärmer [{seat}] [bitte]
+(erhöh|erhöhe) [bitte] die temperatur [{seat}] [{bit}]
+dreh [bitte|mal] die heizung [{seat}] [{bit}] (hoch|höher|auf|stärker)
+die temperatur [{seat}] [bitte] (erhöhen|hochdrehen|höher stellen)
+{can} es [{seat}] [{bit}] wärmer machen
+ich hätte es gern [{seat}] [{bit}] wärmer
+~ [{seat}] mehr heizen bitte
+
+= set_temperature change=down zone={seat}
+mach [es] [bitte|mal] [{seat}] [{bit}] (kälter|kühler)
+[{bit}] (kälter|kühler) [{seat}] [bitte]
+(senk|senke|verringere) [bitte] die temperatur [{seat}] [{bit}]
+dreh [bitte|mal] die heizung [{seat}] [{bit}] (runter|herunter|zurück|niedriger)
+die temperatur [{seat}] [bitte] (senken|runterdrehen|niedriger stellen)
+{can} es [{seat}] [{bit}] (kälter|kühler) machen
+ich hätte es gern [{seat}] [{bit}] kühler
+~ [{seat}] weniger heizen bitte
+
+= set_temperature change=up value={diff} zone={seat}
+(erhöh|erhöhe) die temperatur [{seat}] um {diff} grad
+[mach es|bitte] [{seat}] {diff} grad wärmer
+stell die (temperatur|heizung) [{seat}] {diff} grad (höher|wärmer)
+{can} die temperatur [{seat}] um {diff} grad erhöhen
+
+= set_temperature change=down value={diff} zone={seat}
+(senk|senke|verringere|reduzier) die temperatur [{seat}] um {diff} grad
+[mach es|bitte] [{seat}] {diff} grad (kälter|kühler)
+stell die (temperatur|heizung) [{seat}] {diff} grad (tiefer|kälter|niedriger)
+{can} die temperatur [{seat}] um {diff} grad senken
+
+= set_temperature change=max zone={seat}
+(stell|dreh|mach) die (heizung|temperatur) [{seat}] auf (maximum|die höchste stufe|volle leistung|ganz warm)
+heizung [{seat}] (voll aufdrehen|auf maximum|auf anschlag)
+mach es [{seat}] so warm wie möglich
+
+= set_temperature change=min zone={seat}
+(stell|dreh|mach) die temperatur [{seat}] auf (minimum|die niedrigste stufe|ganz kalt)
+mach es [{seat}] so kalt wie möglich
+temperatur [{seat}] ganz runter
+
+= set_climate change=on
+(schalte|schalt|mach) [bitte|mal] die (klimaanlage|klima|heizung|klimaautomatik) (an|ein)
+(klimaanlage|klima|heizung|klimaautomatik) [bitte] (an|einschalten|anmachen)
+{can} die (klimaanlage|klima|heizung) (anmachen|einschalten|anschalten)
+ich (brauche|will) die (klimaanlage|heizung)
+aktiviere die (klimaanlage|heizung|klimaautomatik)
+~ die klimaanlage soll laufen
+
+= set_climate change=off
+(schalte|schalt|mach) [bitte|mal] die (klimaanlage|klima|heizung|klimaautomatik) [wieder] aus
+(klimaanlage|klima|heizung|klimaautomatik) [bitte] (aus|ausschalten|ausmachen|abschalten)
+{can} die (klimaanlage|klima|heizung) (ausmachen|ausschalten|abschalten)
+deaktiviere die (klimaanlage|heizung|klimaautomatik)
+~ die heizung kann aus
+
+= set_fan value={level} zone={seat}
+(stell|stelle|dreh|schalte|mach) [bitte] (die lüftung|das gebläse|den lüfter|den ventilator) [{seat}] auf [stufe] {level}
+(lüftung|gebläse|lüfter|ventilator) [{seat}] [auf] [stufe] {level} [bitte]
+{can} (die lüftung|das gebläse) [{seat}] auf stufe {level} stellen
+~ lüftungsstufe {level} [{seat}] bitte
+
+= set_fan value={percent} unit=percent zone={seat}
+(stell|stelle|dreh|mach) (die lüftung|das gebläse|den lüfter|den ventilator) [{seat}] auf {percent} prozent
+(lüftung|gebläse|ventilator) [{seat}] [auf] {percent} prozent [bitte]
+{can} (die lüftung|den lüfter) [{seat}] auf {percent} prozent stellen
+
+= set_fan change=up zone={seat}
+(stell|dreh|mach) [bitte|mal] (die lüftung|das gebläse|den lüfter) [{seat}] [{bit}] (höher|stärker|auf)
+(lüftung|gebläse) [{seat}] [{bit}] (stärker|höher|mehr) [bitte]
+[bitte] mehr luft [{seat}]
+{can} (die lüftung|das gebläse) [{seat}] [{bit}] (stärker|höher) stellen
+~ ich brauche [{seat}] mehr wind
+
+= set_fan change=down zone={seat}
+(stell|dreh|mach) [bitte|mal] (die lüftung|das gebläse|den lüfter) [{seat}] [{bit}] (niedriger|schwächer|runter|zurück|leiser)
+(lüftung|gebläse) [{seat}] [{bit}] (schwächer|niedriger|weniger|leiser) [bitte]
+[bitte] weniger luft [{seat}]
+{can} (die lüftung|das gebläse) [{seat}] [{bit}] (schwächer|niedriger) stellen
+~ das gebläse [{seat}] ist zu stark mach es schwächer
+
+= set_fan change=on zone={seat}
+(schalte|schalt|mach) [bitte|mal] (die lüftung|das gebläse|den lüfter|den ventilator) [{seat}] (an|ein)
+(lüftung|gebläse|lüfter|ventilator) [{seat}] [bitte] (an|einschalten|anmachen)
+
+= set_fan change=off zone={seat}
+(schalte|schalt|mach) [bitte|mal] (die lüftung|das gebläse|den lüfter|den ventilator) [{seat}] aus
+(lüftung|gebläse|lüfter|ventilator) [{seat}] [bitte] (aus|ausschalten|ausmachen)
+
+= set_fan change=max zone={seat}
+(lüftung|gebläse) [{seat}] auf (maximum|volle stärke|höchste stufe)
+(stell|dreh|mach) (die lüftung|das gebläse) [{seat}] (voll auf|auf maximum|auf die höchste stufe|ganz auf)
+
+= set_seat_heating change=on zone={seat|chair}
+(schalte|schalt|mach) [bitte|mal] die sitzheizung [{seat}] (an|ein)
+sitzheizung [{seat}] [bitte] (an|einschalten|anmachen)
+{can} die sitzheizung [{seat}] (anmachen|einschalten|anschalten)
+(heiz|wärm|beheize) [bitte] {chair}
+ich möchte die sitzheizung [{seat}] [anhaben|haben]
+~ {chair} [bitte] beheizen
+
+= set_seat_heating change=off zone={seat}
+(schalte|schalt|mach) [bitte|mal] die sitzheizung [{seat}] [wieder] aus
+sitzheizung [{seat}] [bitte] (aus|ausschalten|ausmachen|abschalten)
+{can} die sitzheizung [{seat}] (ausmachen|ausschalten|abschalten)
+~ die sitzheizung [{seat}] kann aus
+
+= set_seat_heating value={heat} zone={seat}
+(stell|stelle|schalte|dreh|mach) [bitte] die sitzheizung [{seat}] auf [stufe] {heat}
+sitzheizung [{seat}] [auf] stufe {heat} [bitte]
+{can} die sitzheizung [{seat}] auf stufe {heat} stellen
+
+= set_seat_heating change=up zone={seat}
+(stell|dreh|mach) [bitte|mal] die sitzheizung [{seat}] [{bit}] (höher|wärmer|stärker|hoch)
+sitzheizung [{seat}] [{bit}] (höher|wärmer|stärker) [bitte]
+
+= set_seat_heating change=down zone={seat}
+(stell|dreh|mach) [bitte|mal] die sitzheizung [{seat}] [{bit}] (niedriger|runter|schwächer|zurück)
+sitzheizung [{seat}] [{bit}] (niedriger|schwächer|runter) [bitte]
+
+= set_seat_heating change=max zone={seat}
+(stell|dreh|mach) die sitzheizung [{seat}] (voll auf|auf maximum|auf die höchste stufe)
+sitzheizung [{seat}] auf (maximum|volle stufe|höchste stufe)
+
+= defrost change=on zone={glass|heater|fromglass}
+(enteise|entfroste|befreie) [bitte|mal] {glass} [vom eis]
+{glass} [bitte] (enteisen|entfrosten|freimachen|abtauen|vom eis befreien)
+mach [bitte|mal] {glass} (frei|eisfrei|wieder klar)
+(schalte|mach) [bitte] die {heater} (an|ein)
+{heater} [bitte] (an|einschalten|anmachen|aktivieren)
+{can} {glass} (enteisen|entfrosten|freimachen)
+~ entferne den beschlag von {fromglass}
+
+= defrost change=off zone={heater|glass}
+(schalte|mach) [bitte] die {heater} [wieder] aus
+{heater} [bitte] (aus|ausschalten|ausmachen|deaktivieren)
+hör auf {glass} zu enteisen
+
+: glass
+die scheibe > -
+die scheiben > -
+die frontscheibe > front
+die windschutzscheibe > front
+die vordere scheibe > front
+die heckscheibe > rear
+die hintere scheibe > rear
+die scheibe hinten > rear
+
+: fromglass
+der frontscheibe > front
+der heckscheibe > rear
+
+: heater
+scheibenheizung > -
+frontscheibenheizung > front
+heckscheibenheizung > rear
+scheibenheizung vorne > front
+scheibenheizung hinten > rear
+
+# --- windows, boot, light -----------------------------------------------------------------------------
+
+= set_window change=open zone={window}
+öffne [bitte|mal] {window}
+mach [bitte|mal|doch mal] {window} auf
+{window} [bitte] (auf|öffnen|aufmachen|runter|ganz auf)
+{can} {window} (öffnen|aufmachen|runterlassen|runterfahren)
+lass [bitte|mal] {window} runter
+fahr [bitte|mal] {window} (runter|herunter)
+ich (möchte|will) {window} (öffnen|offen haben|aufmachen)
+{window} (soll|kann) (auf|geöffnet werden)
+~ kurbel [mal] {window} runter
+~ ich brauche frische luft mach {window} auf
+
+= set_window change=close zone={window}
+(schließ|schließe) [bitte|mal] {window}
+mach [bitte|mal|doch] {window} [wieder] zu
+{window} [bitte|wieder] (zu|schließen|zumachen|hoch|ganz zu)
+{can} {window} [wieder] (schließen|zumachen|hochfahren)
+fahr [bitte|mal] {window} [wieder] (hoch|rauf|nach oben)
+ich (möchte|will) {window} (schließen|zu haben|zumachen)
+{window} (soll|kann) [wieder] (zu|geschlossen werden)
+~ es zieht mach {window} zu
+~ es wird zu laut {window} bitte schließen
+
+= set_window value={percent} zone={window}
+(öffne|mach|stell|fahr) {window} (auf|zu) {percent} prozent [auf]
+{window} [auf|zu] {percent} prozent (öffnen|auf|aufmachen)
+{can} {window} auf {percent} prozent (öffnen|stellen)
+
+= set_window value=50 zone={window}
+(öffne|mach) [bitte] {window} (halb|zur hälfte) [auf]
+{window} [bitte] (halb|zur hälfte) (öffnen|auf|aufmachen|runter)
+{can} {window} halb (öffnen|aufmachen)
+
+= set_window change=ajar zone={window}
+(öffne|mach) [bitte|mal] {window} (einen spalt|einen spaltbreit|ein kleines stück|nur ein bisschen|ganz leicht) [auf]
+{window} [bitte] (einen spalt|ein kleines stück|nur ein wenig|leicht) (öffnen|auf|aufmachen|runter)
+{can} {window} (einen spalt|ein kleines stück) (öffnen|aufmachen)
+lass {window} (einen spalt|ein kleines stück) runter
+~ kipp [bitte] {window}
+
+= set_trunk change=open
+(öffne|entriegle) [bitte|mal] (den kofferraum|die heckklappe|den kofferraumdeckel)
+mach [bitte|mal] (den kofferraum|die heckklappe) auf
+(kofferraum|heckklappe) [bitte] (auf|öffnen|aufmachen|entriegeln)
+{can} (den kofferraum|die heckklappe) (öffnen|aufmachen)
+~ lass die heckklappe aufgehen
+
+= set_trunk change=close
+(schließ|schließe) [bitte|mal] (den kofferraum|die heckklappe|den kofferraumdeckel)
+mach [bitte|mal] (den kofferraum|die heckklappe) [wieder] zu
+(kofferraum|heckklappe) [bitte] (zu|schließen|zumachen)
+{can} (den kofferraum|die heckklappe) [wieder] (schließen|zumachen)
+~ fahr die heckklappe zu
+
+: lamp
+das licht
+das innenlicht
+die innenbeleuchtung
+die innenraumbeleuchtung
+das deckenlicht
+die leselampe
+das leselicht
+die ambientebeleuchtung
+die beleuchtung
+
+: lampword
+licht
+innenlicht
+innenbeleuchtung
+deckenlicht
+leselampe
+leselicht
+ambientebeleuchtung
+
+= set_cabin_light change=on zone={seat}
+(schalte|schalt|mach|knips) [bitte|mal] {lamp} [{seat}] (an|ein)
+{lampword} [{seat}] [bitte] (an|einschalten|anmachen)
+{can} {lamp} [{seat}] (anmachen|einschalten|anschalten)
+mach [bitte|mal] [{seat}] licht
+~ ich brauche [{seat}] licht zum lesen
+
+= set_cabin_light change=off zone={seat}
+(schalte|schalt|mach|knips) [bitte|mal] {lamp} [{seat}] [wieder] aus
+{lampword} [{seat}] [bitte] (aus|ausschalten|ausmachen)
+{can} {lamp} [{seat}] (ausmachen|ausschalten|abschalten)
+~ {lamp} [{seat}] kann aus
+
+= set_cabin_light change=up zone={seat}
+(mach|stell|dreh) [bitte|mal] {lamp} [{seat}] [{bit}] (heller|stärker)
+{lampword} [{seat}] [{bit}] heller [bitte]
+[{bit}] mehr licht [{seat}] [bitte]
+
+= set_cabin_light change=down zone={seat}
+(mach|stell|dreh) [bitte|mal] {lamp} [{seat}] [{bit}] (dunkler|schwächer)
+{lampword} [{seat}] [{bit}] dunkler [bitte]
+(dimme|dimm) [bitte|mal] {lamp} [{seat}] [{bit}]
+[{bit}] weniger licht [{seat}] [bitte]
+
+= set_cabin_light value={percent} zone={seat}
+(stell|stelle|dimme|setz|mach) {lamp} [{seat}] auf {percent} prozent
+{lampword} [{seat}] [auf] {percent} prozent [bitte]
+(stell|setz) die helligkeit [der innenbeleuchtung] [{seat}] auf {percent} prozent
+
+= set_cabin_light color={color} zone={seat}
+(stell|stelle|ändere|schalte|mach) {lamp} [{seat}] auf {color}
+{lampword} [{seat}] [auf|in] {color} [bitte]
+ich (möchte|hätte gern|will) {lamp} [{seat}] in {color}
+~ färbe die ambientebeleuchtung [{seat}] {color}
+
+# --- what the car knows -------------------------------------------------------------------------------
+
+= get_vehicle_status item=fuel
+wie viel (benzin|sprit|diesel|kraftstoff) (ist noch im tank|haben wir noch|habe ich noch|ist noch drin)
+wie voll ist der tank [noch]
+(muss ich|müssen wir) [bald|jetzt] tanken
+zeig mir (den tankstand|die tankfüllung)
+wie ist (der tankstand|die tankfüllung)
+~ ist noch genug sprit im auto
+
+= get_vehicle_status item=battery
+wie voll ist (der akku|die batterie) [vom auto|noch]
+wie ist der (ladestand|akkustand)
+zeig mir den (ladestand|akkustand)
+wie viel (akku|strom|prozent akku) (haben wir|habe ich|hat das auto) noch
+muss ich (bald|jetzt) laden
+~ ist das auto noch genug geladen
+
+= get_vehicle_status item=range
+wie weit (komme ich|kommen wir|kann ich|können wir) noch [fahren] [mit dem tank|mit dem akku]
+(wie groß ist|wie hoch ist|zeig mir) [noch] die reichweite
+wie viele kilometer (schaffe ich|schaffen wir|sind noch drin|kann ich noch fahren)
+[aktuelle|restliche] reichweite [bitte]
+~ reicht (der tank|der akku) noch für hundert kilometer
+
+= get_vehicle_status item=tire_pressure
+(wie ist|wie hoch ist) der reifendruck
+(prüfe|zeig mir|überprüf) [bitte] den reifendruck
+(stimmt|passt) der reifendruck [noch]
+(haben die reifen|hat der reifen) genug luft
+~ reifendruck anzeigen
+
+= get_vehicle_status item=oil
+wie ist der ölstand
+(prüfe|zeig mir|überprüf) [bitte] den ölstand
+(muss ich|müssen wir) öl nachfüllen
+(ist|haben wir) noch genug öl [im motor]
+~ ölstand anzeigen
+
+= get_vehicle_status item=inside_temperature
+wie warm ist es (hier drin|im auto|im innenraum|hier drinnen) [gerade]
+(welche|was für eine) temperatur haben wir (hier drin|im auto|im innenraum)
+(wie hoch ist|zeig mir) die innentemperatur
+~ wie viel grad hat es hier drinnen
+
+= get_vehicle_status item=windows
+sind [alle|die] fenster (zu|geschlossen|offen)
+ist (das schiebedach|ein fenster|das fenster hinten) [noch] (offen|zu|auf)
+~ habe ich ein fenster offen gelassen
+
+= get_vehicle_status item=doors
+sind [alle|die] türen (zu|geschlossen|verriegelt|offen)
+ist (eine tür|der kofferraum|die heckklappe) [noch] (offen|zu|auf)
+~ habe ich eine tür offen gelassen
+
+= get_vehicle_status item=speed
+wie schnell (fahre ich|fahren wir|bin ich|sind wir) [gerade|jetzt]
+(was ist|zeig mir) [gerade] (meine|die aktuelle) geschwindigkeit
+~ wie viel sachen habe ich drauf
+
+= get_vehicle_status item=service
+wann ist (die nächste inspektion|der nächste service|der nächste ölwechsel) [fällig]
+wann muss (das auto|der wagen) (zur inspektion|in die werkstatt|zum service|zum tüv)
+~ steht bald eine wartung an
+
+= get_vehicle_status
+zeig mir den (fahrzeugstatus|status vom auto|zustand vom auto)
+wie ist der (fahrzeugstatus|status vom auto|zustand vom auto)
+ist (mit dem auto|am auto) alles in ordnung
+wie geht es dem auto
+fahrzeugstatus [bitte]
+gibt es (warnungen|fehlermeldungen) [vom auto]
+
+# --- music, phone, navigation -------------------------------------------------------------------------
+
+= media_control action=pause
+(pausiere|pausier) [bitte|mal] [die musik|das lied|die wiedergabe|den podcast|das hörbuch]
+[die] musik [bitte] (pausieren|anhalten|kurz anhalten)
+halt [bitte|mal] die musik an
+pause [bitte]
+{can} die musik (pausieren|anhalten)
+~ mach die musik mal kurz pause
+
+= media_control action=resume
+spiel [bitte] weiter
+[die] (musik|wiedergabe) [bitte] (fortsetzen|weiterspielen)
+(setz|setze) die wiedergabe fort
+mach [bitte] (die musik|mit der musik|mit dem lied) weiter
+weiter mit (der musik|dem podcast|dem hörbuch)
+~ lass die musik weiterlaufen
+
+= media_control action=stop
+(stopp|stoppe) [bitte] [die musik|die wiedergabe|den podcast|das radio]
+(musik|radio|wiedergabe) [bitte] (aus|stopp|stoppen|ausschalten|beenden)
+(mach|schalte) [bitte|mal] (die musik|das radio|den podcast) aus
+beende die wiedergabe
+~ hör auf musik zu spielen
+
+= media_control action=next
+[spiel|spiele] [bitte] (das nächste lied|den nächsten song|den nächsten titel)
+(nächstes lied|nächster song|nächster titel) [bitte]
+(überspring|überspringe) [bitte] (das lied|den song|diesen titel|dieses lied)
+(lied|song|titel) überspringen
+geh zum nächsten (lied|titel|song)
+~ ich mag das nicht spiel das nächste
+
+= media_control action=previous
+[spiel|spiele] [bitte] (das vorherige lied|den vorherigen song|den letzten titel nochmal|das lied davor)
+(vorheriges lied|vorheriger song|vorheriger titel) [bitte]
+[geh] (ein lied|einen titel|einen song) zurück
+geh zurück zum (vorherigen|letzten) (lied|titel|song)
+~ nochmal das lied von eben
+
+= media_control action=repeat
+(wiederhole|wiederhol) [bitte] (das lied|den song|diesen titel|dieses lied)
+(spiel|spiele) (das lied|den song) [bitte] (nochmal|noch einmal|noch mal von vorne)
+(lied|song|titel) (wiederholen|in dauerschleife)
+~ das lied auf dauerschleife
+
+= media_control action=shuffle
+[schalte die|mach die] zufallswiedergabe [bitte] (an|ein)
+(misch|mische) [bitte] die (lieder|songs|playlist)
+spiel [die lieder|alles] in zufälliger reihenfolge
+~ spiel alles durcheinander
+
+= set_volume value={percent}
+(stell|stelle|setz|mach|dreh) [bitte] die (lautstärke|musik) auf {percent} [prozent]
+lautstärke [auf] {percent} [prozent] [bitte]
+{can} die lautstärke auf {percent} prozent (stellen|setzen)
+
+= set_volume change=up value={step}
+mach [bitte] die musik (um|noch) {step} prozent lauter
+erhöhe die lautstärke um {step} prozent
+
+= set_volume change=down value={step}
+mach [bitte] die musik um {step} prozent leiser
+(senke|verringere|reduziere) die lautstärke um {step} prozent
+
+= set_volume change=up
+(mach|dreh|stell) [bitte|mal] (die musik|das radio|den ton) [{bit}] (lauter|auf)
+[{bit}] lauter [bitte]
+
+= set_volume change=down
+(mach|dreh|stell) [bitte|mal] (die musik|das radio|den ton) [{bit}] (leiser|runter)
+[{bit}] leiser [bitte]
+
+= set_volume change=unmute
+(schalte|mach) den ton [bitte] wieder (an|ein)
+stummschaltung (aus|aufheben|beenden)
+ton wieder (an|ein)
+
+= navigate destination={goal|city}
+(navigiere|navigier) [mich] [bitte] {goal}
+(bring|fahr|führ|lots) [mich|uns] [bitte|mal] {goal}
+(starte|start) [bitte] die (navigation|route|zielführung) {goal}
+(route|navigation|zielführung) {goal} [starten] [bitte]
+ich (will|möchte|muss|würde gern) {goal} [fahren]
+wir (wollen|möchten|müssen) {goal} [fahren]
+wie komme ich [am schnellsten|von hier] {goal}
+{can} [mich|uns] {goal} (navigieren|bringen|fahren|führen)
+(zeig|such) mir den [schnellsten|kürzesten] weg {goal}
+~ setz als ziel {city}
+~ auf geht's {goal}
+
+= call_contact name={person|who}
+ruf [bitte|mal|doch mal] {person} an
+{person} [bitte] anrufen
+{can} {person} anrufen
+(wähl|wähle) [bitte] die nummer von {who}
+ich (möchte|will|muss) [mal] mit {who} (telefonieren|sprechen)
+(telefonier|verbinde mich) [bitte] mit {who}
+anruf (an|bei) {who} [starten]
+ich (möchte|will|muss) {person} anrufen
+~ stell eine verbindung zu {who} her
+~ klingel mal bei {who} durch
+
+= find_place what={poi}
+(such|suche|finde) [mir|uns] [bitte|mal] {poi} [in der nähe|auf der strecke|auf dem weg|in der umgebung]
+(gibt es|ist) [hier] [in der nähe] {poi}
+{can} [mir|uns] {poi} [in der nähe] (suchen|finden)
+ich (brauche|suche) {poi} [in der nähe]
+(zeig|zeige) mir {poi} [in der nähe|auf der strecke]
+~ wo gibt es hier {poi}
+
+= find_place what={nearest}
+wo ist [hier] {nearest}
+wie weit ist {nearest} [entfernt|weg]
+
+= find_place what={poi} place={city}
+(such|suche|finde) [mir|uns] [bitte] {poi} in {city}
+gibt es {poi} in {city}
+wo finde ich {poi} in {city}
+
+= get_traffic place={road}
+gibt es [gerade] [einen] stau auf {road}
+ist [gerade] stau auf {road}
+wie ist [gerade] (der verkehr|die verkehrslage) auf {road}
+(stau|verkehr) auf {road}
+wie sieht es auf {road} aus
+
+= get_traffic place={city}
+wie ist der verkehr (in|nach) {city}
+(gibt es|ist) stau (in|nach|rund um) {city}
+~ ist viel los auf den straßen in {city}
+
+= get_traffic
+(gibt es|ist) [gerade] stau [auf der strecke|vor uns|auf dem weg]
+wie ist [gerade] die verkehrslage
+[aktuelle] (verkehrslage|verkehrsmeldungen|staumeldungen) [bitte]
+
+# --- something is missing: the car has to ask ---------------------------------------------------------
+
+= ask set_temperature
+(stell|stelle) [bitte] die temperatur [{seat}] (ein|anders ein|neu ein)
+(ändere|änder|verstell) [bitte] die temperatur [{seat}]
+temperatur [{seat}] [bitte] (einstellen|ändern|anpassen)
+{can} die temperatur [{seat}] (ändern|einstellen|anpassen)
+[andere] temperatur [bitte]
+~ ich möchte eine andere temperatur [{seat}]
+
+= ask set_fan
+(stell|stelle) [bitte] (die lüftung|das gebläse) [{seat}] (ein|anders ein)
+(ändere|verstell) [bitte] (die lüftung|das gebläse) [{seat}]
+(lüftung|gebläse) [{seat}] [bitte] (einstellen|ändern|anpassen)
+~ (die lüftung|das gebläse) bitte
+
+= ask set_seat_heating
+(stell|stelle) [bitte] die sitzheizung [{seat}] (ein|anders ein)
+(ändere|verstell) [bitte] die sitzheizung [{seat}]
+sitzheizung [{seat}] [bitte] (einstellen|ändern|anpassen)
+
+= ask set_window
+{window} [bitte]
+(verstell|beweg|bewege) [bitte|mal] {window}
+{window} [bitte] (verstellen|bewegen|einstellen)
+~ {can} was mit dem fenster machen
+
+= ask set_trunk
+(den kofferraum|die heckklappe|kofferraum|heckklappe) [bitte]
+(kofferraum|heckklappe) (bedienen|bewegen) [bitte]
+
+= ask set_cabin_light
+(stell|stelle) [bitte] {lamp} [{seat}] (ein|anders ein)
+pass [bitte] {lamp} [{seat}] an
+(ändere|verstell) [bitte] {lamp} [{seat}]
+{lampword} [{seat}] [bitte] (einstellen|ändern|anpassen)
+~ {can} an der innenbeleuchtung was ändern
+
+= ask set_volume
+(stell|stelle) [bitte] die lautstärke (ein|anders ein|neu ein)
+(ändere|verstell) [bitte] die lautstärke
+pass [bitte] die lautstärke an
+{can} die lautstärke (ändern|anpassen)
+
+= ask navigate
+(navigiere|navigier) [mich] [bitte]
+(starte|start|öffne) [bitte] (die navigation|das navi|die zielführung|die routenplanung)
+(navigation|navi|zielführung) [bitte] (starten|an|einschalten)
+(ich brauche|zeig mir|plane|berechne) [bitte] eine [neue] route
+(neues ziel|ziel) (eingeben|einstellen)
+ich (will|möchte|muss) (wohin|irgendwohin|woanders hin) [fahren]
+~ bring mich mal irgendwohin
+
+= ask find_place
+(such|suche|finde) [mir] [bitte] (etwas|was|einen ort) in der nähe
+{can} [mir] was in der nähe suchen
+was gibt es hier in der nähe
+~ such mal was auf der strecke
+
+= ask call_contact
+ruf [bitte|mal] [jemanden|wen] an
+(starte|start|mach) [bitte] einen anruf
+ich (will|möchte|muss) [mal] (telefonieren|jemanden anrufen)
+(wähl|wähle) [bitte] eine nummer
+(telefon|anrufen|anruf) [bitte]
+~ ich muss dringend jemanden erreichen ruf an
+
+= ask set_alarm
+(stell|stelle) [mir|uns] [bitte|mal] einen wecker
+weck [mich|uns] [bitte|mal]
+{can} (mich|uns) wecken
+{can} [mir] einen wecker stellen
+wecker [bitte] stellen
+ich brauche [morgen|heute|am {day}] einen wecker
+stell [bitte] einen wecker für (morgen|heute|{day})
+~ der wecker soll klingeln
+
+: day
+montag
+dienstag
+mittwoch
+donnerstag
+freitag
+samstag
+sonntag
+
+= ask add_event
+erinnere mich [bitte|mal] [daran] [(morgen|heute|am {day}|um {n:6-20} uhr|später)]
+(mach|setz|erstell) [mir] [bitte|mal] eine erinnerung [(für morgen|für {day}|für {n:6-20} uhr)]
+(trag|trage) [bitte|mal] [(morgen|am {day})] einen termin ein
+{can} mich [bitte] (erinnern|an was erinnern)
+(leg|lege) [bitte] einen [neuen] termin an [(für morgen|für {day})]
+~ ich brauche eine gedächtnisstütze für {day}
+
+# --- the car must not act -----------------------------------------------------------------------------
+
+= decline *14
+# functions that this car does not offer
+(schalte|mach) [bitte] (die scheibenwischer|den scheibenwischer|das abblendlicht|das fernlicht|die nebelscheinwerfer|die warnblinkanlage|den tempomat|den tempomaten|die lenkradheizung|den spurassistenten|die sitzbelüftung|die sitzmassage|das standlicht|den motor) (an|ein|aus)
+(scheibenwischer|abblendlicht|fernlicht|nebelscheinwerfer|warnblinker|tempomat|lenkradheizung|sitzmassage|motor|standlicht|parkassistent) [bitte] (an|aus|einschalten|ausschalten|aktivieren)
+(blink|blinke) [bitte] (links|rechts)
+(setz|setze) den blinker [links|rechts]
+(klapp|klappe) [bitte] die (außenspiegel|spiegel|rücksitze) (ein|aus|um)
+(stell|verstell|fahr) [bitte] (meinen sitz|den sitz|den fahrersitz|das lenkrad|den rückspiegel) (nach vorne|nach hinten|höher|tiefer|zurück)
+(verriegel|verriegle|entriegel|entriegle|sperr) [bitte] (die türen|das auto|den wagen|die tür) [ab|auf]
+(türen|auto) [bitte] (verriegeln|abschließen|aufschließen|entriegeln)
+(öffne|mach) [bitte] (den tankdeckel|die motorhaube|das handschuhfach|die tür|die fahrertür|die türen) [auf]
+(hup|hupe) [mal|bitte]
+(park|parke) [bitte] [das auto|den wagen] (ein|aus|dort|hier)
+(fahr|brems|gib) [bitte|mal] (schneller|langsamer|ab|gas|links ran|rechts ran)
+(überhol|überhole) [bitte] (den lkw|den da vorne|das auto vor uns)
+(stell|setz) (den tempomat|die geschwindigkeit) auf {n:50-130}
+(schalte|wechsle) [bitte] in den (sportmodus|eco modus|komfortmodus|dritten gang|rückwärtsgang)
+(beende|stopp|brich) [bitte] (die navigation|die zielführung|die route) [ab]
+(leg|lege) [bitte] auf
+nimm [bitte] den anruf an
+lies [mir] [bitte] (meine nachrichten|die letzte nachricht|die sms von {who}) vor
+(schick|schreib|sende) {who} [bitte] eine (nachricht|sms|sprachnachricht)
+(starte|mach) [bitte] (die dashcam|die rückfahrkamera|ein foto|ein video) [an]
+(verbinde|koppel) [bitte] mein (handy|telefon) [mit dem auto]
+(spritz|wisch) [mal|bitte] die (scheibe|windschutzscheibe) [sauber|ab]
+~ (heb|senk) [bitte] das fahrwerk
+~ (aktiviere|deaktiviere) [bitte] die (kindersicherung|alarmanlage|start stopp automatik)
+# things at home or somewhere else
+(mach|schalte) [bitte] (das licht|die heizung|den ventilator|die klimaanlage) (im wohnzimmer|in der küche|im schlafzimmer|im büro|zuhause|im bad|im keller|im kinderzimmer) (an|aus|ein)
+(mach|öffne|schließ) [bitte] (das fenster|die fenster|die rollläden|die jalousien) (im wohnzimmer|in der küche|im schlafzimmer|im büro|zuhause|im bad)
+(stell|dreh) die heizung (im wohnzimmer|in der küche|im schlafzimmer|zuhause|im bad) auf {temp} grad
+(öffne|schließ) [bitte] das (garagentor|hoftor|gartentor)
+(schalte|mach) [bitte] (den fernseher|die waschmaschine|den backofen|den herd|die kaffeemaschine|den staubsauger) (an|aus|ein)
+~ ist zuhause (das licht|die heizung|der herd) noch an
+# told, not asked for
+(gestern|heute früh|letzte woche|vorhin) (war|stand) (das fenster|der kofferraum|das schiebedach|die heckklappe) [die ganze nacht|noch|wieder] offen
+(gestern|letzten winter|vorhin) (war|ist) die (heizung|klimaanlage|sitzheizung|lüftung) (kaputt|ausgefallen|zu laut gewesen|defekt)
+(mein bruder|meine frau|mein mann|mein kollege|meine tochter|mein chef) (hat|macht|lässt) (das fenster|die heizung|die sitzheizung|die musik|das licht) immer (an|auf|offen|laut|voll aufgedreht)
+(mein nachbar|meine schwester|er|sie) hat (gesagt|gemeint) (mach das fenster auf|ruf mich an|die musik ist zu laut|navigier nach {city}|stell die heizung höher)
+(im hotel|im büro|im zug|im flugzeug|bei uns im büro) (war|ist) es (immer|gestern|viel) zu (kalt|warm|laut|dunkel)
+(das fenster|die klimaanlage|der wecker|das radio|die sitzheizung|die musik) (hat mich genervt|gefällt mir|ist neu|war teuer|ist praktisch|war gestern schon an)
+wir waren (letztes jahr|im sommer|gestern|schon oft) in {city}
+wir fahren (im sommer|jedes jahr|bald wieder|nächstes jahr) nach {city}
+ich (war|bin) (gestern|früher|oft|letztes jahr) in {city} [gewesen]
+ich habe (gestern|vorhin|heute morgen|schon) (mit {who} telefoniert|{who} angerufen|den wecker gestellt|getankt|das auto gewaschen)
+(der wetterbericht|die musik|das hörbuch|der podcast) (gestern|vorhin|heute morgen) war (gut|langweilig|spannend|falsch)
+in {city} (habe ich mal gewohnt|ist es schön|wohnt meine schwester|war stau)
+~ (letztes mal|damals|neulich) hat (das fenster|die heckklappe|das schiebedach) geklemmt
+~ {who} (friert immer|hört gern laute musik|fährt oft nach {city})
+# the opposite of a command
+mach [bitte] {window} [jetzt|auf keinen fall|bloß] nicht (auf|zu)
+(öffne|schließ) [bitte] {window} [jetzt|auf keinen fall|bloß|lieber] nicht
+lass [bitte] (das fenster|die fenster|das schiebedach|die heckklappe|den kofferraum) (zu|offen|so|wie es ist)
+lass [bitte] (die heizung|die temperatur|die musik|das licht|die lautstärke|die klimaanlage) (so|wie sie ist|an|in ruhe)
+(mach|dreh|stell) (die heizung|die musik|die lüftung|die klimaanlage|das licht|das radio) [bitte|jetzt|bloß] nicht (aus|an|lauter|leiser|höher)
+ruf {person} [bitte|jetzt|lieber|bloß] nicht an
+(navigier|fahr) [mich] [bitte|jetzt] nicht {goal}
+(ich will|du sollst|du brauchst) (das fenster|die heizung|das licht|die musik|den wecker) nicht (öffnen|anmachen|ausmachen|ändern|anfassen)
+nein [doch] nicht (das fenster|die heizung|die musik|das licht)
+~ finger weg von (der heizung|dem fenster|der klimaanlage|dem radio)
+~ (das fenster|die heizung|das licht) bleibt (zu|aus|an|so)
+# questions about things, not requests
+(wie|warum) (funktioniert|heißt) (eine klimaanlage|die sitzheizung|ein schiebedach|der kofferraum|eine wärmepumpe) [eigentlich]
+(was kostet|wie teuer ist) (eine neue windschutzscheibe|eine sitzheizung|ein schiebedach|ein satz reifen|eine neue heckklappe)
+(wer hat|wann wurde) (das fenster|die klimaanlage|die sitzheizung|das radio|der scheibenwischer) erfunden
+(warum|wieso) (ist|geht) (die heizung|das fenster|die klimaanlage|das licht) [immer] (so laut|kaputt|nicht|so langsam)
+(kann man|darf man|soll man) (im winter|beim fahren|auf der autobahn) (das fenster|das schiebedach|den kofferraum|die heckklappe) (öffnen|aufmachen|offen lassen)
+(welche farbe|welches material) hat (das fenster|die heckklappe|der sitz|das schiebedach)
+(ist|sind) (eine sitzheizung|klimaanlagen|panoramadächer) (gesund|schädlich|sinnvoll|teuer)
+~ (braucht|verbraucht) (die sitzheizung|die klimaanlage|das licht) viel strom
+# talk in the car
+(schau|guck) mal (das haus|das auto|der hund|der berg|die brücke) da (drüben|vorne|hinten)
+(ich bin|wir sind|die kinder sind) (müde|hungrig|gleich da|spät dran|gut gelaunt|im urlaub)
+(danke|vielen dank|super|alles klar|perfekt|okay|na gut) [das reicht|das wars|auto]
+(guten morgen|hallo|guten abend|servus|tschüss|bis später) [auto|zusammen]
+(wie geht's|was machst du|wer bist du|wie heißt du|magst du mich|bist du ein mensch)
+(erzähl|sag) mir (einen witz|was lustiges|ein gedicht|was du kannst)
+(das essen|der film|das spiel|die feier) (gestern|heute) war (toll|langweilig|lecker|lang)
+(hast du|haben wir) (den schlüssel|die milch|die sonnenbrille|das ladekabel|die jacken) (dabei|vergessen|eingepackt)
+(wir müssen|ich muss) (noch|später|morgen) (einkaufen|die milch holen|den müll rausbringen|zum friseur|packen)
+~ (pass auf|achtung|vorsicht) (da vorne ist rot|der bremst|da kommt ein radfahrer)
+~ (habt ihr|hast du) (hunger|durst|gut geschlafen)
+
+# --- second version: more kinds of sentences, written after the first training had been checked on the development set ---
+# (only for training; the development set did not change, so both trainings can be compared)
+
+= decline *11
+# the thing is only described
+(das fenster|das schiebedach|der kofferraum|die heckklappe) ist (schon|endlich) (offen|zu|auf)
+(die heizung|das licht|die musik|das radio|die lüftung|die klimaanlage) ist (schon|endlich) (an|aus)
+(die heizung|die musik|das licht|die lüftung) (kann|darf|soll) (an|aus|so) bleiben
+(das fenster|das schiebedach|der kofferraum) (kann|darf|soll) (zu|offen|so) bleiben
+ich (mag|liebe|hasse|vermisse) (das licht hier|die musik|die neuen sitze|dieses lied|das schiebedach|die sitzheizung)
+(das fenster|der kofferraum|das schiebedach|die lüftung) (macht komische geräusche|ist dreckig|hat einen kratzer|ist undicht|muss geputzt werden)
+(jemand|die werkstatt|mein vater) (muss|sollte|wird) (das fenster|die heizung|die klimaanlage|den kofferraum) (reparieren|putzen|prüfen)
+wer hat (das fenster aufgemacht|das licht angemacht|die heizung hochgedreht|den sender gewechselt|den kofferraum zugemacht)
+warum hast du (das fenster aufgemacht|das licht angemacht|die musik gestoppt|die heizung ausgemacht|ihn angerufen)
+(wenn es regnet|wenn ich müde werde|wenn es dunkel wird|im winter) (mache ich das fenster zu|mache ich das licht an|drehe ich die musik auf|nehme ich die sitzheizung)
+vielleicht (machen wir|mache ich) (später|morgen|nach der pause) (das fenster auf|die heizung an|musik an)
+ich dachte (das fenster|der kofferraum|das licht|das radio) wäre (offen|zu|an|aus)
+# questions about the car
+wie (oft|lange) (muss die klimaanlage gewartet werden|hält die batterie|darf ich die sitzheizung nutzen|braucht die scheibenheizung)
+(ist es|ist das) (erlaubt|gefährlich|verboten|schlimm) (mit offenem fenster zu fahren|das schiebedach bei regen zu öffnen|das licht anzulassen|mit lauter musik zu fahren)
+(welcher knopf|welcher schalter|welcher hebel) ist für (die sitzheizung|das fenster|das licht|die lüftung|den kofferraum)
+wo ist (der schalter|der knopf|die sicherung) für (die sitzheizung|das schiebedach|das innenlicht|den kofferraum|die lüftung)
+hat (das auto|dieses auto|dein auto) (ein schiebedach|eine sitzheizung|ein radio|eine klimaanlage|ambientelicht)
+# more functions that this car does not offer
+(schalte|mach) [bitte] (die massagefunktion|das head up display|den regensensor|die parksensoren|das wlan|den hotspot|bluetooth|den blinker|den anhängermodus|das nachtsichtgerät|die spiegelheizung|die traktionskontrolle|den bildschirm) (an|ein|aus)
+(öffne|schließ|schließe) [bitte] (die ladeklappe|den ladeanschluss|die mittelkonsole|den getränkehalter|die dachbox|die laderaumabdeckung)
+(starte|stopp|beende) [bitte] (das laden|den motor|den parkassistenten|das update|den waschanlagenmodus)
+(bestell|bestelle|ruf) mir [bitte] (ein taxi|eine pizza|einen kaffee|einen burger)
+(buche|reservier|reserviere) [mir] [bitte] (einen tisch|ein hotelzimmer|einen parkplatz|eine ladesäule) [für heute abend|für morgen|für zwei]
+(bezahl|bezahle) [bitte] (das parken|die maut|den sprit|das ticket)
+was heißt (guten morgen|danke|wo ist der bahnhof) auf (französisch|italienisch|spanisch)
+(was|wie viel) ist {n:2-90} (plus|mal|minus) {n:2-30}
+(speicher|speichere|merk dir) [bitte] (diesen ort|meine sitzposition|diesen sender|wo ich geparkt habe)
+# things of other people and other devices
+in (meinem alten auto|dem mietwagen|dem anderen auto) (war das fenster|war die sitzheizung|war der kofferraum|war das radio) (besser|immer kaputt|viel lauter)
+(mein handy|mein laptop|das tablet) ist (zu laut|zu hell|leer|aus)
+(schalte|mach) [bitte] (mein handy|meinen laptop|das tablet|die kopfhörer) (an|aus)
+(die nachbarn|die leute da drüben|der neben uns) (haben das fenster offen|hören laute musik|haben das licht an)
+(sie|er) (fragt|will wissen) (ob das fenster offen ist|wohin wir fahren|ob die heizung an ist)
+# taken back
+(ach|nein|stopp|warte|doch nicht) (vergiss es|egal|jetzt nicht|lass es|schon gut)
+(das war falsch|das habe ich nicht gemeint|das war nicht für dich|ich rede nicht mit dir)

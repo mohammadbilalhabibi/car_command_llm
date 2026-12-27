@@ -1,0 +1,39 @@
+{
+ "commands with the pattern of a training sentence": {
+  "t1": {
+   "commands": 774,
+   "pattern also in the training data": 167
+  },
+  "t1b": {
+   "commands": 163,
+   "pattern also in the training data": 64
+  },
+  "t2b (German sentences from MASSIVE)": {
+   "commands": 301,
+   "pattern also in the training data": 75
+  },
+  "t3": {
+   "commands": 380,
+   "pattern also in the training data": 19
+  }
+ },
+ "sentences that also occur in the development data": {
+  "t1": 5,
+  "t2b": 2,
+  "t3": 1
+ },
+ "development commands with a word that is not in the training data": {
+  "own sentences": {
+   "commands": 636,
+   "with a new word": 268
+  },
+  "written by people": {
+   "commands": 398,
+   "with a new word": 75
+  }
+ },
+ "declines from MASSIVE in the training data": {
+  "en": 3393,
+  "de": 3425
+ }
+}

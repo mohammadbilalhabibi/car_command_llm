@@ -1,0 +1,8 @@
+# MASSIVE sentences that are left out of the training and development data, because their label contradicts other labels
+# or is plainly wrong. Only the number of the sentence is given; it counts for both languages.
+413 1853 3544 4149 4643                      # light in "this room": the car or the home?
+2090 2415 3887 13327 17102                   # a phone call under an intent that the car does not have
+1335 3821                                    # "I like this music, please play it"
+4583 4584 4585 8908 937 2169 2170 1453       # nothing to delete in it
+3043 5868 8335 8970 8833 8832                # reset, format: not clear what should be deleted
+3151 4970 5101 5102                          # deletes one alarm by its name; the function has no argument for that
