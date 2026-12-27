@@ -1,0 +1,190 @@
+# One rule per line: a function (or decline) and a regular expression. The first line that is found in the sentence wins.
+# Tuned with training and development sentences. T4 and T5 had been read before (for their labels), which can help the rules.
+
+# --- the car must stay quiet ---
+decline	\b(nicht|niemals|nie|keine?n?|don't|do not|never|leave (it|the|my))\b(?!.*(vergess|verpass|forget|miss))(?<!haben wir nicht)
+decline	\blass (die|das|den|es)\b.*\b(zu|offen|an|aus|so|wie)\b
+decline	wohnzimmer|schlafzimmer|kinderzimmer|badezimmer|\bim bad\b|küche|keller\b|zuhause|\bhaus(es)?\b|\bflur\b|\bgarten|\bbüro\b.*(licht|heiz)
+decline	staubsaug|roboter|steckdose|\bsmart|rolll[aä]den|jalousie|kaffee|fernseher|waschmaschine|\bofen\b|\bherd\b
+decline	kitchen|bedroom|living room|bathroom|basement|hallway|\bhouse\b|at home|\brooms?\b|garage door|vacuum|roomba|\bplugs?\b|socket
+decline	coffee|washing machine|\btv\b|television|\boven\b|\bstove\b
+decline	wischer|scheinwerfer|fernlicht|abblendlicht|nebel(licht|leuchte|schluss)|blinker|blinklicht|tempomat|spiegel|lenkrad|motorhaube
+decline	handschuhfach|tankdeckel|\bhupe?n?\b|parkhilfe|\bmotor\b|wipers?\b|headlight|high beam|fog l|hazard|cruise control|mirror|steering
+decline	\bengine\b|glove ?(box|compartment)|\bhood\b|\bbonnet\b|\bhorn\b|\bhonk
+decline	nachricht|\bsms\b|e ?mail|\bmails?\b|whatsapp|tweet|twitter|facebook|instagram|kontakt|text message|\bmessages?\b|\bcontacts?\b
+decline	witz|aktie|wechselkurs|\bkurs\b|übersetz|rezept|\bkoch(e|en|zeit)?\b|liste\b(?!.*(wecker|termin|erinnerung))|einkauf|bestell|\btaxi|\buber\b
+decline	ticket|fahrkarte|\bz[uü]ge?\b|quiz|rechne|definier|definition|bedeut|hauptstadt|schlagzeile|neuigkeit
+decline	\bjokes?\b|\bstocks?\b|exchange rate|currency|translate|recipe|\bcook|\blists?\b(?!.*(alarm|event|reminder|appointment|meeting))|grocer
+decline	\border\b|take ?(out|away)\b|\bcab\b|\btrains?\b|headline|\bnews\b|\bdefine\b|meaning of|capital of|how do you spell
+decline	\b(was|wer) (läuft|singt|spielt)|welche[rs]? (song|lied|band)|what('s| is) playing|what song|who (sings|is singing|sang)
+decline	name of (this|the) song
+decline	(ist|war|gefällt|mag|liebe|hasse).*\b(lied|song|musik)\b(?!.*spiel)|\b(like|love|hate) (this|that|the) (song|music)
+decline	save (this|the) (song|music)
+
+# --- questions about the car ---
+get_vehicle_status	reifendruck|luftdruck|(tire|tyre)s? pressure|pressure.*\bt[iy]res?|\böl\b|ölstand|ölwechsel|\boil\b|inspektion|wartung
+get_vehicle_status	maintenance|\binspection
+get_vehicle_status	tankstand|tankfüllung|akkustand|ladestand|reichweite|\brange\b|(fuel|battery|charge|gas) (level|status|gauge)
+get_vehicle_status	kilometer (sind|haben|kommen)
+get_vehicle_status	wie (voll|viel|weit).*(tank|sprit|benzin|diesel|akku|batterie|strom|kommen wir|komme ich)
+get_vehicle_status	how (much|full|far|many).*(fuel|gas|petrol|battery|tank|charge|left)\b
+get_vehicle_status	^(\w+ ){0,3}(sind|ist|are|is)\b.*(fenster|tür|türen|kofferraum|heckklappe|schiebedach|windows?|doors?|trunk|boot|tailgate|sunroof).*(offen|auf|zu|geschlossen|verschlossen|open|closed|shut|locked)\b
+get_vehicle_status	wie schnell (fahr|bin|sind)|geschwindigkeit|how fast (am|are)|current speed|our speed|my speed
+get_vehicle_status	fahrzeugstatus|status vom (auto|wagen)|(vehicle|car|car's) status|status of the (car|vehicle)
+get_vehicle_status	(geht|ging) es dem (auto|wagen)|(with|check) the (car|vehicle)\b|(auto|wagen) in ordnung
+get_vehicle_status	innentemperatur|inside temperature|interior temperature|wie (warm|heiß|kalt) ist es (hier|im auto|im wagen|drin)
+get_vehicle_status	how (warm|hot|cold) is it (in here|inside|in the car)
+
+get_vehicle_status	(tank|akku|battery|car|auto|wagen)\b.*(reicht|geladen|charged|last another|enough)
+get_vehicle_status	(reicht|reichen).*(tank|akku|sprit|benzin)|genug (sprit|benzin|strom|diesel)|enough (petrol|gas|fuel|charge)
+get_vehicle_status	(habe? ich|did i|have i|haben wir|did we)\b.*(fenster|tür|window|door|trunk|boot|kofferraum).*(offen|open|zu|closed)
+get_vehicle_status	\bdoors?\b|\btür(en)?\b
+get_vehicle_status	speedometer|\btacho|wie viel sachen|check up|\btüv\b|(fuel|gas|petrol|oil) (left|up)|get (gas|fuel|petrol)
+get_vehicle_status	(müssen|muss) .*(tanken|laden)|need to (charge|refuel|fill up)|(wie viel|how many) (grad|degrees)\b.*(hier|drin|here|inside|car)
+
+# --- things that move or get warm ---
+set_trunk	kofferraum|heckklappe|\btrunk\b|\bboot\b|tailgate
+defrost	entfrost|enteis|scheibenheizung|beschlag|defrost|defog|de ice|demist|\b(clear|fog|ice|mist)\b.*(windshield|windscreen|window)
+defrost	(eis|beschlag)\w*\b.*(scheibe|fenster)|(scheibe|fenster)\w*\b.*\beis\b
+defrost	(scheibe|fenster).*\bfrei\b
+set_seat_heating	sitzheizung|\bsitz(e|es)? (heiz|(an)?wärm)\w*|(heiz|wärm)\w* (mir |bitte |mal )*(den|die|meinen|das) (\w+)?sitze?\b
+set_seat_heating	heated seat|seat (heat|warm)\w*|(warm|heat)( up)? (my|the|his|her|our)( \w+('s)?)? seats?\b
+set_window	fenster|schiebedach|dachfenster|glasdach|moonroof|\bscheiben?\b|\bwindows?\b|sunroof|roof window|panorama
+set_fan	gebläse|lüftung|lüfter|ventilator|\bfans?\b|ventilation|blower|\bair ?flow|(mehr|weniger) (luft|wind)|(more|less) air\b
+set_climate	(klima|klimaanlage|klimaautomatik|heizung|\bac\b|\ba c\b|air con\w*|heating|heater|\bheat\b|climate( control)?)\b.*\b(an|aus|ein|on|off|\w*machen|\w*schalten|\w*stellen)$
+set_climate	(klima\w*|heizung|\bac\b|\ba c\b|air con\w*|heating|heater)\b.*(laufen|running|nicht mehr|any ?more|brauche)
+set_climate	(get|want|need|don't need) the (ac|a c|air con\w*|heating|heater)\b|deactivate the (air|heat)
+set_climate	(schalt|mach|stell|aktivier|deaktivier|turn|switch|activate|deactivate|shut|start|stop)\w*\b.*(klima|heizung|\bac\b|\ba c\b|air con|heating|heater|\bheat\b|climate)(?!.*(\d|grad|degree|wärmer|kälter|höher|niedriger|hoch|runter|\bup\b|\bdown\b|\bto\b|\bauf\b))
+set_temperature	(temperatur|temperature).*(\bauf\b|\bum\b|höher|niedriger|änder|stell|hoch|runter|\bto\b|\bby\b|\bup\b|\bdown\b|\bset\b|warm|kalt|cold|cool)
+set_temperature	(änder|stell|erhöh|senk|reduzier|verringer|dreh|mach|change|set|raise|lower|increase|decrease|adjust|turn)\w*\b.*(temperatur|heizung|klima|temperature|heating|\bheat\b)|^(die )?(temperatur|temperature)$
+set_temperature	\b(wärmer|kälter|kühler|warmer|colder|cooler|hotter)\b|\b(so|as) (warm|kalt|kühl|hot|cold|cool)|heiz\b.*\b(auf|um)\b
+set_temperature	^(\w+ ){0,4}[\w.]+( \w+)? (grad|degrees)( bitte| please)?$
+set_temperature	\bheizen\b|(more|less) heat\b|\b(heizung|heating|heat)\b.*(anschlag|full|voll|mehr|weniger|warmest|coldest)
+set_temperature	^(?!.*(wetter|weather|draußen|outside|wie|how|will)).*\b(grad|degrees)\b
+
+# --- sound and light ---
+set_volume	lautstärke|\blauter\b|\bleiser\b|\bstumm|\bton\b|lautlos|\bvolume|louder|quieter|\bmute|unmute|\bquiet\b|\bsilen|\bsound\b
+set_volume	sprich (lauter|leiser)
+set_volume	(musik|radio|music|playlist|podcast)\b.*(hoch|runter|\bup\b|\bdown\b)( |$)|(dreh|turn) (it|das|es)? ?.*\b(auf|hoch|runter|up|down)$
+set_cabin_light	helligkeit|\bbrightness|zu hell|zu dunkel|too (bright|dark)
+set_cabin_light	(?<!fern)licht(?!spiel)|beleuchtung|\blampen?\b|leselampe|\blights?\b|lighting|\blamps?\b|\bbrighte|\bdim
+
+# --- alarms and calendar ---
+cancel_alarm	(lösch|entfern|abbrech|ausschalt|storn|stopp?|cancel|delete|remove|turn off|disable|get rid)\w*\b.*(wecker|alarm)
+cancel_alarm	(wecker|alarm)s?\b.*(lösch|entfern|\baus\b|\bab\b|abbrech|storn|cancel|\boff$|removed)
+list_alarms	(welche|zeig|wann|wie viele|habe? ich|hab ich|liste|was|what|show|list|do i have|tell me|which|when|are there|how many|check).*(wecker|weckzeit|alarms?\b)
+set_alarm	\bweck|alarm|wake (me|us)|alert me
+cancel_event	(lösch|entfern|storn|absag|\bsag\b.*\bab$|streich|cancel|delete|remove|clear|erase|\bempty)\w*\b.*(termin|kalender|erinnerung|treffen|ereignis|veranstaltung|besprechung|event|meeting|appointment|reminder|calendar|party)
+cancel_event	^(bitte |please )?(cancel|delete|remove|lösche?n?|entferne?n?|storniere?n?) \w+
+cancel_event	(termin|erinnerung|treffen|ereignis|event|meeting|appointment|reminder)\w*\b.*(lösch|entfern|absag|storn|abbrech)
+add_event	erinner[ne]? (mich|uns)|remind (me|us)
+add_event	(füge?|erstell|trag|setz|leg|plan|notier|markier|add|create|set|put|schedule|mark|book|make)\w*\b.*(termin|kalender|erinnerung|treffen|ereignis|veranstaltung|besprechung|event|meeting|appointment|reminder|calendar|birthday|geburtstag|party)
+add_event	^(please |bitte )?(schedule|neue[rs]? (termin|ereignis)|erinnerung|reminder|new (event|meeting|appointment))
+add_event	(eintragen|hinzufügen|einplanen|vormerken)$|i have a.* (meeting|appointment)|vergiss nicht|nicht vergessen|don't forget
+list_events	kalender|termin|erinnerung|\bereignis|veranstaltung|meeting|besprechung|calendar|appointment|reminder|schedule|\bevents?\b
+list_events	steht .* an\b|habe ich .*(vor|geplant|frei)|(am|are) i (free|busy)|do i have|holiday|feiertag|agenda
+
+# --- on the way ---
+get_traffic	verkehr|\bstaus?\b|traffic|congestion|accident|unfall|unfälle|wie lang\w* (brauche|dauert|wird es|fahre).*(arbeit|nach|bis|zu)
+get_traffic	how long.*(to get|drive|commute|take)
+navigate	\bnavi|\broute|wegbeschreibung|(fahre?|bring|führe?|leite?) (mich |uns |bitte )*(nach|zu[mr]?|heim)\b|wie komme? (ich|wir)
+navigate	directions|(take|drive|guide|bring|navigate) (me|us)|(get|go|drive|way) (to|home)|\bnach hause\b|auf geht's (nach|zu[mr]?)
+navigate	(möchte|will|wollen|muss) (ich |wir )?(nach|zu[mr]?) .*(fahren|kommen)?$|(go|head|drive|navigate|off) to
+find_place	tankstelle|ladestation|ladesäule|apotheke|supermarkt|\bhotel|parkplatz|parkhaus|werkstatt|raststätte|geldautomat|krankenhaus
+find_place	\bin (der|meiner|unserer) nähe|umgebung|umkreis|\b(such|find)e?\b
+find_place	nearby|near me|(gas|petrol|charging) station|pharmacy|\bstores?\b|\bshops?\b|closest|nearest|around here|\bbars?\b|\batm\b
+find_place	place to (eat|stop)|rest stop|\bparking\b|hospital|\bfind\b|\blook for\b
+find_place	toilette|\btoilets?\b|\bpubs?\b|\bläden\b|\bessen\b.*\b(gehen|gegend)|(good|best) .*(place|spot)|\bnahe\b|\bburger|\bsushi|\bdöner|wo was
+find_place	restaurant|\bcafés?\b|\bcafes?\b|bäcker|\bladen\b|geschäft|\bkneipe|\bimbiss|\bpizz|\bmuseum|\bkino\b|where (can|is|are)
+find_place	wo (ist|sind|kann|gibt|finde)
+
+# --- weather and time ---
+get_weather	wetter|\bregen\b|\bregne|\bschnee\b|\bschnei|\bsonn(e|ig|en)|schirm|bewölk|gewitter|windig|sturm|stürm|wie (warm|kalt|heiß)
+get_weather	vorhersage|\bjacke\b|draußen|weather|\brain|\bsnow|\bsunn?y?\b|umbrella
+get_weather	forecast|cloud|\bstorm|\bwind|how (hot|cold|warm)|temperature|temperatur|humid|outside|jacket|\bcoat\b
+get_weather	\b(hot|cold|warm)\b.*\b(today|tomorrow|now)\b|sunglasses|stiefel
+get_time	wie spät|uhrzeit|wie ?viel uhr|welches datum|\bdatum\b|welcher (wochen)?tag|what time|\bthe time\b|\btime is it\b
+get_time	what('s| is) (the|today's) date|what day|zeitzone|time zone|today's date|current time|die zeit\b|\bdate\b.*\btoday
+
+# --- music ---
+media_control	\b(pause|pausier\w*|resume|unpause|shuffle|zufall\w*|zufällig\w*|repeat|wiederhol\w*|überspring\w*|skip|dauerschleife|random order|misch\w*|durcheinander|mix up)\b|\bon loop\b|\bloop th|hör auf .*(spiel|musik)|stop playing|(das|the) (nächste|next)( one)?\b
+media_control	(nächste|next|previous|vorherige|letzte|vorige)\w* (lied|song|titel|track|title|stück)
+media_control	(lied|song|titel|track) (zurück|weiter|back)|noch ?(ein)?mal|von eben
+media_control	(musik|music|radio|wiedergabe|podcast|playback|hörbuch)\b.*\b(aus|weiterlaufen|stopp?|anhalten|off|weiter|fortsetzen|stoppen|beenden)( bitte| please| jetzt| danke)?$
+media_control	\b(stopp?e?|halte?|turn off|switch off|end|beende)\b.*(musik|music|radio|podcast|wiedergabe|playback|song|lied)
+media_control	weiter (abspielen|hören|spielen)|keep playing|go on with|continue (playing|the|with)|setz\w* .*fort|spiel weiter
+call_contact	\bruf\w*\b.*\ban\b|anruf|anzurufen|\bcall\b|telefonier|\bphone\b|\bdial\b|wähl\w*.*nummer|verbind\w* mich|\bring \w+$|klingel
+play_media	\b(spiele?n?|abspielen|hören?|play|listen|musik|music|songs?|lied(er)?|radio|sender|podcasts?|audiobooks?|hörb[uü]ch(er)?|playlists?|wiedergabeliste|station|tunes?|tune in|jazz|rock|album)\b
+
+# === searches for the arguments ("name:value"): again the first line that is found wins ===
+
+zone:driver	front left|vorne? links|linkes? vordere
+zone:passenger	front right|vorne? rechts|rechtes? vordere
+zone:rear_left	hinten links|links hinten|hinteres? linke|linkes? hintere|(rear|back) left|left (back|rear)|left.*in the back
+zone:rear_right	hinten rechts|rechts hinten|hinteres? rechte|rechtes? hintere|(rear|back) right|right (back|rear)|right.*in the back
+zone:sunroof	schiebedach|dachfenster|glasdach|panorama|roof
+zone:passenger	beifahrer|passenger|vorne? rechts|front right
+zone:driver	(?<!mit)(?<!bei)fahrer|driver|vorne? links|front left|\bbei mir\b|mein\w* (sitz|fenster|seite|platz)|my (side|seat|window)
+zone:rear	hinten|hintere|rückbank|rücksitz|zweite\w* reihe|second row|\bfond\b|kinder|\bheck\w|\b(im|am) heck\b|\brear\b|\bback (seat|window|row)|(the|in) back\b|\bkids\b
+zone:front	\bvorne?\b|vordere|frontscheibe|windschutz|\bfront\b|windshield|windscreen
+zone:all	überall|ganzen? (auto|wagen)|\balle[ns]?\b|\ball\b(?! the way)|everywhere|everyone|whole car|die fenster|the windows
+
+change:on	\b(ice|fog|mist)\b.*\b(off|from)\b|\b(eis|beschlag)\b.*(weg|entfern|befrei|frei)|entfern.*\b(eis|beschlag)\b|vom eis|zum lesen|to read
+change:unmute	unmute|entstumm|stummschaltung (auf|aus)|ton wieder|sound (back )?on|\bton\b.*\b(an|ein)$|sound again
+change:mute	\bmute|stumm|lautlos|\bton (aus|ab)|\bsilen|\bquiet\b|(sound|volume|audio) off|turn off.*(sound|volume)|ruhe
+change:off	(don't need|brauch\w*).*(any ?more|nicht mehr|nicht)\b|no more (light|air|heat)|kein \w+ mehr
+change:ajar	spalt|ein (klein\w* )?(stück|bisschen|wenig)|\bcrack|a (little|tiny|bit|touch|crack)|slightly|leicht\b|einen tick
+change:max	maxim|ganz (hoch|warm|laut|hell)|\bvoll\w*\b|höchste|so (warm|hell|laut|heiß) wie|anschlag|wärmste|lauteste
+change:max	highest|\bfull|all the way up|as (warm|hot|loud|bright) as|warmest|loudest|brightest
+change:min	minim|kälteste|ganz runter|niedrigste|so (kalt|kühl|leise|dunkel) wie|lowest|coldest|all the way down|as (cold|cool|quiet|dark) as
+change:up	wärmer|höher|erhell|mehr heizen|\blauter|heller|stärker|erhöh|\bmehr\b|\bhoch|\brauf|aufdrehen|zu (kalt|leise|dunkel)
+change:up	\bwarmer|more heat|hotter|higher|louder|brighter|brighten|stronger|\bmore\b|increase|raise|\bup\b|\bcrank|too (cold|quiet|dark)
+change:down	kälter|kühler|niedriger|\bleiser|dunkler|schwächer|verringer|reduzier|\bsenk|weniger|runter|zurück|\bdimm
+change:down	less heat|colder|cooler|\blower|quieter|darker|dimmer|weaker|softer|decrease|reduce|\bless\b|\bdown\b|\bdim\b
+change:down	zu (warm|laut|hell|heiß)|too (warm|hot|loud|bright)
+change:off	\baus\b|\baus(schalt|mach|stell)|abschalt|abstell|deaktiv|\boff\b|deactivate|disable|\bstopp?\b|\bkill|\bshut
+change:on	\ban\b|\bein\b|\b(an|ein)(schalt|mach)|\banstell|aktivier|\bon\b|activate|enable|\bstart|\bheize?\b|\bwärm|laufen|running|entfrost|enteis
+change:on	defrost|defog|de ice|demist|\bclear\b|\bfrei\b
+
+# For windows and the boot: "hoch" closes a window, "runter" opens it.
+move:ajar	spalt|\bkipp|small gap|ein (klein\w* )?(stück|bisschen|wenig)|\bcrack|a (little|tiny|bit|touch|crack)|slightly|leicht\b|einen tick
+move:close	\bzu\b|schließ|\bzumach|\bclos|\bshut|roll.*\bup\b|\bhoch|nach oben|\bup$
+move:open	öffn|\bauf\b|\baufmach|runter|\bopen|roll.*\bdown\b|\bpop\b|unlock|entriegel|\bdown$
+
+item:tire_pressure	reifen|luftdruck|tire|tyre
+item:service	inspektion|check up|\btüv|service|wartung|ölwechsel|oil change|inspection|maintenance
+item:oil	\böl|\boil\b
+item:range	reichweite|reicht|last another|wie weit|kilometer|\brange\b|how far|miles
+item:battery	akku|geladen|batterie|\blad|strom|battery|charge
+item:fuel	tank|sprit|benzin|diesel|fuel|\bgas\b|petrol
+item:windows	fenster|schiebedach|window|sunroof
+item:doors	(?<!für )tür|door|kofferraum|heckklappe|trunk|\bboot\b|tailgate
+item:speed	schnell|sachen|tacho|geschwindigkeit|fast|speed
+item:inside_temperature	temperatur|warm|heiß|kalt|temperature|\bhot\b|\bcold\b|degrees|\bgrad\b
+
+action:resume	weiter|fortsetz|setz.*fort|resume|unpause|continue|keep playing|go on|play on
+action:pause	paus|\bhalt|anhalten|hold
+action:shuffle	shuffle|durcheinander|mix up|zufall|zufällig|random|misch
+action:previous	von eben
+action:repeat	wiederhol|repeat|noch ?mal|noch einmal|again|\bloop|dauerschleife
+action:next	nächste|next|skip|überspring
+action:previous	vorherige|vorige|letzte|zurück|previous|\bback\b|last
+action:stop	stopp?|hör auf|\baus\b|\boff\b|beende|\bend\b|hör auf
+
+kind:radio	radio|sender|station|\bfm\b
+kind:podcast	podcast
+kind:audiobook	hörb[uü]ch|audiobook
+kind:music	musik|music|songs?\b|\blied|playlist|album|\btitel|\btracks?\b
+
+# --- words of the driver: they start after this pattern ---
+navigate:destination	\b(nach|zu[mr]?|to|for)\b
+call_contact:name	\b(rufe?|anrufen|call|phone|dial|telefonier\w* (bitte )?mit|talk to|verbinde mich (bitte )?mit)\b
+find_place:place	\bin (?!der nähe|der umgebung|meiner|unserer|einem umkreis|the area|my)
+find_place:what	\b(gibt es|wo ist|wo sind|wo finde ich|wo gibt es|zeige? mir|such\w* (mir |uns |bitte )*(nach )?|find\w* (mir |uns |bitte )*|empfiehl mir)\b
+find_place:what	\b(find|search for|looking for|look for|show me|where is|where are|is there|are there|need|recommend|nearest|closest|which|what|welche[rs]?)\b
+get_weather:place	\b(in|für|for) (?!(der|dem|den|die|das|the|this|\w*(day|tag|minute|week|woche|morgen|abend))\b)
+get_traffic:place	\b(auf|on|nach|to|in|richtung) (?!(my|the|dem|der|meine\w*)\b)
+get_time:place	\bin 
+play_media:what	\b(spiele?|play|hören|listen to|put on|start)\b
+add_event:what	\b(erinner\w* mich (bitte )?(an |daran |dass ich )?|remind me (to |about |of |that )?|add |füge? |erstelle? |create |schedule |set )
+cancel_event:what	\b(lösche?n?|entferne?n?|storniere?n?|cancel|delete|remove|clear)\b

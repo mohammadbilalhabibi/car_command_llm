@@ -1,0 +1,19 @@
+[project]
+name = "car-command-llm"
+version = "1.0.0"
+description = "A small language model for German and English car commands that asks before it acts"
+requires-python = ">=3.9"
+
+[tool.ruff]
+extend-exclude = ["work"]          # downloaded files
+line-length = 130
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "RET", "PTH"]
+ignore = ["B905"]                # zip(strict=...) does not exist in Python 3.9, which the training needs
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]

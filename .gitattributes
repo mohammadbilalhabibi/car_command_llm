@@ -1,0 +1,5 @@
+# The checksums of the frozen tests only fit with these line ends, also on Windows.
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.safetensors binary

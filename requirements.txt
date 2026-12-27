@@ -1,0 +1,3 @@
+# Demo and results: small and without a deep learning library.
+numpy==2.4.6; python_version >= "3.11"
+numpy==1.26.4; python_version < "3.11"
