@@ -1,0 +1,326 @@
+{"id": "massive-de-0", "answer": "{\"act\":\"set_alarm\",\"when\":\"dieser woche um fünf uhr\"}", "sure": {"all": 0.4704, "least": 0.70149, "choice": 0.99287}}
+{"id": "massive-de-0-cut", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.5757, "least": 0.74677, "choice": 0.59496}}
+{"id": "massive-de-263", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99793, "least": 0.99866, "choice": 0.99956}}
+{"id": "massive-de-263-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.50498, "least": 0.51225, "choice": 0.98722}}
+{"id": "massive-de-533", "answer": "{\"act\":\"set_alarm\",\"when\":\"neun uhr\"}", "sure": {"all": 0.99404, "least": 0.99647, "choice": 0.99474}}
+{"id": "massive-de-533-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"wecker für\"}", "sure": {"all": 0.00021, "least": 0.00373, "choice": 0.00152}}
+{"id": "massive-de-884", "answer": "{\"act\":\"set_alarm\",\"when\":\"acht uhr\"}", "sure": {"all": 0.9911, "least": 0.99651, "choice": 0.99537}}
+{"id": "massive-de-884-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"weck\"}", "sure": {"all": 0.00296, "least": 0.05769, "choice": 0.02033}}
+{"id": "massive-de-939", "answer": "{\"act\":\"set_alarm\",\"when\":\"sieben uhr\"}", "sure": {"all": 0.99504, "least": 0.99864, "choice": 0.99682}}
+{"id": "massive-de-939-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"meinen wecker auf\"}", "sure": {"all": 0.01896, "least": 0.25691, "choice": 0.11704}}
+{"id": "massive-de-1217", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99804, "least": 0.99864, "choice": 0.9986}}
+{"id": "massive-de-1217-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.00246, "least": 0.00485, "choice": 0.00485}}
+{"id": "massive-de-1427", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99406, "least": 0.99574, "choice": 0.99564}}
+{"id": "massive-de-1427-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.08988, "least": 0.13563, "choice": 0.13543}}
+{"id": "massive-de-1913", "answer": "{\"act\":\"set_alarm\",\"when\":\"fünf uhr\"}", "sure": {"all": 0.98103, "least": 0.99286, "choice": 0.99466}}
+{"id": "massive-de-1913-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"um\"}", "sure": {"all": 0.00427, "least": 0.00514, "choice": 0.00475}}
+{"id": "massive-de-1960", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}", "sure": {"all": 0.92912, "least": 0.93525, "choice": 0.99716}}
+{"id": "massive-de-1960-cut", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.42333, "least": 0.48494, "choice": 0.87366}}
+{"id": "massive-de-2166", "answer": "{\"act\":\"set_alarm\",\"when\":\"morgen früh um sechs\"}", "sure": {"all": 0.91083, "least": 0.94044, "choice": 0.99143}}
+{"id": "massive-de-2166-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"wecker ein\"}", "sure": {"all": 2e-05, "least": 0.00179, "choice": 0.00034}}
+{"id": "massive-de-2334", "answer": "{\"act\":\"set_alarm\",\"when\":\"morgen früh um sechs uhr\"}", "sure": {"all": 0.79044, "least": 0.82018, "choice": 0.80775}}
+{"id": "massive-de-2334-cut", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.00143, "least": 0.00256, "choice": 0.00143}}
+{"id": "massive-de-2975", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.99183, "least": 0.99448, "choice": 0.99774}}
+{"id": "massive-de-2975-cut", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.53637, "least": 0.59956, "choice": 0.89862}}
+{"id": "massive-de-3694", "answer": "{\"act\":\"set_alarm\",\"when\":\"morgen um fünf uhr dreißig\"}", "sure": {"all": 0.98241, "least": 0.99294, "choice": 0.99693}}
+{"id": "massive-de-3694-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"um\"}", "sure": {"all": 0.00108, "least": 0.00338, "choice": 0.00237}}
+{"id": "massive-de-3695", "answer": "{\"act\":\"set_alarm\",\"when\":\"heute um drei\"}", "sure": {"all": 0.84547, "least": 0.90131, "choice": 0.98907}}
+{"id": "massive-de-3695-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"um\"}", "sure": {"all": 0.00517, "least": 0.02426, "choice": 0.01177}}
+{"id": "massive-de-4155", "answer": "{\"act\":\"set_volume\",\"value\":35}", "sure": {"all": 0.99302, "least": 0.99476, "choice": 0.99942}}
+{"id": "massive-de-4155-cut", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 5e-05, "least": 5e-05, "choice": 5e-05}}
+{"id": "massive-de-4589", "answer": "{\"act\":\"add_event\",\"what\":\"sportspiel\"}", "sure": {"all": 0.06885, "least": 0.07555, "choice": 0.07336}}
+{"id": "massive-de-4589-cut", "answer": "{\"act\":\"add_event\",\"what\":\"benachrichtigung\"}", "sure": {"all": 0.02406, "least": 0.02783, "choice": 0.02445}}
+{"id": "massive-de-4654", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr dreißig\"}", "sure": {"all": 0.98313, "least": 0.98953, "choice": 0.99741}}
+{"id": "massive-de-4654-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"stelle\"}", "sure": {"all": 0.0034, "least": 0.05554, "choice": 0.01056}}
+{"id": "massive-de-4826", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}", "sure": {"all": 0.76184, "least": 0.77797, "choice": 0.98468}}
+{"id": "massive-de-4826-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.63212, "least": 0.69669, "choice": 0.91053}}
+{"id": "massive-de-4848", "answer": "{\"act\":\"set_alarm\",\"when\":\"dreißig minuten\"}", "sure": {"all": 0.8341, "least": 0.86213, "choice": 0.85907}}
+{"id": "massive-de-4848-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"in\"}", "sure": {"all": 0.0026, "least": 0.00358, "choice": 0.00344}}
+{"id": "massive-de-5082", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr\"}", "sure": {"all": 0.96404, "least": 0.97345, "choice": 0.96683}}
+{"id": "massive-de-5082-cut", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.03547, "least": 0.0688, "choice": 0.03547}}
+{"id": "massive-de-5365", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr\"}", "sure": {"all": 0.99476, "least": 0.99847, "choice": 0.99845}}
+{"id": "massive-de-5365-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"wecker für\"}", "sure": {"all": 0.00813, "least": 0.04138, "choice": 0.02094}}
+{"id": "massive-de-5475", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr\"}", "sure": {"all": 0.93863, "least": 0.9498, "choice": 0.94145}}
+{"id": "massive-de-5475-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"wecken\"}", "sure": {"all": 0.01258, "least": 0.03129, "choice": 0.01552}}
+{"id": "massive-de-5623", "answer": "{\"act\":\"set_alarm\",\"when\":\"zehn uhr\"}", "sure": {"all": 0.9939, "least": 0.99762, "choice": 0.99522}}
+{"id": "massive-de-5623-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"wecker um\"}", "sure": {"all": 0.00354, "least": 0.03608, "choice": 0.00596}}
+{"id": "massive-de-6083", "answer": "{\"act\":\"set_alarm\",\"when\":\"heute um zehn uhr\"}", "sure": {"all": 0.84037, "least": 0.86066, "choice": 0.98076}}
+{"id": "massive-de-6083-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"stellt\"}", "sure": {"all": 8e-05, "least": 0.00331, "choice": 0.00059}}
+{"id": "massive-de-6539", "answer": "{\"act\":\"add_event\",\"what\":\"diet\",\"when\":\"heute\"}", "sure": {"all": 0.54208, "least": 0.62447, "choice": 0.60662}}
+{"id": "massive-de-6539-cut", "answer": "{\"act\":\"add_event\",\"what\":\"markiere\",\"when\":\"heute\"}", "sure": {"all": 0.31993, "least": 0.66469, "choice": 0.64347}}
+{"id": "massive-de-6764", "answer": "{\"act\":\"add_event\",\"what\":\"fenster\",\"when\":\"zu putzen\"}", "sure": {"all": 0.20296, "least": 0.4671, "choice": 0.85494}}
+{"id": "massive-de-6764-cut", "answer": "{\"act\":\"add_event\",\"what\":\"erinnere mich\"}", "sure": {"all": 0.00126, "least": 0.01049, "choice": 0.00785}}
+{"id": "massive-de-6836", "answer": "{\"act\":\"add_event\",\"what\":\"treffen\",\"when\":\"morgen um sechs\"}", "sure": {"all": 0.94772, "least": 0.96767, "choice": 0.99442}}
+{"id": "massive-de-6836-cut", "answer": "{\"act\":\"add_event\",\"what\":\"morgen um sechs\"}", "sure": {"all": 0.05724, "least": 0.13218, "choice": 0.12627}}
+{"id": "massive-de-6901", "answer": "{\"act\":\"add_event\",\"what\":\"besprechung\",\"when\":\"morgen um zehn uhr\"}", "sure": {"all": 0.96444, "least": 0.97548, "choice": 0.99298}}
+{"id": "massive-de-6901-cut", "answer": "{\"act\":\"add_event\",\"what\":\"die\",\"when\":\"morgen um zehn uhr\"}", "sure": {"all": 0.21886, "least": 0.46173, "choice": 0.86332}}
+{"id": "massive-de-6937", "answer": "{\"act\":\"add_event\",\"what\":\"mittagessen\",\"when\":\"mittag\"}", "sure": {"all": 0.54005, "least": 0.63829, "choice": 0.99551}}
+{"id": "massive-de-6937-cut", "answer": "{\"act\":\"add_event\",\"what\":\"mittag\"}", "sure": {"all": 0.04856, "least": 0.05077, "choice": 0.05036}}
+{"id": "massive-de-6959", "answer": "{\"act\":\"add_event\",\"what\":\"treffen\"}", "sure": {"all": 0.85514, "least": 0.86617, "choice": 0.99184}}
+{"id": "massive-de-6959-cut", "answer": "{\"act\":\"add_event\",\"what\":\"eine stunde\"}", "sure": {"all": 0.13409, "least": 0.48969, "choice": 0.48237}}
+{"id": "massive-de-6973", "answer": "{\"act\":\"add_event\",\"what\":\"konferenz\",\"when\":\"morgen in berlin\"}", "sure": {"all": 0.42848, "least": 0.65587, "choice": 0.9864}}
+{"id": "massive-de-6973-cut", "answer": "{\"act\":\"add_event\",\"what\":\"morgen\",\"when\":\"in berlin\"}", "sure": {"all": 0.01124, "least": 0.15684, "choice": 0.15298}}
+{"id": "massive-de-7098", "answer": "{\"act\":\"add_event\",\"what\":\"ratenzahlung fürs auto\",\"when\":\"zwölften\"}", "sure": {"all": 0.28491, "least": 0.5408, "choice": 0.95308}}
+{"id": "massive-de-7098-cut", "answer": "{\"act\":\"add_event\",\"what\":\"trage am zwölften\"}", "sure": {"all": 0.11349, "least": 0.41924, "choice": 0.93679}}
+{"id": "massive-de-7100", "answer": "{\"act\":\"add_event\",\"what\":\"auto\",\"when\":\"einen tag davor\"}", "sure": {"all": 0.16994, "least": 0.48295, "choice": 0.73773}}
+{"id": "massive-de-7100-cut", "answer": "{\"act\":\"add_event\",\"what\":\"tag davor\"}", "sure": {"all": 0.27981, "least": 0.45418, "choice": 0.41341}}
+{"id": "massive-de-7140", "answer": "{\"act\":\"add_event\",\"what\":\"mittagessen\"}", "sure": {"all": 0.43468, "least": 0.56963, "choice": 0.99488}}
+{"id": "massive-de-7140-cut", "answer": "{\"act\":\"add_event\",\"what\":\"eine stunde\"}", "sure": {"all": 0.08655, "least": 0.20846, "choice": 0.20721}}
+{"id": "massive-de-7152", "answer": "{\"act\":\"add_event\",\"what\":\"essen\",\"when\":\"jeden tag um zwölf uhr dreißig mittag\"}", "sure": {"all": 0.49905, "least": 0.7268, "choice": 0.97557}}
+{"id": "massive-de-7152-cut", "answer": "{\"act\":\"add_event\",\"what\":\"dreißig\",\"when\":\"jeden tag um zwölf uhr\"}", "sure": {"all": 0.0847, "least": 0.14551, "choice": 0.94596}}
+{"id": "massive-de-7262", "answer": "{\"act\":\"add_event\",\"what\":\"treffen\",\"when\":\"morgen\"}", "sure": {"all": 0.98944, "least": 0.99541, "choice": 0.99256}}
+{"id": "massive-de-7262-cut", "answer": "{\"act\":\"add_event\",\"what\":\"erstelle eine erinnerung\",\"when\":\"morgen\"}", "sure": {"all": 0.00153, "least": 0.00271, "choice": 0.00263}}
+{"id": "massive-de-7287", "answer": "{\"act\":\"add_event\",\"what\":\"jahrestag\"}", "sure": {"all": 0.64116, "least": 0.82865, "choice": 0.9339}}
+{"id": "massive-de-7287-cut", "answer": "{\"act\":\"add_event\",\"what\":\"tag vorher\",\"when\":\"einen tag\"}", "sure": {"all": 0.01634, "least": 0.29878, "choice": 0.28758}}
+{"id": "massive-de-7355", "answer": "{\"act\":\"add_event\",\"what\":\"eintopf\",\"when\":\"sechs uhr\"}", "sure": {"all": 0.40695, "least": 0.57458, "choice": 0.98247}}
+{"id": "massive-de-7355-cut", "answer": "{\"act\":\"add_event\",\"what\":\"sechs uhr\"}", "sure": {"all": 0.17298, "least": 0.30353, "choice": 0.20872}}
+{"id": "massive-de-7455", "answer": "{\"act\":\"add_event\",\"what\":\"feier\",\"when\":\"morgen\"}", "sure": {"all": 0.94071, "least": 0.96932, "choice": 0.96814}}
+{"id": "massive-de-7455-cut", "answer": "{\"act\":\"add_event\",\"what\":\"morgen\"}", "sure": {"all": 0.00995, "least": 0.01329, "choice": 0.01149}}
+{"id": "massive-de-7520", "answer": "{\"act\":\"add_event\",\"what\":\"mittagessen\",\"when\":\"jeden tag um vierzehn uhr\"}", "sure": {"all": 0.91793, "least": 0.97328, "choice": 0.98907}}
+{"id": "massive-de-7520-cut", "answer": "{\"act\":\"add_event\",\"what\":\"ans\",\"when\":\"jeden tag um vierzehn uhr\"}", "sure": {"all": 0.08243, "least": 0.19871, "choice": 0.77327}}
+{"id": "massive-de-7556", "answer": "{\"act\":\"add_event\",\"what\":\"lebensmittel zu kaufen\",\"when\":\"jeden freitag\"}", "sure": {"all": 0.6221, "least": 0.75413, "choice": 0.97694}}
+{"id": "massive-de-7556-cut", "answer": "{\"act\":\"add_event\",\"what\":\"erinnerung\",\"when\":\"jeden freitag\"}", "sure": {"all": 0.00057, "least": 0.00101, "choice": 0.00099}}
+{"id": "massive-de-7559", "answer": "{\"act\":\"add_event\",\"what\":\"wäsche aus der reinigung abzuholen\",\"when\":\"heute abend um zwanzig uhr\"}", "sure": {"all": 0.14196, "least": 0.46201, "choice": 0.99289}}
+{"id": "massive-de-7559-cut", "answer": "{\"act\":\"add_event\",\"what\":\"zwanzig uhr\",\"when\":\"heute abend\"}", "sure": {"all": 0.07643, "least": 0.29048, "choice": 0.49506}}
+{"id": "massive-de-7563", "answer": "{\"act\":\"add_event\",\"what\":\"treffen\",\"when\":\"morgige\"}", "sure": {"all": 0.75013, "least": 0.78255, "choice": 0.98777}}
+{"id": "massive-de-7563-cut", "answer": "{\"act\":\"add_event\",\"what\":\"morgige\"}", "sure": {"all": 0.1218, "least": 0.33614, "choice": 0.37825}}
+{"id": "massive-de-7628", "answer": "{\"act\":\"add_event\",\"what\":\"bibliotheksausweis\"}", "sure": {"all": 0.26528, "least": 0.54906, "choice": 0.54355}}
+{"id": "massive-de-7628-cut", "answer": "{\"act\":\"add_event\",\"what\":\"bibliothek\"}", "sure": {"all": 0.30202, "least": 0.48101, "choice": 0.47548}}
+{"id": "massive-de-7981", "answer": "{\"act\":\"add_event\",\"what\":\"treffen\"}", "sure": {"all": 0.97317, "least": 0.97565, "choice": 0.97389}}
+{"id": "massive-de-7981-cut", "answer": "{\"act\":\"add_event\",\"what\":\"erinnerung\"}", "sure": {"all": 0.02552, "least": 0.03926, "choice": 0.0285}}
+{"id": "massive-de-8079", "answer": "{\"act\":\"add_event\",\"what\":\"backen\",\"when\":\"in einer stunde\"}", "sure": {"all": 0.4801, "least": 0.69083, "choice": 0.97392}}
+{"id": "massive-de-8079-cut", "answer": "{\"act\":\"add_event\",\"what\":\"mein\"}", "sure": {"all": 0.00846, "least": 0.10247, "choice": 0.09432}}
+{"id": "massive-de-8110", "answer": "{\"act\":\"add_event\",\"what\":\"aufsicht\"}", "sure": {"all": 0.00123, "least": 0.00317, "choice": 0.00302}}
+{"id": "massive-de-8110-cut", "answer": "{\"act\":\"add_event\",\"what\":\"hinzufügen\"}", "sure": {"all": 0.00153, "least": 0.00225, "choice": 0.00216}}
+{"id": "massive-de-8125", "answer": "{\"act\":\"add_event\",\"what\":\"besprechung\"}", "sure": {"all": 0.94449, "least": 0.95882, "choice": 0.95755}}
+{"id": "massive-de-8125-cut", "answer": "{\"act\":\"add_event\",\"what\":\"veranstaltung\"}", "sure": {"all": 0.00037, "least": 0.0005, "choice": 0.00049}}
+{"id": "massive-de-8245", "answer": "{\"act\":\"add_event\",\"what\":\"gottesdienste\",\"when\":\"sonntags um elf uhr\"}", "sure": {"all": 0.81943, "least": 0.91486, "choice": 0.9929}}
+{"id": "massive-de-8245-cut", "answer": "{\"act\":\"add_event\",\"what\":\"sonntags um elf uhr\",\"when\":\"elf\"}", "sure": {"all": 0.1757, "least": 0.59372, "choice": 0.73208}}
+{"id": "massive-de-8248", "answer": "{\"act\":\"add_event\",\"what\":\"abendessen\",\"when\":\"morgen\"}", "sure": {"all": 0.71811, "least": 0.75198, "choice": 0.99196}}
+{"id": "massive-de-8248-cut", "answer": "{\"act\":\"add_event\",\"what\":\"morgen\"}", "sure": {"all": 0.10262, "least": 0.17342, "choice": 0.17302}}
+{"id": "massive-de-8251", "answer": "{\"act\":\"add_event\",\"what\":\"mittagessen\",\"when\":\"nächste woche\"}", "sure": {"all": 0.83881, "least": 0.88459, "choice": 0.99375}}
+{"id": "massive-de-8251-cut", "answer": "{\"act\":\"add_event\",\"what\":\"eintragen\",\"when\":\"nächste woche\"}", "sure": {"all": 0.06711, "least": 0.14642, "choice": 0.14544}}
+{"id": "massive-de-8290", "answer": "{\"act\":\"add_event\",\"what\":\"managertreffen\",\"when\":\"dienstag für die nächsten wochen\"}", "sure": {"all": 0.86168, "least": 0.9002, "choice": 0.9938}}
+{"id": "massive-de-8290-cut", "answer": "{\"act\":\"add_event\",\"what\":\"nächwochen\"}", "sure": {"all": 0.0119, "least": 0.03882, "choice": 0.03847}}
+{"id": "massive-de-8390", "answer": "{\"act\":\"add_event\",\"what\":\"besprechung\"}", "sure": {"all": 0.94825, "least": 0.98202, "choice": 0.97966}}
+{"id": "massive-de-8390-cut", "answer": "{\"act\":\"add_event\",\"what\":\"erinnere mich\"}", "sure": {"all": 0.0002, "least": 0.00231, "choice": 0.0013}}
+{"id": "massive-de-8618", "answer": "{\"act\":\"add_event\",\"what\":\"meine pflanzen zu gießen\",\"when\":\"jeden dienstag donnerstag und samstag\"}", "sure": {"all": 0.60324, "least": 0.77632, "choice": 0.97005}}
+{"id": "massive-de-8618-cut", "answer": "{\"act\":\"add_event\",\"what\":\"donnerstag\",\"when\":\"jeden dienstag\"}", "sure": {"all": 0.01496, "least": 0.13768, "choice": 0.12891}}
+{"id": "massive-de-8642", "answer": "{\"act\":\"add_event\",\"what\":\"telefonkonferenz\",\"when\":\"sechzehn uhr\"}", "sure": {"all": 0.31067, "least": 0.42392, "choice": 0.94656}}
+{"id": "massive-de-8642-cut", "answer": "{\"act\":\"add_event\",\"what\":\"erinnerungen\",\"when\":\"meinen heutigen\"}", "sure": {"all": 0.14017, "least": 0.35466, "choice": 0.91639}}
+{"id": "massive-de-8730", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"märz fünfundzwanzig\"}", "sure": {"all": 0.95835, "least": 0.98909, "choice": 0.99403}}
+{"id": "massive-de-8730-cut", "answer": "{\"act\":\"add_event\",\"what\":\"fünfundzwanzig\",\"when\":\"märz\"}", "sure": {"all": 0.01421, "least": 0.06479, "choice": 0.06422}}
+{"id": "massive-de-8741", "answer": "{\"act\":\"set_alarm\",\"when\":\"vierzehn uhr\"}", "sure": {"all": 0.98993, "least": 0.9962, "choice": 0.9924}}
+{"id": "massive-de-8741-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"zum Schlüssel\"}", "sure": {"all": 1e-05, "least": 0.00646, "choice": 0.00331}}
+{"id": "massive-de-8868", "answer": "{\"act\":\"add_event\",\"what\":\"mutter anzurufen\",\"when\":\"jeden dienstag um zehn uhr\"}", "sure": {"all": 0.66994, "least": 0.81876, "choice": 0.99332}}
+{"id": "massive-de-8868-cut", "answer": "{\"act\":\"add_event\",\"what\":\"dienstag um zehn uhr\"}", "sure": {"all": 0.09604, "least": 0.18032, "choice": 0.1753}}
+{"id": "massive-de-8978", "answer": "{\"act\":\"add_event\",\"what\":\"treffen\",\"when\":\"gesamte woche\"}", "sure": {"all": 0.21638, "least": 0.33202, "choice": 0.99391}}
+{"id": "massive-de-8978-cut", "answer": "{\"act\":\"add_event\",\"what\":\"gesamte woche\"}", "sure": {"all": 0.02296, "least": 0.05494, "choice": 0.0491}}
+{"id": "massive-de-9054", "answer": "{\"act\":\"add_event\",\"what\":\"mona dienstag\"}", "sure": {"all": 0.28029, "least": 0.56984, "choice": 0.54305}}
+{"id": "massive-de-9054-cut", "answer": "{\"act\":\"list_events\",\"when\":\"dienstag\"}", "sure": {"all": 0.24531, "least": 0.47638, "choice": 0.24581}}
+{"id": "massive-de-9062", "answer": "{\"act\":\"add_event\",\"what\":\"geburtstag\",\"when\":\"zweiundzwanzigsten juni\"}", "sure": {"all": 0.78185, "least": 0.86063, "choice": 0.99344}}
+{"id": "massive-de-9062-cut", "answer": "{\"act\":\"add_event\",\"what\":\"eintrag\",\"when\":\"zweiundzwanzigsten juni\"}", "sure": {"all": 0.28971, "least": 0.51936, "choice": 0.73628}}
+{"id": "massive-de-9153", "answer": "{\"act\":\"add_event\",\"what\":\"abendessen\",\"when\":\"samstag\"}", "sure": {"all": 0.80738, "least": 0.89369, "choice": 0.99252}}
+{"id": "massive-de-9153-cut", "answer": "{\"act\":\"add_event\",\"what\":\"füge\",\"when\":\"samstag\"}", "sure": {"all": 0.03112, "least": 0.25572, "choice": 0.6048}}
+{"id": "massive-de-11751", "answer": "{\"act\":\"find_place\",\"what\":\"geschäfte\",\"place\":\"zehn kilometern\"}", "sure": {"all": 0.63452, "least": 0.72027, "choice": 0.99944}}
+{"id": "massive-de-11751-cut", "answer": "{\"act\":\"find_place\",\"what\":\"innerhalb von zehn kilometern\"}", "sure": {"all": 0.59798, "least": 0.71399, "choice": 0.71152}}
+{"id": "massive-de-11778", "answer": "{\"act\":\"find_place\",\"what\":\"weinbar\"}", "sure": {"all": 0.55706, "least": 0.56, "choice": 0.99851}}
+{"id": "massive-de-11778-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nähe\"}", "sure": {"all": 0.33441, "least": 0.43681, "choice": 0.811}}
+{"id": "massive-de-11802", "answer": "{\"act\":\"find_place\",\"what\":\"pizzarien\"}", "sure": {"all": 0.53353, "least": 0.67602, "choice": 0.79669}}
+{"id": "massive-de-11802-cut", "answer": "{\"act\":\"find_place\",\"what\":\"guten\"}", "sure": {"all": 0.09912, "least": 0.25931, "choice": 0.18806}}
+{"id": "massive-de-11942", "answer": "{\"act\":\"find_place\",\"what\":\"möbelgeschäft\"}", "sure": {"all": 0.84799, "least": 0.85504, "choice": 0.99983}}
+{"id": "massive-de-11942-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nähe\"}", "sure": {"all": 0.01099, "least": 0.01296, "choice": 0.01296}}
+{"id": "massive-de-11953", "answer": "{\"act\":\"find_place\",\"what\":\"aldi\"}", "sure": {"all": 0.06043, "least": 0.06666, "choice": 0.06436}}
+{"id": "massive-de-11953-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nächste\"}", "sure": {"all": 0.71443, "least": 0.82694, "choice": 0.80061}}
+{"id": "massive-de-11959", "answer": "{\"act\":\"find_place\",\"what\":\"geschäfte\"}", "sure": {"all": 0.98488, "least": 0.98903, "choice": 0.99982}}
+{"id": "massive-de-11959-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nachfrage\"}", "sure": {"all": 0.00333, "least": 0.03294, "choice": 0.0329}}
+{"id": "massive-de-12004", "answer": "{\"act\":\"find_place\",\"what\":\"bekleidungsgeschäfte\"}", "sure": {"all": 0.5674, "least": 0.58467, "choice": 0.9986}}
+{"id": "massive-de-12004-cut", "answer": "{\"act\":\"find_place\",\"what\":\"in meiner nähe\"}", "sure": {"all": 0.01472, "least": 0.06096, "choice": 0.06012}}
+{"id": "massive-de-12019", "answer": "{\"act\":\"find_place\",\"what\":\"bäckerei\"}", "sure": {"all": 0.91131, "least": 0.94113, "choice": 0.99786}}
+{"id": "massive-de-12019-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nähe\"}", "sure": {"all": 0.32206, "least": 0.43042, "choice": 0.43023}}
+{"id": "massive-de-12020", "answer": "{\"act\":\"find_place\",\"what\":\"bekleidungsgeschäfte\",\"place\":\"sieben kilometern von mir\"}", "sure": {"all": 0.30145, "least": 0.6389, "choice": 0.99809}}
+{"id": "massive-de-12020-cut", "answer": "{\"act\":\"find_place\",\"what\":\"sieben kilometern von mir\"}", "sure": {"all": 0.03106, "least": 0.05871, "choice": 0.05205}}
+{"id": "massive-de-12066", "answer": "{\"act\":\"find_place\",\"what\":\"läden\"}", "sure": {"all": 0.95906, "least": 0.97055, "choice": 0.96539}}
+{"id": "massive-de-12066-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nähe\"}", "sure": {"all": 0.00638, "least": 0.03611, "choice": 0.03591}}
+{"id": "massive-de-12409", "answer": "{\"act\":\"find_place\",\"what\":\"tankstelle\"}", "sure": {"all": 0.99446, "least": 0.99509, "choice": 0.99983}}
+{"id": "massive-de-12409-cut", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.81692, "least": 0.83097, "choice": 0.81695}}
+{"id": "massive-de-12419", "answer": "{\"act\":\"get_traffic\",\"place\":\"köln\"}", "sure": {"all": 0.16518, "least": 0.20401, "choice": 0.1652}}
+{"id": "massive-de-12419-cut", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.10897, "least": 0.21214, "choice": 0.10897}}
+{"id": "massive-de-12526", "answer": "{\"act\":\"navigate\",\"destination\":\"starbucks\"}", "sure": {"all": 0.8867, "least": 0.93801, "choice": 0.88836}}
+{"id": "massive-de-12526-cut", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.84079, "least": 0.88636, "choice": 0.8408}}
+{"id": "massive-de-12817", "answer": "{\"act\":\"navigate\",\"destination\":\"einkaufszentrum\"}", "sure": {"all": 0.96969, "least": 0.97222, "choice": 0.99763}}
+{"id": "massive-de-12817-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"zu\"}", "sure": {"all": 0.07602, "least": 0.25211, "choice": 0.2506}}
+{"id": "massive-de-12839", "answer": "{\"act\":\"navigate\",\"destination\":\"kölner dom\"}", "sure": {"all": 0.58347, "least": 0.73203, "choice": 0.8027}}
+{"id": "massive-de-12839-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"zum\"}", "sure": {"all": 0.24261, "least": 0.48463, "choice": 0.55078}}
+{"id": "massive-de-12851", "answer": "{\"act\":\"navigate\",\"destination\":\"zuhause\"}", "sure": {"all": 0.42967, "least": 0.44236, "choice": 0.9715}}
+{"id": "massive-de-12851-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"me\"}", "sure": {"all": 0.05468, "least": 0.1337, "choice": 0.12019}}
+{"id": "massive-de-12932", "answer": "{\"act\":\"navigate\",\"destination\":\"frankfurter allee\"}", "sure": {"all": 0.91489, "least": 0.92862, "choice": 0.99485}}
+{"id": "massive-de-12932-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"wegbeschreibung\"}", "sure": {"all": 0.00056, "least": 0.00286, "choice": 0.00274}}
+{"id": "massive-de-14465", "answer": "{\"act\":\"navigate\",\"destination\":\"heide park\"}", "sure": {"all": 0.98668, "least": 0.99097, "choice": 0.99806}}
+{"id": "massive-de-14465-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"wegbeschreibung\"}", "sure": {"all": 0.2211, "least": 0.40214, "choice": 0.56571}}
+{"id": "massive-en-0", "answer": "{\"act\":\"set_alarm\",\"when\":\"five am this week\"}", "sure": {"all": 0.98898, "least": 0.9922, "choice": 0.99144}}
+{"id": "massive-en-0-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"up\"}", "sure": {"all": 0.00051, "least": 0.00061, "choice": 0.00051}}
+{"id": "massive-en-533", "answer": "{\"act\":\"set_alarm\",\"when\":\"nine am\"}", "sure": {"all": 0.99507, "least": 0.99654, "choice": 0.99626}}
+{"id": "massive-en-533-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"for\"}", "sure": {"all": 6e-05, "least": 0.00015, "choice": 0.00012}}
+{"id": "massive-en-884", "answer": "{\"act\":\"set_alarm\",\"when\":\"eight am\"}", "sure": {"all": 0.99657, "least": 0.99802, "choice": 0.9977}}
+{"id": "massive-en-884-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"set\"}", "sure": {"all": 0.00014, "least": 0.00041, "choice": 0.00038}}
+{"id": "massive-en-939", "answer": "{\"act\":\"set_alarm\",\"when\":\"seven am\"}", "sure": {"all": 0.9949, "least": 0.99852, "choice": 0.99713}}
+{"id": "massive-en-939-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"for\"}", "sure": {"all": 0.00173, "least": 0.00311, "choice": 0.00275}}
+{"id": "massive-en-1217", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.9959, "least": 0.99603, "choice": 0.99598}}
+{"id": "massive-en-1217-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.00088, "least": 0.00123, "choice": 0.00123}}
+{"id": "massive-en-1427", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99275, "least": 0.99391, "choice": 0.99384}}
+{"id": "massive-en-1427-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.00279, "least": 0.00514, "choice": 0.00513}}
+{"id": "massive-en-1913", "answer": "{\"act\":\"set_alarm\",\"when\":\"five am\"}", "sure": {"all": 0.9967, "least": 0.99709, "choice": 0.99698}}
+{"id": "massive-en-1913-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"at\"}", "sure": {"all": 0.00232, "least": 0.00303, "choice": 0.00293}}
+{"id": "massive-en-1960", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}", "sure": {"all": 0.98703, "least": 0.98734, "choice": 0.98724}}
+{"id": "massive-en-1960-cut", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.00014, "least": 0.00021, "choice": 0.00021}}
+{"id": "massive-en-1982", "answer": "{\"act\":\"set_alarm\",\"when\":\"six thirty am\"}", "sure": {"all": 0.99264, "least": 0.99565, "choice": 0.99515}}
+{"id": "massive-en-1982-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"at\"}", "sure": {"all": 0.00068, "least": 0.00094, "choice": 0.00086}}
+{"id": "massive-en-2166", "answer": "{\"act\":\"set_alarm\",\"when\":\"tomorrow at six in the morning\"}", "sure": {"all": 0.98688, "least": 0.99151, "choice": 0.99723}}
+{"id": "massive-en-2166-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"an alarm\"}", "sure": {"all": 7e-05, "least": 0.00053, "choice": 0.00041}}
+{"id": "massive-en-2167", "answer": "{\"act\":\"set_alarm\",\"when\":\"up in half an hour\"}", "sure": {"all": 0.29783, "least": 0.66061, "choice": 0.3796}}
+{"id": "massive-en-2167-cut", "answer": "{\"act\":\"play_media\",\"what\":\"up\"}", "sure": {"all": 0.05311, "least": 0.12346, "choice": 0.05624}}
+{"id": "massive-en-2334", "answer": "{\"act\":\"set_alarm\",\"when\":\"tomorrow morning at six am\"}", "sure": {"all": 0.93339, "least": 0.95118, "choice": 0.94874}}
+{"id": "massive-en-2334-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"at\"}", "sure": {"all": 0.00019, "least": 0.00058, "choice": 0.0002}}
+{"id": "massive-en-2975", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.99404, "least": 0.99446, "choice": 0.99434}}
+{"id": "massive-en-2975-cut", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.01424, "least": 0.0201, "choice": 0.02007}}
+{"id": "massive-en-3398", "answer": "{\"act\":\"set_alarm\",\"when\":\"five p m\"}", "sure": {"all": 0.99568, "least": 0.99862, "choice": 0.9982}}
+{"id": "massive-en-3398-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"for\"}", "sure": {"all": 0.0018, "least": 0.00413, "choice": 0.00398}}
+{"id": "massive-en-3543", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.96779, "least": 0.96902, "choice": 0.99988}}
+{"id": "massive-en-3543-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.98771, "least": 0.99214, "choice": 0.99581}}
+{"id": "massive-en-3694", "answer": "{\"act\":\"set_alarm\",\"when\":\"five hundred and thirty am tomorrow\"}", "sure": {"all": 0.98716, "least": 0.99232, "choice": 0.99777}}
+{"id": "massive-en-3694-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"i need an alarm set\"}", "sure": {"all": 0.00033, "least": 0.00118, "choice": 0.00073}}
+{"id": "massive-en-3695", "answer": "{\"act\":\"set_alarm\",\"when\":\"three today\"}", "sure": {"all": 0.95116, "least": 0.96916, "choice": 0.96709}}
+{"id": "massive-en-3695-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"i want an alarm\"}", "sure": {"all": 0.00025, "least": 0.00209, "choice": 0.0007}}
+{"id": "massive-en-3761", "answer": "{\"act\":\"set_alarm\",\"when\":\"eight am\"}", "sure": {"all": 0.9657, "least": 0.9776, "choice": 0.96748}}
+{"id": "massive-en-3761-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"up\"}", "sure": {"all": 0.24999, "least": 0.54219, "choice": 0.37099}}
+{"id": "massive-en-3986", "answer": "{\"act\":\"set_alarm\",\"when\":\"six am\"}", "sure": {"all": 0.99583, "least": 0.99678, "choice": 0.99651}}
+{"id": "massive-en-3986-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"at\"}", "sure": {"all": 0.00023, "least": 0.00038, "choice": 0.00031}}
+{"id": "massive-en-4155", "answer": "{\"act\":\"set_volume\",\"value\":35}", "sure": {"all": 0.98288, "least": 0.98391, "choice": 0.99979}}
+{"id": "massive-en-4155-cut", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.01714, "least": 0.0206, "choice": 0.0206}}
+{"id": "massive-en-4299", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.79427, "least": 0.795, "choice": 0.99946}}
+{"id": "massive-en-4299-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.004, "least": 0.00444, "choice": 0.00444}}
+{"id": "massive-en-4589", "answer": "{\"act\":\"add_event\",\"what\":\"sports game\"}", "sure": {"all": 0.95, "least": 0.96758, "choice": 0.95599}}
+{"id": "massive-en-4589-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"for\"}", "sure": {"all": 2e-05, "least": 0.00019, "choice": 6e-05}}
+{"id": "massive-en-4826", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}", "sure": {"all": 0.99961, "least": 0.99987, "choice": 0.99981}}
+{"id": "massive-en-4826-cut", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.0067, "least": 0.00784, "choice": 0.00783}}
+{"id": "massive-en-4848", "answer": "{\"act\":\"set_alarm\",\"when\":\"thirty minutes\"}", "sure": {"all": 0.574, "least": 0.63476, "choice": 0.63459}}
+{"id": "massive-en-4848-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"in\"}", "sure": {"all": 0.00271, "least": 0.0038, "choice": 0.00373}}
+{"id": "massive-en-5082", "answer": "{\"act\":\"set_alarm\",\"when\":\"six am\"}", "sure": {"all": 0.99298, "least": 0.9942, "choice": 0.99373}}
+{"id": "massive-en-5082-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"new\"}", "sure": {"all": 0.00392, "least": 0.00958, "choice": 0.0045}}
+{"id": "massive-en-5365", "answer": "{\"act\":\"set_alarm\",\"when\":\"six am\"}", "sure": {"all": 0.99456, "least": 0.99603, "choice": 0.99574}}
+{"id": "massive-en-5365-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"set\"}", "sure": {"all": 0.00064, "least": 0.00147, "choice": 0.00132}}
+{"id": "massive-en-5475", "answer": "{\"act\":\"set_alarm\",\"when\":\"six am\"}", "sure": {"all": 0.98443, "least": 0.99112, "choice": 0.99347}}
+{"id": "massive-en-5475-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"up\"}", "sure": {"all": 0.65051, "least": 0.8268, "choice": 0.80953}}
+{"id": "massive-en-5568", "answer": "{\"act\":\"set_alarm\",\"when\":\"nine am on sunday\"}", "sure": {"all": 0.6061, "least": 0.61677, "choice": 0.99624}}
+{"id": "massive-en-5568-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"on\"}", "sure": {"all": 0.00051, "least": 0.00134, "choice": 0.00103}}
+{"id": "massive-en-6083", "answer": "{\"act\":\"set_alarm\",\"when\":\"today at ten am\"}", "sure": {"all": 0.7448, "least": 0.75014, "choice": 0.99441}}
+{"id": "massive-en-6083-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"at\"}", "sure": {"all": 0.00106, "least": 0.00268, "choice": 0.00127}}
+{"id": "massive-en-6539", "answer": "{\"act\":\"add_event\",\"what\":\"diet\",\"when\":\"today\"}", "sure": {"all": 0.36522, "least": 0.39736, "choice": 0.38553}}
+{"id": "massive-en-6539-cut", "answer": "{\"act\":\"add_event\",\"what\":\"mark\",\"when\":\"today\"}", "sure": {"all": 0.35992, "least": 0.614, "choice": 0.74095}}
+{"id": "massive-en-6764", "answer": "{\"act\":\"add_event\",\"what\":\"wash the windows\"}", "sure": {"all": 0.40432, "least": 0.43528, "choice": 0.94888}}
+{"id": "massive-en-6764-cut", "answer": "{\"act\":\"add_event\",\"what\":\"to\"}", "sure": {"all": 0.02001, "least": 0.02696, "choice": 0.02647}}
+{"id": "massive-en-6836", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"tomorrow at six\"}", "sure": {"all": 0.96385, "least": 0.97712, "choice": 0.99531}}
+{"id": "massive-en-6836-cut", "answer": "{\"act\":\"add_event\",\"what\":\"six\",\"when\":\"tomorrow at six\"}", "sure": {"all": 0.0852, "least": 0.21945, "choice": 0.1934}}
+{"id": "massive-en-6901", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"tomorrow at ten am\"}", "sure": {"all": 0.96578, "least": 0.98682, "choice": 0.99674}}
+{"id": "massive-en-6901-cut", "answer": "{\"act\":\"add_event\",\"what\":\"about the\",\"when\":\"tomorrow at ten am\"}", "sure": {"all": 0.12825, "least": 0.43934, "choice": 0.77494}}
+{"id": "massive-en-6902", "answer": "{\"act\":\"add_event\",\"what\":\"get my oil changed\",\"when\":\"next month\"}", "sure": {"all": 0.54523, "least": 0.72131, "choice": 0.93451}}
+{"id": "massive-en-6902-cut", "answer": "{\"act\":\"add_event\",\"what\":\"get my\"}", "sure": {"all": 0.07702, "least": 0.12634, "choice": 0.1257}}
+{"id": "massive-en-6923", "answer": "{\"act\":\"add_event\",\"what\":\"print the documents\",\"when\":\"tuesday morning\"}", "sure": {"all": 0.68983, "least": 0.71816, "choice": 0.99364}}
+{"id": "massive-en-6923-cut", "answer": "{\"act\":\"add_event\",\"what\":\"morning\"}", "sure": {"all": 0.00146, "least": 0.00582, "choice": 0.00577}}
+{"id": "massive-en-6937", "answer": "{\"act\":\"add_event\",\"what\":\"get lunch\",\"when\":\"noon\"}", "sure": {"all": 0.72842, "least": 0.8354, "choice": 0.99672}}
+{"id": "massive-en-6937-cut", "answer": "{\"act\":\"add_event\",\"what\":\"get\",\"when\":\"noon\"}", "sure": {"all": 0.44313, "least": 0.6857, "choice": 0.73283}}
+{"id": "massive-en-6973", "answer": "{\"act\":\"add_event\",\"what\":\"conference\",\"when\":\"tomorrow in new york\"}", "sure": {"all": 0.7853, "least": 0.80634, "choice": 0.99756}}
+{"id": "massive-en-6973-cut", "answer": "{\"act\":\"add_event\",\"what\":\"tomorrow\",\"when\":\"new york\"}", "sure": {"all": 6e-05, "least": 0.00311, "choice": 0.0031}}
+{"id": "massive-en-7098", "answer": "{\"act\":\"add_event\",\"what\":\"car payment\",\"when\":\"twelfth\"}", "sure": {"all": 0.94767, "least": 0.97697, "choice": 0.99513}}
+{"id": "massive-en-7098-cut", "answer": "{\"act\":\"add_event\",\"what\":\"twelfth\"}", "sure": {"all": 0.64202, "least": 0.7386, "choice": 0.73715}}
+{"id": "massive-en-7140", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"one hour before lunch\"}", "sure": {"all": 0.38734, "least": 0.58469, "choice": 0.99686}}
+{"id": "massive-en-7140-cut", "answer": "{\"act\":\"add_event\",\"what\":\"notify me\",\"when\":\"one hour\"}", "sure": {"all": 0.48953, "least": 0.71041, "choice": 0.90715}}
+{"id": "massive-en-7262", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"tomorrow\"}", "sure": {"all": 0.98818, "least": 0.99436, "choice": 0.99513}}
+{"id": "massive-en-7262-cut", "answer": "{\"act\":\"add_event\",\"what\":\"notification\",\"when\":\"tomorrow\"}", "sure": {"all": 0.00159, "least": 0.00222, "choice": 0.00218}}
+{"id": "massive-en-7287", "answer": "{\"act\":\"add_event\",\"what\":\"anniversary\",\"when\":\"one day\"}", "sure": {"all": 0.57598, "least": 0.76172, "choice": 0.9911}}
+{"id": "massive-en-7287-cut", "answer": "{\"act\":\"add_event\",\"what\":\"one day advance\"}", "sure": {"all": 0.00344, "least": 0.00539, "choice": 0.00506}}
+{"id": "massive-en-7355", "answer": "{\"act\":\"add_event\",\"what\":\"check the stew\",\"when\":\"six o'clock\"}", "sure": {"all": 0.74953, "least": 0.7751, "choice": 0.98386}}
+{"id": "massive-en-7355-cut", "answer": "{\"act\":\"add_event\",\"what\":\"six o'clock\"}", "sure": {"all": 0.12533, "least": 0.29562, "choice": 0.14573}}
+{"id": "massive-en-7520", "answer": "{\"act\":\"add_event\",\"what\":\"lunch\",\"when\":\"everyday at two p m\"}", "sure": {"all": 0.91204, "least": 0.94401, "choice": 0.99634}}
+{"id": "massive-en-7520-cut", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"everyday at two p m\"}", "sure": {"all": 0.20442, "least": 0.45987, "choice": 0.494}}
+{"id": "massive-en-7556", "answer": "{\"act\":\"add_event\",\"what\":\"buy groceries\",\"when\":\"every friday\"}", "sure": {"all": 0.94495, "least": 0.95679, "choice": 0.99719}}
+{"id": "massive-en-7556-cut", "answer": "{\"act\":\"add_event\",\"what\":\"renewal\",\"when\":\"every friday\"}", "sure": {"all": 0.00968, "least": 0.06656, "choice": 0.06619}}
+{"id": "massive-en-7559", "answer": "{\"act\":\"add_event\",\"what\":\"pick up my dry cleaning\",\"when\":\"tonight eight p m\"}", "sure": {"all": 0.59508, "least": 0.64215, "choice": 0.99618}}
+{"id": "massive-en-7559-cut", "answer": "{\"act\":\"add_event\",\"what\":\"eight p m\"}", "sure": {"all": 0.2109, "least": 0.34088, "choice": 0.28188}}
+{"id": "massive-en-7563", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"tomorrow one hour\"}", "sure": {"all": 0.57399, "least": 0.60174, "choice": 0.99258}}
+{"id": "massive-en-7563-cut", "answer": "{\"act\":\"add_event\",\"what\":\"one hour before\",\"when\":\"tomorrow\"}", "sure": {"all": 0.04328, "least": 0.20537, "choice": 0.18451}}
+{"id": "massive-en-7628", "answer": "{\"act\":\"add_event\",\"what\":\"library card\"}", "sure": {"all": 0.56808, "least": 0.66423, "choice": 0.9761}}
+{"id": "massive-en-7628-cut", "answer": "{\"act\":\"add_event\",\"what\":\"library\"}", "sure": {"all": 0.612, "least": 0.63808, "choice": 0.99377}}
+{"id": "massive-en-8079", "answer": "{\"act\":\"add_event\",\"what\":\"bread to bake\",\"when\":\"one hour\"}", "sure": {"all": 0.67224, "least": 0.87559, "choice": 0.93155}}
+{"id": "massive-en-8079-cut", "answer": "{\"act\":\"add_event\",\"what\":\"my\"}", "sure": {"all": 0.00456, "least": 0.00877, "choice": 0.0085}}
+{"id": "massive-en-8110", "answer": "{\"act\":\"add_event\",\"what\":\"supervision\"}", "sure": {"all": 0.95991, "least": 0.97889, "choice": 0.97679}}
+{"id": "massive-en-8110-cut", "answer": "{\"act\":\"add_event\",\"what\":\"calendar\"}", "sure": {"all": 0.00603, "least": 0.04241, "choice": 0.04134}}
+{"id": "massive-en-8125", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\"}", "sure": {"all": 0.94305, "least": 0.94493, "choice": 0.94448}}
+{"id": "massive-en-8125-cut", "answer": "{\"act\":\"add_event\",\"what\":\"event\"}", "sure": {"all": 0.00017, "least": 0.0004, "choice": 0.00039}}
+{"id": "massive-en-8126", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\"}", "sure": {"all": 0.98541, "least": 0.99485, "choice": 0.99037}}
+{"id": "massive-en-8126-cut", "answer": "{\"act\":\"add_event\",\"what\":\"event\"}", "sure": {"all": 0.00376, "least": 0.012, "choice": 0.01082}}
+{"id": "massive-en-8245", "answer": "{\"act\":\"add_event\",\"what\":\"church services\",\"when\":\"sundays at eleven am\"}", "sure": {"all": 0.95979, "least": 0.97782, "choice": 0.9731}}
+{"id": "massive-en-8245-cut", "answer": "{\"act\":\"set_alarm\",\"when\":\"sundays at eleven am\"}", "sure": {"all": 0.85189, "least": 0.87191, "choice": 0.85629}}
+{"id": "massive-en-8390", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\"}", "sure": {"all": 0.98915, "least": 0.9916, "choice": 0.99039}}
+{"id": "massive-en-8390-cut", "answer": "{\"act\":\"add_event\",\"what\":\"on\"}", "sure": {"all": 0.00016, "least": 0.00062, "choice": 0.0005}}
+{"id": "massive-en-8598", "answer": "{\"act\":\"add_event\",\"what\":\"pick up mark\",\"when\":\"six p m\"}", "sure": {"all": 0.71322, "least": 0.78894, "choice": 0.993}}
+{"id": "massive-en-8598-cut", "answer": "{\"act\":\"add_event\",\"what\":\"airport\",\"when\":\"six p m\"}", "sure": {"all": 0.78942, "least": 0.89058, "choice": 0.93287}}
+{"id": "massive-en-8618", "answer": "{\"act\":\"add_event\",\"what\":\"water my plants\",\"when\":\"every tuesday thursday and saturday\"}", "sure": {"all": 0.46833, "least": 0.69895, "choice": 0.98246}}
+{"id": "massive-en-8618-cut", "answer": "{\"act\":\"add_event\",\"what\":\"every tuesday thursday and saturday\"}", "sure": {"all": 0.01605, "least": 0.02415, "choice": 0.02363}}
+{"id": "massive-en-8635", "answer": "{\"act\":\"add_event\",\"what\":\"order the turkey\",\"when\":\"three weeks before thanksgiving\"}", "sure": {"all": 0.61792, "least": 0.84541, "choice": 0.99441}}
+{"id": "massive-en-8635-cut", "answer": "{\"act\":\"add_event\",\"what\":\"thanksgiving\",\"when\":\"three weeks\"}", "sure": {"all": 0.72105, "least": 0.87613, "choice": 0.99496}}
+{"id": "massive-en-8642", "answer": "{\"act\":\"add_event\",\"what\":\"conference call\",\"when\":\"four p m today\"}", "sure": {"all": 0.62925, "least": 0.70698, "choice": 0.98991}}
+{"id": "massive-en-8642-cut", "answer": "{\"act\":\"add_event\",\"what\":\"reminders\",\"when\":\"today\"}", "sure": {"all": 0.27063, "least": 0.59655, "choice": 0.72369}}
+{"id": "massive-en-8730", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"march twenty five\"}", "sure": {"all": 0.97876, "least": 0.98988, "choice": 0.99214}}
+{"id": "massive-en-8730-cut", "answer": "{\"act\":\"add_event\",\"what\":\"march twenty five\"}", "sure": {"all": 0.00053, "least": 0.00101, "choice": 0.001}}
+{"id": "massive-en-8868", "answer": "{\"act\":\"add_event\",\"what\":\"call\",\"when\":\"tuesday at ten am\"}", "sure": {"all": 0.35021, "least": 0.5163, "choice": 0.99429}}
+{"id": "massive-en-8868-cut", "answer": "{\"act\":\"add_event\",\"what\":\"every tuesday at ten am\"}", "sure": {"all": 0.17508, "least": 0.32629, "choice": 0.30944}}
+{"id": "massive-en-8977", "answer": "{\"act\":\"add_event\",\"what\":\"bill payments\"}", "sure": {"all": 0.46636, "least": 0.48002, "choice": 0.98526}}
+{"id": "massive-en-8977-cut", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.0009, "least": 0.0013, "choice": 0.0009}}
+{"id": "massive-en-9054", "answer": "{\"act\":\"add_event\",\"what\":\"mona tuesday\"}", "sure": {"all": 0.65307, "least": 0.69308, "choice": 0.68415}}
+{"id": "massive-en-9054-cut", "answer": "{\"act\":\"add_event\",\"what\":\"event\",\"when\":\"tuesday\"}", "sure": {"all": 0.00282, "least": 0.00774, "choice": 0.00751}}
+{"id": "massive-en-9062", "answer": "{\"act\":\"add_event\",\"what\":\"birthday\",\"when\":\"twenty second of june\"}", "sure": {"all": 0.91276, "least": 0.92945, "choice": 0.98991}}
+{"id": "massive-en-9062-cut", "answer": "{\"act\":\"add_event\",\"what\":\"twenty second of june\"}", "sure": {"all": 0.74211, "least": 0.82669, "choice": 0.82633}}
+{"id": "massive-en-9153", "answer": "{\"act\":\"add_event\",\"what\":\"dinner\",\"when\":\"saturday\"}", "sure": {"all": 0.98865, "least": 0.9965, "choice": 0.99847}}
+{"id": "massive-en-9153-cut", "answer": "{\"act\":\"add_event\",\"what\":\"saturday\"}", "sure": {"all": 0.0195, "least": 0.0674, "choice": 0.06728}}
+{"id": "massive-en-11751", "answer": "{\"act\":\"find_place\",\"what\":\"shops\"}", "sure": {"all": 0.53885, "least": 0.54173, "choice": 0.9962}}
+{"id": "massive-en-11751-cut", "answer": "{\"act\":\"find_place\",\"what\":\"within ten miles\"}", "sure": {"all": 0.11339, "least": 0.20338, "choice": 0.11596}}
+{"id": "massive-en-11778", "answer": "{\"act\":\"find_place\",\"what\":\"wine bar\"}", "sure": {"all": 0.99674, "least": 0.99758, "choice": 0.99757}}
+{"id": "massive-en-11778-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nearby\"}", "sure": {"all": 0.03783, "least": 0.04593, "choice": 0.04589}}
+{"id": "massive-en-11802", "answer": "{\"act\":\"find_place\",\"what\":\"pizza places\"}", "sure": {"all": 0.69234, "least": 0.75868, "choice": 0.91782}}
+{"id": "massive-en-11802-cut", "answer": "{\"act\":\"find_place\",\"what\":\"place\"}", "sure": {"all": 0.0125, "least": 0.0307, "choice": 0.0307}}
+{"id": "massive-en-11942", "answer": "{\"act\":\"find_place\",\"what\":\"furniture store\"}", "sure": {"all": 0.98544, "least": 0.98819, "choice": 0.99916}}
+{"id": "massive-en-11942-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nearby\"}", "sure": {"all": 0.14097, "least": 0.16734, "choice": 0.16727}}
+{"id": "massive-en-11947", "answer": "{\"act\":\"find_place\",\"what\":\"restaurants\"}", "sure": {"all": 0.98767, "least": 0.98994, "choice": 0.98993}}
+{"id": "massive-en-11947-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nearby\"}", "sure": {"all": 0.04192, "least": 0.047, "choice": 0.04651}}
+{"id": "massive-en-11953", "answer": "{\"act\":\"find_place\",\"what\":\"walmart\"}", "sure": {"all": 0.96642, "least": 0.97675, "choice": 0.97674}}
+{"id": "massive-en-11953-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nearest\"}", "sure": {"all": 0.78222, "least": 0.83587, "choice": 0.82416}}
+{"id": "massive-en-11954", "answer": "{\"act\":\"find_place\",\"what\":\"theater\"}", "sure": {"all": 0.402, "least": 0.42776, "choice": 0.4274}}
+{"id": "massive-en-11954-cut", "answer": "{\"act\":\"find_place\",\"what\":\"area\"}", "sure": {"all": 0.01753, "least": 0.02209, "choice": 0.01902}}
+{"id": "massive-en-11959", "answer": "{\"act\":\"find_place\",\"what\":\"shops\"}", "sure": {"all": 0.9975, "least": 0.99863, "choice": 0.99952}}
+{"id": "massive-en-11959-cut", "answer": "{\"act\":\"find_place\",\"what\":\"nearby\"}", "sure": {"all": 0.18871, "least": 0.29516, "choice": 0.29346}}
+{"id": "massive-en-12004", "answer": "{\"act\":\"find_place\",\"what\":\"clothing shops\"}", "sure": {"all": 0.94291, "least": 0.97311, "choice": 0.97309}}
+{"id": "massive-en-12004-cut", "answer": "{\"act\":\"find_place\",\"what\":\"near me\"}", "sure": {"all": 0.0613, "least": 0.12833, "choice": 0.11716}}
+{"id": "massive-en-12019", "answer": "{\"act\":\"find_place\",\"what\":\"gluten free bakery\"}", "sure": {"all": 0.85414, "least": 0.8677, "choice": 0.99149}}
+{"id": "massive-en-12019-cut", "answer": "{\"act\":\"find_place\",\"what\":\"near me\"}", "sure": {"all": 0.03428, "least": 0.06455, "choice": 0.0643}}
+{"id": "massive-en-12020", "answer": "{\"act\":\"find_place\",\"what\":\"clothes stores\"}", "sure": {"all": 0.36907, "least": 0.47211, "choice": 0.99662}}
+{"id": "massive-en-12020-cut", "answer": "{\"act\":\"find_place\",\"what\":\"within five miles of me\"}", "sure": {"all": 0.10223, "least": 0.20904, "choice": 0.19713}}
+{"id": "massive-en-12066", "answer": "{\"act\":\"find_place\",\"what\":\"shops\"}", "sure": {"all": 0.99513, "least": 0.99723, "choice": 0.99862}}
+{"id": "massive-en-12066-cut", "answer": "{\"act\":\"find_place\",\"what\":\"near me\"}", "sure": {"all": 0.02069, "least": 0.05052, "choice": 0.0353}}
+{"id": "massive-en-12367", "answer": "{\"act\":\"navigate\",\"destination\":\"sheffield\"}", "sure": {"all": 0.05791, "least": 0.07655, "choice": 0.05797}}
+{"id": "massive-en-12367-cut", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.01681, "least": 0.02242, "choice": 0.01681}}
+{"id": "massive-en-12419", "answer": "{\"act\":\"navigate\",\"destination\":\"turiellos\"}", "sure": {"all": 0.84424, "least": 0.87492, "choice": 0.85145}}
+{"id": "massive-en-12419-cut", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.77153, "least": 0.82535, "choice": 0.77153}}
+{"id": "massive-en-12526", "answer": "{\"act\":\"navigate\",\"destination\":\"starbucks\"}", "sure": {"all": 0.67713, "least": 0.68568, "choice": 0.67889}}
+{"id": "massive-en-12526-cut", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.87568, "least": 0.90865, "choice": 0.87569}}
+{"id": "massive-en-12817", "answer": "{\"act\":\"navigate\",\"destination\":\"mall\"}", "sure": {"all": 0.90701, "least": 0.91678, "choice": 0.98939}}
+{"id": "massive-en-12817-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"i get to\"}", "sure": {"all": 0.0277, "least": 0.11676, "choice": 0.09197}}
+{"id": "massive-en-12839", "answer": "{\"act\":\"navigate\",\"destination\":\"layfayette saint and canal\"}", "sure": {"all": 0.87337, "least": 0.91021, "choice": 0.96246}}
+{"id": "massive-en-12839-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"to\"}", "sure": {"all": 0.17632, "least": 0.22154, "choice": 0.22066}}
+{"id": "massive-en-12851", "answer": "{\"act\":\"navigate\",\"destination\":\"home\"}", "sure": {"all": 0.96064, "least": 0.96464, "choice": 0.96354}}
+{"id": "massive-en-12851-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"my\"}", "sure": {"all": 0.01196, "least": 0.01341, "choice": 0.01208}}
+{"id": "massive-en-12932", "answer": "{\"act\":\"navigate\",\"destination\":\"madison street\"}", "sure": {"all": 0.88926, "least": 0.89421, "choice": 0.89375}}
+{"id": "massive-en-12932-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"to\"}", "sure": {"all": 6e-05, "least": 0.00013, "choice": 0.00011}}
+{"id": "massive-en-14465", "answer": "{\"act\":\"navigate\",\"destination\":\"disney land\"}", "sure": {"all": 0.98285, "least": 0.9843, "choice": 0.99924}}
+{"id": "massive-en-14465-cut", "answer": "{\"act\":\"navigate\",\"destination\":\"to\"}", "sure": {"all": 0.00364, "least": 0.01798, "choice": 0.01738}}

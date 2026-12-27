@@ -1,0 +1,2029 @@
+{"id": "massive-de-8681", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4023", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10442", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16916", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1294", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1933", "answer": "{\"act\":\"get_weather\",\"when\":\"heute nacht\"}"}
+{"id": "massive-de-14228", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2531", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"lied\"}"}
+{"id": "massive-de-9855", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15399", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1554", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-13548", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5658", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-951", "answer": "{\"act\":\"get_weather\",\"when\":\"jetzt\",\"place\":\"hamburg\"}"}
+{"id": "massive-de-2322", "answer": "{\"act\":\"get_weather\",\"when\":\"morgen\"}"}
+{"id": "massive-de-11424", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-10957", "answer": "{\"act\":\"add_event\",\"what\":\"wie viele listen ich habe\"}"}
+{"id": "massive-de-1832", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"coldplay album\"}"}
+{"id": "massive-de-6322", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2414", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14555", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11146", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1593", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14933", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3321", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5985", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16470", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16402", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17142", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1653", "answer": "{\"act\":\"get_weather\",\"when\":\"nächste\"}"}
+{"id": "massive-de-15271", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15459", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10493", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1351", "answer": "{\"act\":\"get_weather\",\"when\":\"diese woche\"}"}
+{"id": "massive-de-5919", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1217", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}"}
+{"id": "massive-de-14684", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3554", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-7570", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10981", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3822", "answer": "{\"act\":\"find_place\",\"what\":\"infos über autos\"}"}
+{"id": "massive-de-14347", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3128", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15124", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8150", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-14787", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-4799", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2775", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-de-15358", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15127", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16672", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4973", "answer": "{\"act\":\"play_media\",\"what\":\"i can't feel my face\"}"}
+{"id": "massive-de-9966", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2611", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-14481", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-1671", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-de-14917", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-1607", "answer": "{\"act\":\"get_time\",\"place\":\"berlin wissen\"}"}
+{"id": "massive-de-16222", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5414", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-13283", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14117", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11204", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8404", "answer": "{\"act\":\"list_events\",\"when\":\"diese\"}"}
+{"id": "massive-de-12339", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17043", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11947", "answer": "{\"act\":\"find_place\",\"what\":\"meiner nähe\"}"}
+{"id": "massive-de-9720", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7912", "answer": "{\"act\":\"cancel_event\",\"what\":\"abendessen mit mike\"}"}
+{"id": "massive-de-6477", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4772", "answer": "{\"act\":\"get_time\",\"place\":\"dieser zeitzone\"}"}
+{"id": "massive-de-6402", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2220", "answer": "{\"act\":\"get_weather\",\"place\":\"berlin\"}"}
+{"id": "massive-de-15200", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7922", "answer": "{\"act\":\"cancel_event\",\"what\":\"zukünftige veranstaltungen\"}"}
+{"id": "massive-de-13983", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13221", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9212", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-11845", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-7549", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15998", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1960", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}"}
+{"id": "massive-de-3138", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13681", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17115", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4312", "answer": "{\"act\":\"get_weather\",\"place\":\"berlin haben\"}"}
+{"id": "massive-de-9194", "answer": "{\"act\":\"cancel_event\",\"what\":\"ereignis aus meinem kalender\",\"when\":\"dieses\"}"}
+{"id": "massive-de-4043", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13077", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11067", "answer": "{\"decline\":true}"}
+{"id": "massive-de-999", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-2098", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14706", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15185", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8402", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-9138", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9363", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-15661", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13288", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15321", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12051", "answer": "{\"act\":\"find_place\",\"what\":\"welche geschäfte gibt es im umkreis\"}"}
+{"id": "massive-de-1808", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2517", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6958", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12618", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1722", "answer": "{\"act\":\"get_weather\",\"place\":\"berlin\"}"}
+{"id": "massive-de-1635", "answer": "{\"act\":\"set_alarm\",\"when\":\"uhr\"}"}
+{"id": "massive-de-8241", "answer": "{\"act\":\"cancel_event\",\"what\":\"alles aus meinem kalender für den rest des jahres\"}"}
+{"id": "massive-de-15280", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11767", "answer": "{\"act\":\"list_events\",\"when\":\"dieses wochenende\"}"}
+{"id": "massive-de-7455", "answer": "{\"act\":\"add_event\",\"what\":\"feier\",\"when\":\"morgen\"}"}
+{"id": "massive-de-10260", "answer": "{\"act\":\"play_media\",\"what\":\"scrabble mit mir\"}"}
+{"id": "massive-de-9305", "answer": "{\"decline\":true}"}
+{"id": "massive-de-494", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12248", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9554", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"romantische musik\"}"}
+{"id": "massive-de-4391", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16038", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3118", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13192", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1589", "answer": "{\"act\":\"get_weather\",\"when\":\"nächsten dienstag\"}"}
+{"id": "massive-de-5797", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7531", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3435", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-de-6457", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10508", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10350", "answer": "{\"act\":\"play_media\",\"what\":\"rennen\"}"}
+{"id": "massive-de-16891", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2201", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4347", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-de-11858", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10590", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14526", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7185", "answer": "{\"act\":\"list_events\",\"when\":\"nächsten\"}"}
+{"id": "massive-de-3623", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11331", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-de-14544", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7194", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10895", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9637", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-10107", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6116", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-4024", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2237", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4620", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4026", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6147", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6174", "answer": "{\"decline\":true}"}
+{"id": "massive-de-292", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12972", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15554", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4838", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"alle musik\"}"}
+{"id": "massive-de-6755", "answer": "{\"act\":\"cancel_event\"}"}
+{"id": "massive-de-7294", "answer": "{\"act\":\"cancel_event\",\"what\":\"termin mit klaus meier\"}"}
+{"id": "massive-de-100", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-3841", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16995", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14170", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9924", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16010", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14963", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8525", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3349", "answer": "{\"act\":\"find_place\",\"what\":\"auto\"}"}
+{"id": "massive-de-13738", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16168", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1458", "answer": "{\"act\":\"get_weather\",\"place\":\"köln\"}"}
+{"id": "massive-de-12066", "answer": "{\"act\":\"find_place\",\"what\":\"läden\"}"}
+{"id": "massive-de-14762", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10366", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-10512", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10527", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10430", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2780", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12851", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10570", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1655", "answer": "{\"act\":\"get_weather\",\"when\":\"morgen mittag\"}"}
+{"id": "massive-de-5037", "answer": "{\"act\":\"get_weather\",\"when\":\"heute\"}"}
+{"id": "massive-de-1778", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-5531", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-11628", "answer": "{\"act\":\"find_place\",\"what\":\"apotheke in ulm\",\"place\":\"ulm\"}"}
+{"id": "massive-de-4248", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2965", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-9137", "answer": "{\"act\":\"find_place\",\"what\":\"uhrzeit\"}"}
+{"id": "massive-de-15802", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1425", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2770", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"musik aus dem jazz genre\"}"}
+{"id": "massive-de-0", "answer": "{\"act\":\"set_alarm\",\"when\":\"dieser woche um fünf uhr\"}"}
+{"id": "massive-de-14973", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16430", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14241", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2721", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9793", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"romantischen lieder\"}"}
+{"id": "massive-de-16089", "answer": "{\"decline\":true}"}
+{"id": "massive-de-585", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1862", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-5488", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16098", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10048", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3960", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-6559", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9316", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-15839", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9812", "answer": "{\"act\":\"play_media\",\"kind\":\"audiobook\"}"}
+{"id": "massive-de-12623", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3298", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3098", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-13067", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12340", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12835", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12932", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-de-8302", "answer": "{\"act\":\"cancel_event\",\"what\":\"meeting\",\"when\":\"nächsten montags\"}"}
+{"id": "massive-de-2320", "answer": "{\"act\":\"get_weather\",\"when\":\"am freitag\"}"}
+{"id": "massive-de-16992", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2753", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9198", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-6815", "answer": "{\"act\":\"add_event\",\"what\":\"mamas eine woche vorher\",\"when\":\"geburtstag\"}"}
+{"id": "massive-de-12797", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4240", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13744", "answer": "{\"decline\":true}"}
+{"id": "massive-de-508", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-5410", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14033", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16873", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3870", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-14395", "answer": "{\"decline\":true}"}
+{"id": "massive-de-625", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-16028", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7889", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-2423", "answer": "{\"act\":\"get_weather\",\"when\":\"heutige\",\"place\":\"hamburg\"}"}
+{"id": "massive-de-6726", "answer": "{\"act\":\"cancel_event\",\"when\":\"nächstes\"}"}
+{"id": "massive-de-13796", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9881", "answer": "{\"act\":\"play_media\",\"kind\":\"audiobook\"}"}
+{"id": "massive-de-4375", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-9561", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"einslive radio\"}"}
+{"id": "massive-de-5970", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-14138", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14356", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13439", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8880", "answer": "{\"act\":\"add_event\",\"what\":\"erinnerung für das morgige treffen um\",\"when\":\"neun uhr abends\"}"}
+{"id": "massive-de-5974", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-5149", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6301", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10571", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6045", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-5270", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13774", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13175", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15970", "answer": "{\"decline\":true}"}
+{"id": "massive-de-702", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-665", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-7216", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12558", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6683", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5118", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-9236", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11802", "answer": "{\"act\":\"find_place\",\"what\":\"hier irgendwelche guten pizzarien hier\"}"}
+{"id": "massive-de-9358", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9827", "answer": "{\"act\":\"media_control\",\"action\":\"resume\"}"}
+{"id": "massive-de-2178", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-5902", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr\"}"}
+{"id": "massive-de-16052", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6050", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-12453", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5165", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-9088", "answer": "{\"act\":\"cancel_event\",\"what\":\"alles in meinem kalender\"}"}
+{"id": "massive-de-5396", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12873", "answer": "{\"decline\":true}"}
+{"id": "massive-de-47", "answer": "{\"act\":\"get_time\",\"place\":\"schweden\"}"}
+{"id": "massive-de-12814", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9233", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2298", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-3193", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10317", "answer": "{\"act\":\"play_media\",\"what\":\"gegen mich in tic tac toe\"}"}
+{"id": "massive-de-5258", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-12779", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4692", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"lied\"}"}
+{"id": "massive-de-11426", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8949", "answer": "{\"act\":\"cancel_event\",\"what\":\"erinnerung\"}"}
+{"id": "massive-de-2336", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10462", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12281", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10588", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15747", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4187", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-4443", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3401", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-635", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16183", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15565", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12329", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3859", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"lieblings rap musik playlist\"}"}
+{"id": "massive-de-16103", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9380", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-4145", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-14505", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14498", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3492", "answer": "{\"decline\":true}"}
+{"id": "massive-de-473", "answer": "{\"act\":\"play_media\",\"what\":\"wochenende\"}"}
+{"id": "massive-de-334", "answer": "{\"act\":\"get_weather\",\"place\":\"münchen\"}"}
+{"id": "massive-de-2773", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14001", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3714", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-17116", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5131", "answer": "{\"act\":\"get_time\",\"place\":\"köln\"}"}
+{"id": "massive-de-5577", "answer": "{\"act\":\"get_weather\",\"when\":\"abends\"}"}
+{"id": "massive-de-15857", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6550", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5614", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7686", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13383", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17111", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15487", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8771", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6694", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14418", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16384", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15610", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1636", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9519", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"irgendeinen pop sender auf f m\"}"}
+{"id": "massive-de-12127", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15402", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13758", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11023", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13400", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3489", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-14118", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4040", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"lied das ich am meisten gehört hbe\"}"}
+{"id": "massive-de-13926", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13625", "answer": "{\"decline\":true}"}
+{"id": "massive-de-427", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11612", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4871", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-16398", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3993", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-4496", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3761", "answer": "{\"act\":\"set_alarm\",\"when\":\"acht uhr\"}"}
+{"id": "massive-de-12607", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3196", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14683", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1646", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-15518", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15983", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14096", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14658", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15777", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2868", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16974", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1542", "answer": "{\"act\":\"get_weather\",\"when\":\"dieses\"}"}
+{"id": "massive-de-16859", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5043", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-7152", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1076", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2615", "answer": "{\"act\":\"get_weather\",\"when\":\"am mittwoch\"}"}
+{"id": "massive-de-13552", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11920", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14838", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15557", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1677", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-11681", "answer": "{\"act\":\"find_place\",\"what\":\"marathon\"}"}
+{"id": "massive-de-8767", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13506", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-13683", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15731", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7168", "answer": "{\"act\":\"list_events\",\"when\":\"am sechsundzwanzigsten märz\"}"}
+{"id": "massive-de-15276", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13567", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14150", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15723", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16662", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16563", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13908", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6701", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14763", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5330", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11825", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3624", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10931", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-3253", "answer": "{\"act\":\"get_weather\",\"when\":\"diesen nachmittag\"}"}
+{"id": "massive-de-16317", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11650", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8436", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-1940", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song titel\"}"}
+{"id": "massive-de-15546", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11250", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16777", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16406", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8004", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3280", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-4121", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-9871", "answer": "{\"act\":\"play_media\",\"what\":\"lieblings buch\"}"}
+{"id": "massive-de-3780", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"midnight love playlist\"}"}
+{"id": "massive-de-6568", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3631", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"bisschen jazz musik\"}"}
+{"id": "massive-de-12381", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5856", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17144", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10513", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13040", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4253", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5996", "answer": "{\"act\":\"get_weather\",\"when\":\"heute nachmittag\"}"}
+{"id": "massive-de-16045", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11341", "answer": "{\"act\":\"find_place\",\"what\":\"neuesten disney podcast\"}"}
+{"id": "massive-de-16356", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10673", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9116", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-11029", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5157", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9591", "answer": "{\"act\":\"play_media\",\"what\":\"bhuli bisri programm auf einundneunzig komma drei f m\"}"}
+{"id": "massive-de-8516", "answer": "{\"act\":\"cancel_event\",\"what\":\"kalender eintrag\"}"}
+{"id": "massive-de-2472", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9856", "answer": "{\"act\":\"play_media\",\"what\":\"twilight buch\"}"}
+{"id": "massive-de-437", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9095", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14620", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12159", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16263", "answer": "{\"decline\":true}"}
+{"id": "massive-de-424", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10217", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8916", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13766", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7836", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle veranstaltungen\"}"}
+{"id": "massive-de-13684", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1703", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3031", "answer": "{\"act\":\"media_control\",\"action\":\"repeat\"}"}
+{"id": "massive-de-6073", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-2801", "answer": "{\"act\":\"get_time\",\"place\":\"london\"}"}
+{"id": "massive-de-2283", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6850", "answer": "{\"act\":\"list_events\",\"when\":\"heute\"}"}
+{"id": "massive-de-6997", "answer": "{\"act\":\"cancel_event\",\"what\":\"nachfolgende veranstaltung\"}"}
+{"id": "massive-de-1014", "answer": "{\"act\":\"get_time\",\"place\":\"london\"}"}
+{"id": "massive-de-4826", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}"}
+{"id": "massive-de-6964", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3447", "answer": "{\"act\":\"get_weather\",\"when\":\"am samstag nach\"}"}
+{"id": "massive-de-11081", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-6672", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10709", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3982", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-16178", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13717", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13206", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8791", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-2396", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-7209", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1549", "answer": "{\"act\":\"get_weather\",\"when\":\"diese woche\"}"}
+{"id": "massive-de-15467", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11164", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17148", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6928", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle veranstaltungen\"}"}
+{"id": "massive-de-391", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2373", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-6720", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2271", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"lieder die ich gekauft und als favoriten makiert habe\"}"}
+{"id": "massive-de-5955", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1759", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6806", "answer": "{\"act\":\"list_events\",\"when\":\"diesen freitag nachmittag\"}"}
+{"id": "massive-de-15155", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11954", "answer": "{\"decline\":true}"}
+{"id": "massive-de-286", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17090", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10956", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6909", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16583", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1115", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-14015", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6290", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2960", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14967", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6737", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1371", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4809", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-5321", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-16072", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8058", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14115", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16892", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7596", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-16652", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13361", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4673", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-6967", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16630", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14877", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6515", "answer": "{\"decline\":true}"}
+{"id": "massive-de-939", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-362", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"zweite lied\"}"}
+{"id": "massive-de-426", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13513", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5009", "answer": "{\"act\":\"get_weather\",\"when\":\"diese woche\"}"}
+{"id": "massive-de-13706", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12634", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6431", "answer": "{\"act\":\"list_events\",\"when\":\"heute\"}"}
+{"id": "massive-de-15829", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2870", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-11361", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"ihn\"}"}
+{"id": "massive-de-16799", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10403", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-13536", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8129", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-5671", "answer": "{\"act\":\"get_time\",\"place\":\"las vegas\"}"}
+{"id": "massive-de-6093", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-16050", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5243", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3723", "answer": "{\"act\":\"call_contact\",\"name\":\"diesem song\"}"}
+{"id": "massive-de-10679", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9317", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-1467", "answer": "{\"act\":\"play_media\",\"what\":\"sodom\"}"}
+{"id": "massive-de-3460", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15593", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1866", "answer": "{\"act\":\"get_weather\",\"when\":\"jetzt\"}"}
+{"id": "massive-de-6616", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11335", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-de-4258", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1510", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2296", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10125", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13516", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16399", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6371", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7690", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-1160", "answer": "{\"act\":\"get_weather\",\"when\":\"jede nacht diese woche\"}"}
+{"id": "massive-de-12162", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4921", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-de-4173", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14648", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11770", "answer": "{\"act\":\"list_events\",\"when\":\"dieses wochenende\"}"}
+{"id": "massive-de-86", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-6764", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"all\"}"}
+{"id": "massive-de-16120", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8856", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle termine in kalender\"}"}
+{"id": "massive-de-8679", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6410", "answer": "{\"decline\":true}"}
+{"id": "massive-de-862", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-8230", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5774", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14925", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4854", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-de-31", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9014", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10156", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14889", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14429", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7199", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15957", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5297", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6473", "answer": "{\"act\":\"get_weather\",\"when\":\"heute\"}"}
+{"id": "massive-de-13487", "answer": "{\"decline\":true}"}
+{"id": "massive-de-124", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15994", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6801", "answer": "{\"act\":\"list_events\",\"when\":\"diesen freitag\"}"}
+{"id": "massive-de-2400", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3819", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-10538", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1063", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10427", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16627", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16872", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8044", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6162", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-de-14315", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4132", "answer": "{\"act\":\"get_weather\",\"when\":\"heute\",\"place\":\"regen heute in münchen\"}"}
+{"id": "massive-de-10333", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15348", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13199", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3986", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr\"}"}
+{"id": "massive-de-7449", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-3834", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-1127", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-de-13689", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11296", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-de-15229", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15655", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13927", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13473", "answer": "{\"decline\":true}"}
+{"id": "massive-de-379", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-6101", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-2311", "answer": "{\"act\":\"set_cabin_light\",\"value\":7}"}
+{"id": "massive-de-768", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1071", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17011", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9700", "answer": "{\"act\":\"play_media\",\"what\":\"wolke sieben\"}"}
+{"id": "massive-de-14791", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10049", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11911", "answer": "{\"act\":\"find_place\",\"what\":\"irgendwas gutes dieses wochenende in der umgebung statt\"}"}
+{"id": "massive-de-1372", "answer": "{\"decline\":true}"}
+{"id": "massive-de-428", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14179", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13083", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-de-6785", "answer": "{\"act\":\"list_events\",\"when\":\"nächste\"}"}
+{"id": "massive-de-85", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-12070", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1833", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13451", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2447", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1750", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\",\"zone\":\"all\"}"}
+{"id": "massive-de-12608", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6557", "answer": "{\"act\":\"play_media\",\"what\":\"videos\"}"}
+{"id": "massive-de-2007", "answer": "{\"act\":\"play_media\",\"what\":\"thirteen\"}"}
+{"id": "massive-de-14770", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6201", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16029", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16455", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12212", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13197", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10171", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2085", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-12813", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7528", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1247", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-de-5229", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16729", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3886", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-8925", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle ereignisse in meinem kalander\"}"}
+{"id": "massive-de-6582", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14038", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3566", "answer": "{\"act\":\"get_time\",\"place\":\"chennai\"}"}
+{"id": "massive-de-297", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-de-12869", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-de-16668", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12987", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6926", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2684", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5758", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13099", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7628", "answer": "{\"act\":\"add_event\",\"what\":\"in der bibliothek einen neuen bibliotheksausweis erhalten\"}"}
+{"id": "massive-de-7496", "answer": "{\"act\":\"list_events\",\"when\":\"heute\"}"}
+{"id": "massive-de-12306", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16166", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12354", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3161", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-15216", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8290", "answer": "{\"act\":\"add_event\",\"what\":\"erinnerung für das managertreffen für die nächsten wochen\",\"when\":\"am dienstag\"}"}
+{"id": "massive-de-16061", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12604", "answer": "{\"decline\":true}"}
+{"id": "massive-de-399", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-de-17005", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12160", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2082", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}"}
+{"id": "massive-de-16005", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11860", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-13986", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10285", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-5557", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5574", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2016", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2408", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-3762", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}"}
+{"id": "massive-de-16471", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9669", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3546", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-7219", "answer": "{\"act\":\"list_events\",\"when\":\"morgen\"}"}
+{"id": "massive-de-3030", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9851", "answer": "{\"act\":\"media_control\",\"action\":\"resume\"}"}
+{"id": "massive-de-6127", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-13312", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13016", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16296", "answer": "{\"decline\":true}"}
+{"id": "massive-de-560", "answer": "{\"act\":\"cancel_alarm\",\"when\":\"acht uhr\"}"}
+{"id": "massive-de-4189", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-14229", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13150", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11904", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10696", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7978", "answer": "{\"act\":\"list_events\",\"when\":\"vor mittag morgen\"}"}
+{"id": "massive-de-3741", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10915", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9225", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-10045", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15133", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3207", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14859", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15765", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8741", "answer": "{\"act\":\"set_alarm\",\"when\":\"vierzehn uhr\"}"}
+{"id": "massive-de-9103", "answer": "{\"act\":\"list_events\",\"when\":\"diesen nachmittag ein\"}"}
+{"id": "massive-de-14995", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1617", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12452", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15700", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15289", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14154", "answer": "{\"decline\":true}"}
+{"id": "massive-de-158", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-13853", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9940", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3835", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3398", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-4933", "answer": "{\"act\":\"get_weather\",\"when\":\"jetzt\"}"}
+{"id": "massive-de-796", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-5160", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-15946", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11451", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-de-7762", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-967", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4784", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-12256", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-de-5640", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-10076", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3654", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-11186", "answer": "{\"decline\":true}"}
+{"id": "massive-de-533", "answer": "{\"act\":\"set_alarm\",\"when\":\"neun uhr\"}"}
+{"id": "massive-de-3727", "answer": "{\"act\":\"play_media\",\"what\":\"best friends\"}"}
+{"id": "massive-de-1374", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}"}
+{"id": "massive-de-588", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10940", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8912", "answer": "{\"act\":\"list_events\",\"when\":\"nach sechs p m\"}"}
+{"id": "massive-de-3779", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8474", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-12383", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13798", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3329", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12986", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3550", "answer": "{\"act\":\"play_media\",\"what\":\"bisschen led zeppelin\"}"}
+{"id": "massive-de-16591", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14330", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4177", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2548", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10276", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-4951", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-15138", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15203", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14412", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15137", "answer": "{\"decline\":true}"}
+{"id": "massive-de-344", "answer": "{\"act\":\"get_weather\",\"when\":\"morgen\"}"}
+{"id": "massive-de-16719", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10119", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8430", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle mein termin\"}"}
+{"id": "massive-de-5278", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"musik pop mix\"}"}
+{"id": "massive-de-16320", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11554", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-de-12468", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15298", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7080", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-2724", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9674", "answer": "{\"act\":\"play_media\",\"kind\":\"audiobook\"}"}
+{"id": "massive-de-1043", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-de-13467", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12366", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15062", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5411", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6025", "answer": "{\"act\":\"get_weather\",\"when\":\"heute nachmittag\"}"}
+{"id": "massive-de-8126", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-16151", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1812", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8653", "answer": "{\"act\":\"add_event\",\"what\":\"ereignis in meinem kalender\"}"}
+{"id": "massive-de-11442", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"neusten bill simmons podcast\"}"}
+{"id": "massive-de-3784", "answer": "{\"act\":\"get_weather\",\"place\":\"münchen\"}"}
+{"id": "massive-de-6376", "answer": "{\"decline\":true}"}
+{"id": "massive-de-555", "answer": "{\"act\":\"play_media\",\"what\":\"anything\"}"}
+{"id": "massive-de-12020", "answer": "{\"act\":\"find_place\",\"what\":\"bekleidungsgeschäfte im umkreis\"}"}
+{"id": "massive-de-12289", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-de-7098", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-1683", "answer": "{\"act\":\"get_weather\",\"when\":\"morgige\"}"}
+{"id": "massive-de-2315", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6229", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5475", "answer": "{\"act\":\"set_alarm\",\"when\":\"sechs uhr\"}"}
+{"id": "massive-de-4491", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3742", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3967", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3408", "answer": "{\"act\":\"get_weather\",\"when\":\"dieses wochenende\"}"}
+{"id": "massive-de-9930", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16376", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8774", "answer": "{\"act\":\"list_events\",\"when\":\"siebten juli\"}"}
+{"id": "massive-de-3474", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-de-5341", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-8825", "answer": "{\"act\":\"list_events\",\"when\":\"nächsten freitag\"}"}
+{"id": "massive-de-3174", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"musikplaylist\"}"}
+{"id": "massive-de-4017", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-de-6352", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-de-7196", "answer": "{\"act\":\"add_event\",\"what\":\"meeting mit anke\",\"when\":\"am fünfzehnten märz\"}"}
+{"id": "massive-de-8990", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-5196", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13348", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2265", "answer": "{\"act\":\"get_weather\",\"when\":\"jetzt\",\"place\":\"münchen bayern\"}"}
+{"id": "massive-de-8635", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2203", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17123", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2781", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-14457", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-de-11942", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-de-16096", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6485", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7100", "answer": "{\"act\":\"add_event\",\"what\":\"auto einen tag davor\"}"}
+{"id": "massive-de-16245", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6041", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-16874", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16529", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10097", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6023", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5635", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1831", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7055", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2588", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3264", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"reggae musik\"}"}
+{"id": "massive-de-14268", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2350", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4482", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16506", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1176", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4205", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-3178", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4887", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-14567", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-14355", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7463", "answer": "{\"act\":\"list_events\",\"when\":\"morgen\"}"}
+{"id": "massive-de-2711", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-de-11695", "answer": "{\"decline\":true}"}
+{"id": "massive-de-254", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"gutes lied\"}"}
+{"id": "massive-de-10019", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11460", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-de-5433", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-5047", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5465", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9971", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6744", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2812", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4985", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-de-3595", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4428", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-15457", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15445", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6495", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3695", "answer": "{\"act\":\"set_alarm\",\"when\":\"heute um drei\"}"}
+{"id": "massive-de-16609", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4776", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-de-16914", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16797", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6542", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14605", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8414", "answer": "{\"act\":\"add_event\",\"what\":\"zum abendessen mit david zu gehen\",\"when\":\"am freitag um siebzehn uhr\"}"}
+{"id": "massive-de-10444", "answer": "{\"act\":\"cancel_event\",\"what\":\"artikel\"}"}
+{"id": "massive-de-16373", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11141", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2914", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-1205", "answer": "{\"act\":\"cancel_alarm\",\"when\":\"fünfzehn uhr\"}"}
+{"id": "massive-de-3600", "answer": "{\"act\":\"add_event\",\"what\":\"zehn minuten\",\"when\":\"nach zehn minuten\"}"}
+{"id": "massive-de-11841", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3323", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5062", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"songs aus den achtzigern\"}"}
+{"id": "massive-de-15906", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8670", "answer": "{\"act\":\"cancel_event\",\"what\":\"ereignisse aus dem kalender\"}"}
+{"id": "massive-de-15948", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5691", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4152", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-17098", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10743", "answer": "{\"act\":\"cancel_event\",\"what\":\"gegenstand\",\"when\":\"diesen\"}"}
+{"id": "massive-de-11483", "answer": "{\"act\":\"play_media\",\"what\":\"ringcast\"}"}
+{"id": "massive-de-263", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}"}
+{"id": "massive-de-12846", "answer": "{\"decline\":true}"}
+{"id": "massive-de-385", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5611", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-de-9541", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"nachtblume lied im radio\"}"}
+{"id": "massive-de-10164", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11827", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10608", "answer": "{\"act\":\"find_place\",\"what\":\"gegenstand\"}"}
+{"id": "massive-de-6243", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7711", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle meine veranstaltungen und anrufe für den weil es jans geburtstag\",\"when\":\"zweiten märz\"}"}
+{"id": "massive-de-6417", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16221", "answer": "{\"decline\":true}"}
+{"id": "massive-de-931", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14926", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10832", "answer": "{\"act\":\"list_events\",\"when\":\"nächstes\"}"}
+{"id": "massive-de-6798", "answer": "{\"act\":\"cancel_event\",\"what\":\"ereignis\",\"when\":\"nächstes\"}"}
+{"id": "massive-de-16888", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6181", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6014", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12213", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10353", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1474", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3020", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-de-2094", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2062", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-15987", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9155", "answer": "{\"act\":\"list_events\",\"when\":\"freitag\"}"}
+{"id": "massive-de-14130", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11990", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9706", "answer": "{\"act\":\"play_media\",\"what\":\"o tannenbaum\"}"}
+{"id": "massive-de-15635", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14189", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11124", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13761", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11812", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14794", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1093", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7113", "answer": "{\"act\":\"list_events\",\"when\":\"dieses wochenende\"}"}
+{"id": "massive-de-15732", "answer": "{\"decline\":true}"}
+{"id": "massive-de-441", "answer": "{\"decline\":true}"}
+{"id": "massive-de-19", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10352", "answer": "{\"act\":\"play_media\",\"what\":\"papa pear saga\"}"}
+{"id": "massive-de-12856", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3114", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12413", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-de-15413", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8667", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9617", "answer": "{\"act\":\"play_media\",\"what\":\"show\"}"}
+{"id": "massive-de-16754", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1692", "answer": "{\"act\":\"find_place\",\"what\":\"smooth jazz für nich\"}"}
+{"id": "massive-de-8366", "answer": "{\"act\":\"list_events\",\"when\":\"achtzehnten märz\"}"}
+{"id": "massive-de-3364", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11987", "answer": "{\"act\":\"find_place\",\"what\":\"filmen\"}"}
+{"id": "massive-de-8498", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-5820", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9353", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"musik mach das radio\"}"}
+{"id": "massive-de-13855", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-1527", "answer": "{\"act\":\"add_event\",\"what\":\"dass ich das lied mag\"}"}
+{"id": "massive-de-17023", "answer": "{\"decline\":true}"}
+{"id": "massive-de-884", "answer": "{\"act\":\"set_alarm\",\"when\":\"acht uhr\"}"}
+{"id": "massive-de-4013", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6746", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-7655", "answer": "{\"act\":\"list_events\",\"when\":\"am zwanzigsten april\"}"}
+{"id": "massive-de-2566", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5122", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-3486", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3011", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-de-12252", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7927", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12233", "answer": "{\"decline\":true}"}
+{"id": "massive-de-128", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-de-15208", "answer": "{\"decline\":true}"}
+{"id": "massive-de-17170", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6109", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-13982", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4178", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8666", "answer": "{\"act\":\"cancel_event\",\"what\":\"alle termine in meinem kalender\"}"}
+{"id": "massive-de-10990", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3214", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6282", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6761", "answer": "{\"act\":\"cancel_event\",\"what\":\"besprechung um aus meinem kalender\",\"when\":\"neun uhr\"}"}
+{"id": "massive-de-3124", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-de-7046", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-3306", "answer": "{\"act\":\"get_weather\",\"when\":\"woche\"}"}
+{"id": "massive-de-13069", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14504", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9457", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"lied lila wolken\"}"}
+{"id": "massive-de-8762", "answer": "{\"act\":\"list_events\",\"when\":\"diesen nachmittag\"}"}
+{"id": "massive-de-4104", "answer": "{\"act\":\"get_weather\",\"when\":\"heute\",\"place\":\"münchen werden\"}"}
+{"id": "massive-de-660", "answer": "{\"act\":\"get_time\",\"place\":\"japan\"}"}
+{"id": "massive-de-15472", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2605", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-12299", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9062", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-11875", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5568", "answer": "{\"act\":\"set_alarm\",\"when\":\"neun uhr nächsten sonntag\"}"}
+{"id": "massive-de-1047", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-3426", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-3050", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8977", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-5600", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4917", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-3037", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6434", "answer": "{\"decline\":true}"}
+{"id": "massive-de-393", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"retro song\"}"}
+{"id": "massive-de-9323", "answer": "{\"decline\":true}"}
+{"id": "massive-de-12310", "answer": "{\"decline\":true}"}
+{"id": "massive-de-9656", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-5570", "answer": "{\"decline\":true}"}
+{"id": "massive-de-4813", "answer": "{\"act\":\"get_time\",\"place\":\"einer anderen stadt\"}"}
+{"id": "massive-de-9156", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5219", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-de-2678", "answer": "{\"act\":\"get_weather\",\"when\":\"heute nacht\"}"}
+{"id": "massive-de-13858", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10523", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15651", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15763", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11085", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16146", "answer": "{\"decline\":true}"}
+{"id": "massive-de-837", "answer": "{\"act\":\"get_weather\",\"when\":\"nächsten\"}"}
+{"id": "massive-de-15592", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6469", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2704", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-de-15634", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10182", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10792", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11470", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-de-16158", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6159", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2985", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-de-3542", "answer": "{\"decline\":true}"}
+{"id": "massive-de-10105", "answer": "{\"decline\":true}"}
+{"id": "massive-de-3911", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11914", "answer": "{\"decline\":true}"}
+{"id": "massive-de-14509", "answer": "{\"decline\":true}"}
+{"id": "massive-de-11266", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"podcast aus meiner bibliothek\"}"}
+{"id": "massive-de-14508", "answer": "{\"decline\":true}"}
+{"id": "massive-de-16693", "answer": "{\"decline\":true}"}
+{"id": "massive-de-13074", "answer": "{\"decline\":true}"}
+{"id": "massive-de-6372", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5529", "answer": "{\"decline\":true}"}
+{"id": "massive-de-8958", "answer": "{\"decline\":true}"}
+{"id": "massive-de-668", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7878", "answer": "{\"act\":\"cancel_event\",\"what\":\"kalender\"}"}
+{"id": "massive-de-15109", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15792", "answer": "{\"act\":\"list_events\",\"when\":\"heute\"}"}
+{"id": "massive-de-631", "answer": "{\"decline\":true}"}
+{"id": "massive-de-2887", "answer": "{\"decline\":true}"}
+{"id": "massive-de-290", "answer": "{\"decline\":true}"}
+{"id": "massive-de-15995", "answer": "{\"decline\":true}"}
+{"id": "massive-de-1870", "answer": "{\"decline\":true}"}
+{"id": "massive-de-5481", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-de-590", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-de-12073", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-de-761", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-de-16911", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8681", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4023", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10442", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16916", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1294", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1933", "answer": "{\"ask\":\"set_temperature\"}"}
+{"id": "massive-en-14228", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2531", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"mi song of rap and rock one after the other\"}"}
+{"id": "massive-en-9855", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15399", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1554", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-13548", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5658", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-951", "answer": "{\"act\":\"get_weather\",\"when\":\"now\",\"place\":\"new york\"}"}
+{"id": "massive-en-2322", "answer": "{\"act\":\"get_weather\",\"when\":\"tomorrow\"}"}
+{"id": "massive-en-11424", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10957", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1832", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"coldplay album\"}"}
+{"id": "massive-en-6322", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2414", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14555", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11146", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1593", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14933", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3321", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5985", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16470", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16402", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17142", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1653", "answer": "{\"act\":\"get_weather\",\"when\":\"next\"}"}
+{"id": "massive-en-15271", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15459", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10493", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1351", "answer": "{\"act\":\"get_weather\",\"when\":\"this week\"}"}
+{"id": "massive-en-5919", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1217", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}"}
+{"id": "massive-en-14684", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3554", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"love playlist\"}"}
+{"id": "massive-en-7570", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10981", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3822", "answer": "{\"act\":\"find_place\",\"what\":\"info on cars\"}"}
+{"id": "massive-en-14347", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3128", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15124", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8150", "answer": "{\"act\":\"list_events\",\"when\":\"birthday\"}"}
+{"id": "massive-en-14787", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-4799", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2775", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-en-15358", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15127", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16672", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4973", "answer": "{\"act\":\"play_media\",\"what\":\"i can't feel my face\"}"}
+{"id": "massive-en-9966", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2611", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-14481", "answer": "{\"act\":\"navigate\",\"destination\":\"sun\"}"}
+{"id": "massive-en-1671", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"only all music released between the year one thousand nine hundred and ninety and two thousand\"}"}
+{"id": "massive-en-14917", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-1607", "answer": "{\"act\":\"get_time\",\"place\":\"los angels\"}"}
+{"id": "massive-en-16222", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5414", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"music\"}"}
+{"id": "massive-en-13283", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14117", "answer": "{\"act\":\"find_place\",\"what\":\"pyramids located\"}"}
+{"id": "massive-en-11204", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8404", "answer": "{\"act\":\"list_events\",\"when\":\"this\"}"}
+{"id": "massive-en-12339", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17043", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11947", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-en-9720", "answer": "{\"act\":\"media_control\",\"action\":\"resume\"}"}
+{"id": "massive-en-7912", "answer": "{\"act\":\"cancel_event\",\"what\":\"dinner with mike\"}"}
+{"id": "massive-en-6477", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4772", "answer": "{\"act\":\"get_time\",\"place\":\"this time zone\"}"}
+{"id": "massive-en-6402", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2220", "answer": "{\"act\":\"get_weather\",\"place\":\"paris\"}"}
+{"id": "massive-en-15200", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7922", "answer": "{\"act\":\"cancel_event\",\"what\":\"future events\"}"}
+{"id": "massive-en-13983", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13221", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9212", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"radio\"}"}
+{"id": "massive-en-11845", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-7549", "answer": "{\"act\":\"list_events\",\"when\":\"three o'clock\"}"}
+{"id": "massive-en-15998", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1960", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}"}
+{"id": "massive-en-3138", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13681", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17115", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4312", "answer": "{\"act\":\"get_weather\",\"place\":\"paris\"}"}
+{"id": "massive-en-9194", "answer": "{\"act\":\"cancel_event\",\"what\":\"event\",\"when\":\"this\"}"}
+{"id": "massive-en-4043", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13077", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11067", "answer": "{\"decline\":true}"}
+{"id": "massive-en-999", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-2098", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14706", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15185", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8402", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-9138", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9363", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"hits on the radio\"}"}
+{"id": "massive-en-15661", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13288", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15321", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12051", "answer": "{\"act\":\"find_place\",\"what\":\"gift what stores\"}"}
+{"id": "massive-en-1808", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2517", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6958", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-12618", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1722", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-1635", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-8241", "answer": "{\"act\":\"cancel_event\",\"what\":\"everything off my calendar for the rest of the\",\"when\":\"year\"}"}
+{"id": "massive-en-15280", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11767", "answer": "{\"act\":\"list_events\",\"when\":\"this weekend\"}"}
+{"id": "massive-en-7455", "answer": "{\"act\":\"add_event\",\"what\":\"party\",\"when\":\"tomorrow\"}"}
+{"id": "massive-en-10260", "answer": "{\"act\":\"play_media\",\"what\":\"scrabble with me\"}"}
+{"id": "massive-en-9305", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-en-494", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12248", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9554", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"romantic music in nash f m ninety two point seven\"}"}
+{"id": "massive-en-4391", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16038", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3118", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13192", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1589", "answer": "{\"act\":\"get_weather\",\"when\":\"next tuesday\"}"}
+{"id": "massive-en-5797", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-7531", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3435", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-6457", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10508", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10350", "answer": "{\"act\":\"play_media\",\"what\":\"racing\"}"}
+{"id": "massive-en-16891", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2201", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4347", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-en-11858", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10590", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14526", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7185", "answer": "{\"act\":\"list_events\",\"when\":\"next\"}"}
+{"id": "massive-en-3623", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11331", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-en-14544", "answer": "{\"act\":\"find_place\",\"what\":\"out the share price of microsoft in nasdaq\",\"place\":\"nasdaq\"}"}
+{"id": "massive-en-7194", "answer": "{\"act\":\"list_events\",\"when\":\"am\"}"}
+{"id": "massive-en-10895", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9637", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"playlist on i heart radio\"}"}
+{"id": "massive-en-10107", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6116", "answer": "{\"act\":\"get_weather\",\"when\":\"this week\"}"}
+{"id": "massive-en-4024", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2237", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4620", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4026", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6147", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6174", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}"}
+{"id": "massive-en-292", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12972", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15554", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4838", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"all music by billy joel\"}"}
+{"id": "massive-en-6755", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-7294", "answer": "{\"act\":\"cancel_event\",\"what\":\"appointment with george adams\"}"}
+{"id": "massive-en-100", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-3841", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16995", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14170", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9924", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16010", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14963", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8525", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-3349", "answer": "{\"act\":\"find_place\",\"what\":\"car\"}"}
+{"id": "massive-en-13738", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16168", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1458", "answer": "{\"act\":\"get_weather\",\"place\":\"quebec\"}"}
+{"id": "massive-en-12066", "answer": "{\"act\":\"find_place\",\"what\":\"shops\"}"}
+{"id": "massive-en-14762", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10366", "answer": "{\"act\":\"play_media\",\"what\":\"nfs at high speed\"}"}
+{"id": "massive-en-10512", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10527", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10430", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2780", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12851", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10570", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1655", "answer": "{\"act\":\"get_weather\",\"when\":\"tomorrow at noon\"}"}
+{"id": "massive-en-5037", "answer": "{\"act\":\"get_weather\",\"when\":\"today\"}"}
+{"id": "massive-en-1778", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-5531", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-11628", "answer": "{\"act\":\"find_place\",\"what\":\"pharmacy in leavenworth\",\"place\":\"leavenworth\"}"}
+{"id": "massive-en-4248", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2965", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-9137", "answer": "{\"act\":\"find_place\",\"what\":\"time\"}"}
+{"id": "massive-en-15802", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1425", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2770", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"music\"}"}
+{"id": "massive-en-0", "answer": "{\"act\":\"set_alarm\",\"when\":\"five am this week\"}"}
+{"id": "massive-en-14973", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16430", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14241", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2721", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9793", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"romantic songs\"}"}
+{"id": "massive-en-16089", "answer": "{\"decline\":true}"}
+{"id": "massive-en-585", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1862", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-5488", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16098", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10048", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3960", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-6559", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9316", "answer": "{\"act\":\"play_media\",\"what\":\"kiss f m\"}"}
+{"id": "massive-en-15839", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9812", "answer": "{\"act\":\"play_media\",\"kind\":\"audiobook\"}"}
+{"id": "massive-en-12623", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3298", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3098", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-13067", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12340", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12835", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12932", "answer": "{\"act\":\"navigate\",\"destination\":\"madison street\"}"}
+{"id": "massive-en-8302", "answer": "{\"act\":\"cancel_event\",\"what\":\"monday's meeting\",\"when\":\"next\"}"}
+{"id": "massive-en-2320", "answer": "{\"act\":\"get_weather\",\"when\":\"this friday\"}"}
+{"id": "massive-en-16992", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2753", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9198", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-6815", "answer": "{\"act\":\"add_event\",\"what\":\"mom's before\",\"when\":\"birthday a week\"}"}
+{"id": "massive-en-12797", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4240", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13744", "answer": "{\"decline\":true}"}
+{"id": "massive-en-508", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-5410", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14033", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16873", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3870", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-14395", "answer": "{\"decline\":true}"}
+{"id": "massive-en-625", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"radio gaga song\"}"}
+{"id": "massive-en-16028", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7889", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-2423", "answer": "{\"act\":\"get_weather\",\"when\":\"todays\",\"place\":\"new york city\"}"}
+{"id": "massive-en-6726", "answer": "{\"act\":\"cancel_event\",\"what\":\"meeting\",\"when\":\"next\"}"}
+{"id": "massive-en-13796", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9881", "answer": "{\"act\":\"play_media\",\"kind\":\"audiobook\"}"}
+{"id": "massive-en-4375", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-en-9561", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"station gx in the radio\"}"}
+{"id": "massive-en-5970", "answer": "{\"act\":\"play_media\",\"what\":\"bohemian raphsody\"}"}
+{"id": "massive-en-14138", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14356", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13439", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8880", "answer": "{\"act\":\"add_event\",\"what\":\"reminder about tomorrow's meeting at\",\"when\":\"nine am\"}"}
+{"id": "massive-en-5974", "answer": "{\"act\":\"set_alarm\",\"when\":\"noon\"}"}
+{"id": "massive-en-5149", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6301", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10571", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6045", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-5270", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13774", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13175", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15970", "answer": "{\"decline\":true}"}
+{"id": "massive-en-702", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-665", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-7216", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12558", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6683", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5118", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9236", "answer": "{\"act\":\"navigate\",\"destination\":\"channel one hundred and six point nine\"}"}
+{"id": "massive-en-11802", "answer": "{\"act\":\"find_place\",\"what\":\"any good pizza places\"}"}
+{"id": "massive-en-9358", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"radio channel eight hundred and eighty nine\"}"}
+{"id": "massive-en-9827", "answer": "{\"act\":\"media_control\",\"action\":\"resume\"}"}
+{"id": "massive-en-2178", "answer": "{\"act\":\"get_weather\",\"place\":\"place\"}"}
+{"id": "massive-en-5902", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-16052", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6050", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12453", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5165", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-9088", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-5396", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12873", "answer": "{\"decline\":true}"}
+{"id": "massive-en-47", "answer": "{\"act\":\"get_time\",\"place\":\"australia\"}"}
+{"id": "massive-en-12814", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9233", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2298", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-3193", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10317", "answer": "{\"act\":\"play_media\",\"what\":\"in tic tac toe\"}"}
+{"id": "massive-en-5258", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12779", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4692", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song by van halen\"}"}
+{"id": "massive-en-11426", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8949", "answer": "{\"act\":\"cancel_event\",\"what\":\"remainder\"}"}
+{"id": "massive-en-2336", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10462", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12281", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10588", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15747", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4187", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-4443", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3401", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"most popular elton john song\"}"}
+{"id": "massive-en-635", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16183", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15565", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12329", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3859", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"favorite rap music playlist\"}"}
+{"id": "massive-en-16103", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9380", "answer": "{\"act\":\"navigate\",\"destination\":\"go to hot one hundred and five on the radio\"}"}
+{"id": "massive-en-4145", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-14505", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14498", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3492", "answer": "{\"decline\":true}"}
+{"id": "massive-en-473", "answer": "{\"act\":\"play_media\",\"what\":\"weekend\"}"}
+{"id": "massive-en-334", "answer": "{\"act\":\"get_weather\",\"place\":\"san fransico\"}"}
+{"id": "massive-en-2773", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14001", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3714", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"playlist starting\"}"}
+{"id": "massive-en-17116", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5131", "answer": "{\"act\":\"get_time\",\"place\":\"sanfranscio\"}"}
+{"id": "massive-en-5577", "answer": "{\"act\":\"get_weather\",\"when\":\"evening\",\"place\":\"evening\"}"}
+{"id": "massive-en-15857", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6550", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5614", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-en-7686", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-13383", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17111", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15487", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8771", "answer": "{\"act\":\"cancel_event\",\"what\":\"shopping trip i have scheduled third\",\"when\":\"march twenty\"}"}
+{"id": "massive-en-6694", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14418", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16384", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15610", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1636", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9519", "answer": "{\"act\":\"play_media\",\"what\":\"any pop f m channel\"}"}
+{"id": "massive-en-12127", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15402", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13758", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11023", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13400", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3489", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"music\"}"}
+{"id": "massive-en-14118", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4040", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song i listen to the most\"}"}
+{"id": "massive-en-13926", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13625", "answer": "{\"decline\":true}"}
+{"id": "massive-en-427", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11612", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4871", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-16398", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3993", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-en-4496", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3761", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12607", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3196", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14683", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1646", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-15518", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15983", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14096", "answer": "{\"act\":\"find_place\",\"what\":\"rocky mountains\"}"}
+{"id": "massive-en-14658", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15777", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2868", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16974", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1542", "answer": "{\"act\":\"get_weather\",\"when\":\"this\"}"}
+{"id": "massive-en-16859", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5043", "answer": "{\"act\":\"set_alarm\",\"when\":\"twelve p m\"}"}
+{"id": "massive-en-7152", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1076", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2615", "answer": "{\"act\":\"get_weather\",\"when\":\"next wednesday\"}"}
+{"id": "massive-en-13552", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11920", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14838", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15557", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1677", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-11681", "answer": "{\"act\":\"find_place\",\"what\":\"marathon\"}"}
+{"id": "massive-en-8767", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13506", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-13683", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15731", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7168", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15276", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13567", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14150", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15723", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16662", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16563", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13908", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6701", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14763", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5330", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11825", "answer": "{\"act\":\"find_place\",\"what\":\"shopping mall in sacramento for women's clothes\",\"place\":\"sacramento for women's clothes\"}"}
+{"id": "massive-en-3624", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10931", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-3253", "answer": "{\"act\":\"get_weather\",\"when\":\"this afternoon\"}"}
+{"id": "massive-en-16317", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11650", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}"}
+{"id": "massive-en-8436", "answer": "{\"act\":\"add_event\",\"what\":\"lunch meeting at\",\"when\":\"twelve p m for every wednesday in march\"}"}
+{"id": "massive-en-1940", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song title\"}"}
+{"id": "massive-en-15546", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11250", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16777", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16406", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8004", "answer": "{\"act\":\"add_event\",\"what\":\"meeting as soon as i am available\"}"}
+{"id": "massive-en-3280", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-4121", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-9871", "answer": "{\"act\":\"play_media\",\"what\":\"favorite book\"}"}
+{"id": "massive-en-3780", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"midnight love playlist\"}"}
+{"id": "massive-en-6568", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3631", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"jazz music\"}"}
+{"id": "massive-en-12381", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5856", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17144", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10513", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13040", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4253", "answer": "{\"act\":\"get_time\",\"place\":\"eastern standard\"}"}
+{"id": "massive-en-5996", "answer": "{\"act\":\"get_weather\",\"when\":\"this afternoon\"}"}
+{"id": "massive-en-16045", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11341", "answer": "{\"act\":\"find_place\",\"what\":\"latest disney podcast\"}"}
+{"id": "massive-en-16356", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10673", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9116", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-11029", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5157", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9591", "answer": "{\"act\":\"play_media\",\"what\":\"bhuli bisri yaadien program on ninety one point three f m\"}"}
+{"id": "massive-en-8516", "answer": "{\"act\":\"cancel_event\",\"what\":\"calendar item\"}"}
+{"id": "massive-en-2472", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-9856", "answer": "{\"act\":\"play_media\",\"what\":\"twilight book\"}"}
+{"id": "massive-en-437", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9095", "answer": "{\"act\":\"cancel_event\",\"what\":\"tonights dinner with shelly\"}"}
+{"id": "massive-en-14620", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12159", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16263", "answer": "{\"decline\":true}"}
+{"id": "massive-en-424", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10217", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8916", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-13766", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7836", "answer": "{\"act\":\"cancel_event\",\"what\":\"all events\"}"}
+{"id": "massive-en-13684", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1703", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3031", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song again\"}"}
+{"id": "massive-en-6073", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-2801", "answer": "{\"act\":\"get_time\",\"place\":\"london\"}"}
+{"id": "massive-en-2283", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6850", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6997", "answer": "{\"act\":\"cancel_event\",\"what\":\"succeeding event\"}"}
+{"id": "massive-en-1014", "answer": "{\"act\":\"get_time\",\"place\":\"london right\"}"}
+{"id": "massive-en-4826", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"pink\"}"}
+{"id": "massive-en-6964", "answer": "{\"act\":\"list_events\",\"when\":\"one hour\"}"}
+{"id": "massive-en-3447", "answer": "{\"act\":\"get_weather\",\"when\":\"saturday\",\"place\":\"rain saturday\"}"}
+{"id": "massive-en-11081", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6672", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10709", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3982", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-16178", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13717", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13206", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8791", "answer": "{\"act\":\"list_events\",\"when\":\"this\"}"}
+{"id": "massive-en-2396", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"celine dion songs\"}"}
+{"id": "massive-en-7209", "answer": "{\"act\":\"add_event\",\"what\":\"take the garbage out on\",\"when\":\"tuesday\"}"}
+{"id": "massive-en-1549", "answer": "{\"act\":\"get_weather\",\"when\":\"this week\"}"}
+{"id": "massive-en-15467", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11164", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17148", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6928", "answer": "{\"act\":\"cancel_event\"}"}
+{"id": "massive-en-391", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"random song\"}"}
+{"id": "massive-en-2373", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-6720", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2271", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"songs i've purchased and favorited\"}"}
+{"id": "massive-en-5955", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1759", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6806", "answer": "{\"act\":\"list_events\",\"when\":\"this friday afternoon\"}"}
+{"id": "massive-en-15155", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11954", "answer": "{\"act\":\"find_place\",\"what\":\"theater in my area\"}"}
+{"id": "massive-en-286", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17090", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10956", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6909", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16583", "answer": "{\"act\":\"call_contact\",\"name\":\"number\"}"}
+{"id": "massive-en-1115", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-14015", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6290", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2960", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14967", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6737", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-en-1371", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4809", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-5321", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-16072", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8058", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-14115", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-en-16892", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7596", "answer": "{\"act\":\"add_event\",\"what\":\"meeting with derrick in haysi at noon\"}"}
+{"id": "massive-en-16652", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13361", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4673", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-6967", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16630", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14877", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6515", "answer": "{\"decline\":true}"}
+{"id": "massive-en-939", "answer": "{\"act\":\"set_alarm\",\"when\":\"seven am\"}"}
+{"id": "massive-en-362", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"second song\"}"}
+{"id": "massive-en-426", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13513", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5009", "answer": "{\"act\":\"get_weather\",\"when\":\"this week\"}"}
+{"id": "massive-en-13706", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12634", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6431", "answer": "{\"act\":\"list_events\",\"when\":\"today\"}"}
+{"id": "massive-en-15829", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2870", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-11361", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"it\"}"}
+{"id": "massive-en-16799", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10403", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13536", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8129", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-5671", "answer": "{\"act\":\"get_time\",\"place\":\"las vegas\"}"}
+{"id": "massive-en-6093", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-16050", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5243", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3723", "answer": "{\"act\":\"call_contact\",\"name\":\"after this song\"}"}
+{"id": "massive-en-10679", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9317", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"radio\"}"}
+{"id": "massive-en-1467", "answer": "{\"act\":\"play_media\",\"what\":\"slayer\"}"}
+{"id": "massive-en-3460", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}"}
+{"id": "massive-en-15593", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1866", "answer": "{\"act\":\"get_weather\",\"when\":\"now\"}"}
+{"id": "massive-en-6616", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11335", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-en-4258", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1510", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}"}
+{"id": "massive-en-2296", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-10125", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13516", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16399", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6371", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7690", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-1160", "answer": "{\"act\":\"get_weather\",\"when\":\"night this week\"}"}
+{"id": "massive-en-12162", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4921", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-4173", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14648", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11770", "answer": "{\"act\":\"list_events\",\"when\":\"this weekend\"}"}
+{"id": "massive-en-86", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-6764", "answer": "{\"ask\":\"set_window\"}"}
+{"id": "massive-en-16120", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8856", "answer": "{\"act\":\"cancel_event\",\"what\":\"all events in calendar\"}"}
+{"id": "massive-en-8679", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6410", "answer": "{\"decline\":true}"}
+{"id": "massive-en-862", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-en-8230", "answer": "{\"act\":\"list_events\",\"when\":\"tuesday\"}"}
+{"id": "massive-en-5774", "answer": "{\"act\":\"get_time\",\"place\":\"cpt\"}"}
+{"id": "massive-en-14925", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4854", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-en-31", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9014", "answer": "{\"act\":\"add_event\",\"what\":\"notification on twenty third october about meeting with my colleague\"}"}
+{"id": "massive-en-10156", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14889", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14429", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7199", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15957", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5297", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6473", "answer": "{\"act\":\"get_weather\",\"when\":\"today\"}"}
+{"id": "massive-en-13487", "answer": "{\"decline\":true}"}
+{"id": "massive-en-124", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15994", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6801", "answer": "{\"act\":\"list_events\",\"when\":\"this friday\"}"}
+{"id": "massive-en-2400", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-3819", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-10538", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1063", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10427", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16627", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16872", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8044", "answer": "{\"act\":\"list_events\",\"when\":\"today\"}"}
+{"id": "massive-en-6162", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-14315", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4132", "answer": "{\"act\":\"get_weather\",\"when\":\"today\",\"place\":\"seattle washington for today\"}"}
+{"id": "massive-en-10333", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15348", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13199", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3986", "answer": "{\"act\":\"set_alarm\",\"when\":\"six am\"}"}
+{"id": "massive-en-7449", "answer": "{\"act\":\"add_event\",\"what\":\"meeting with this person\"}"}
+{"id": "massive-en-3834", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-1127", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-en-13689", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11296", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\"}"}
+{"id": "massive-en-15229", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15655", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13927", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13473", "answer": "{\"decline\":true}"}
+{"id": "massive-en-379", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-6101", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-2311", "answer": "{\"act\":\"set_cabin_light\",\"value\":7}"}
+{"id": "massive-en-768", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1071", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17011", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9700", "answer": "{\"act\":\"play_media\",\"what\":\"biography of jackie kennedy\"}"}
+{"id": "massive-en-14791", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10049", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11911", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1372", "answer": "{\"decline\":true}"}
+{"id": "massive-en-428", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14179", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13083", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6785", "answer": "{\"act\":\"list_events\",\"when\":\"next\"}"}
+{"id": "massive-en-85", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-12070", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1833", "answer": "{\"act\":\"media_control\",\"action\":\"repeat\"}"}
+{"id": "massive-en-13451", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2447", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1750", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\",\"zone\":\"all\"}"}
+{"id": "massive-en-12608", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6557", "answer": "{\"act\":\"play_media\",\"what\":\"videos\"}"}
+{"id": "massive-en-2007", "answer": "{\"act\":\"play_media\",\"what\":\"thirteen\"}"}
+{"id": "massive-en-14770", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6201", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16029", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16455", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12212", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13197", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10171", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2085", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12813", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7528", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1247", "answer": "{\"act\":\"find_place\",\"what\":\"to know if mr pizza delivers\"}"}
+{"id": "massive-en-5229", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-16729", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3886", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-en-8925", "answer": "{\"act\":\"cancel_event\",\"what\":\"all the events in my calendar\"}"}
+{"id": "massive-en-6582", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14038", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3566", "answer": "{\"act\":\"get_time\",\"place\":\"chennai\"}"}
+{"id": "massive-en-297", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}"}
+{"id": "massive-en-12869", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-en-16668", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12987", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6926", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2684", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5758", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-13099", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7628", "answer": "{\"act\":\"add_event\",\"what\":\"when i at the library to get a new library card\",\"when\":\"am\"}"}
+{"id": "massive-en-7496", "answer": "{\"act\":\"list_events\",\"when\":\"today\"}"}
+{"id": "massive-en-12306", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16166", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12354", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3161", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-15216", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8290", "answer": "{\"act\":\"list_events\",\"when\":\"next weeks\"}"}
+{"id": "massive-en-16061", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12604", "answer": "{\"decline\":true}"}
+{"id": "massive-en-399", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-17005", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12160", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2082", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}"}
+{"id": "massive-en-16005", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11860", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-13986", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10285", "answer": "{\"act\":\"play_media\",\"what\":\"clash of clans\"}"}
+{"id": "massive-en-5557", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5574", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2016", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2408", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-3762", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}"}
+{"id": "massive-en-16471", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9669", "answer": "{\"act\":\"play_media\",\"what\":\"be more chill by ned vizzini\"}"}
+{"id": "massive-en-3546", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-7219", "answer": "{\"act\":\"list_events\",\"when\":\"tomorrow\"}"}
+{"id": "massive-en-3030", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9851", "answer": "{\"act\":\"media_control\",\"action\":\"resume\"}"}
+{"id": "massive-en-6127", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-13312", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13016", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16296", "answer": "{\"decline\":true}"}
+{"id": "massive-en-560", "answer": "{\"act\":\"cancel_alarm\",\"when\":\"eight am\"}"}
+{"id": "massive-en-4189", "answer": "{\"act\":\"call_contact\",\"name\":\"this kind of music that we're listening to\"}"}
+{"id": "massive-en-14229", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13150", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11904", "answer": "{\"act\":\"find_place\",\"what\":\"'s going on\"}"}
+{"id": "massive-en-10696", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7978", "answer": "{\"act\":\"list_events\",\"when\":\"noon tomorrow\"}"}
+{"id": "massive-en-3741", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10915", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9225", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}"}
+{"id": "massive-en-10045", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15133", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3207", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14859", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15765", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8741", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9103", "answer": "{\"act\":\"list_events\",\"when\":\"this afternoon\"}"}
+{"id": "massive-en-14995", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1617", "answer": "{\"act\":\"set_alarm\",\"when\":\"a\"}"}
+{"id": "massive-en-12452", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15700", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15289", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14154", "answer": "{\"decline\":true}"}
+{"id": "massive-en-158", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}"}
+{"id": "massive-en-13853", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9940", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3835", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3398", "answer": "{\"act\":\"set_alarm\",\"when\":\"five p m\"}"}
+{"id": "massive-en-4933", "answer": "{\"act\":\"get_weather\",\"when\":\"now\"}"}
+{"id": "massive-en-796", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-en-5160", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song of michael jackson\"}"}
+{"id": "massive-en-15946", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11451", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"latest mike and mike podcast\"}"}
+{"id": "massive-en-7762", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-967", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4784", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-12256", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-en-5640", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10076", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3654", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-11186", "answer": "{\"decline\":true}"}
+{"id": "massive-en-533", "answer": "{\"act\":\"set_alarm\",\"when\":\"nine am\"}"}
+{"id": "massive-en-3727", "answer": "{\"act\":\"play_media\",\"what\":\"best friends by yelawolf\"}"}
+{"id": "massive-en-1374", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}"}
+{"id": "massive-en-588", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10940", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8912", "answer": "{\"act\":\"list_events\",\"when\":\"six p m\"}"}
+{"id": "massive-en-3779", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"youtube playlist blank\"}"}
+{"id": "massive-en-8474", "answer": "{\"act\":\"add_event\",\"what\":\"jane's birthday party for main on my calendar\",\"when\":\"tomorrow two p m at one hundred and twenty three\"}"}
+{"id": "massive-en-12383", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13798", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3329", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12986", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3550", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16591", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14330", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4177", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2548", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10276", "answer": "{\"act\":\"play_media\",\"what\":\"battleship\"}"}
+{"id": "massive-en-4951", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-15138", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15203", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14412", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15137", "answer": "{\"decline\":true}"}
+{"id": "massive-en-344", "answer": "{\"act\":\"get_weather\",\"when\":\"tomorrow\"}"}
+{"id": "massive-en-16719", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10119", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8430", "answer": "{\"act\":\"cancel_event\",\"what\":\"all my appointments\"}"}
+{"id": "massive-en-5278", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"only music of pop mix\"}"}
+{"id": "massive-en-16320", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11554", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"podcast\"}"}
+{"id": "massive-en-12468", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15298", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7080", "answer": "{\"act\":\"cancel_event\",\"what\":\"everything on my calendar\"}"}
+{"id": "massive-en-2724", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9674", "answer": "{\"act\":\"play_media\",\"what\":\"favorite audio book of tarzan\"}"}
+{"id": "massive-en-1043", "answer": "{\"act\":\"find_place\",\"what\":\"thai restaurant with delivery\"}"}
+{"id": "massive-en-13467", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12366", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15062", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5411", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6025", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8126", "answer": "{\"act\":\"add_event\",\"what\":\"meeting event in my calendar\"}"}
+{"id": "massive-en-16151", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1812", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8653", "answer": "{\"act\":\"add_event\",\"what\":\"event in my calendar\"}"}
+{"id": "massive-en-11442", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"latest bill simmons podcast\"}"}
+{"id": "massive-en-3784", "answer": "{\"act\":\"get_weather\",\"place\":\"las vegas\"}"}
+{"id": "massive-en-6376", "answer": "{\"decline\":true}"}
+{"id": "massive-en-555", "answer": "{\"act\":\"play_media\",\"what\":\"mf doom anything\"}"}
+{"id": "massive-en-12020", "answer": "{\"act\":\"find_place\",\"what\":\"clothing stores\"}"}
+{"id": "massive-en-12289", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-en-7098", "answer": "{\"act\":\"add_event\",\"what\":\"car payment on the twelfth in my calendar\"}"}
+{"id": "massive-en-1683", "answer": "{\"ask\":\"set_temperature\"}"}
+{"id": "massive-en-2315", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6229", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5475", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4491", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3742", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3967", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3408", "answer": "{\"act\":\"get_weather\",\"when\":\"this weekend\"}"}
+{"id": "massive-en-9930", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16376", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8774", "answer": "{\"act\":\"add_event\",\"what\":\"for seventh completely open\",\"when\":\"july\"}"}
+{"id": "massive-en-3474", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-en-5341", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-en-8825", "answer": "{\"act\":\"list_events\",\"when\":\"next friday\"}"}
+{"id": "massive-en-3174", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"music playlist\"}"}
+{"id": "massive-en-4017", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-6352", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-en-7196", "answer": "{\"act\":\"add_event\",\"what\":\"meeting with allen on fifteenth\",\"when\":\"march\"}"}
+{"id": "massive-en-8990", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-5196", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13348", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2265", "answer": "{\"act\":\"get_weather\",\"when\":\"now\",\"place\":\"grand rapids mi right\"}"}
+{"id": "massive-en-8635", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2203", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17123", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2781", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"jazz music\"}"}
+{"id": "massive-en-14457", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-en-11942", "answer": "{\"act\":\"find_place\",\"what\":\"furniture store\"}"}
+{"id": "massive-en-16096", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6485", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7100", "answer": "{\"act\":\"add_event\",\"what\":\"day before my car\"}"}
+{"id": "massive-en-16245", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6041", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-16874", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-16529", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10097", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6023", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5635", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1831", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7055", "answer": "{\"act\":\"add_event\",\"what\":\"meeting with matt at\",\"when\":\"eleven am on thursday\"}"}
+{"id": "massive-en-2588", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3264", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"reggae music\"}"}
+{"id": "massive-en-14268", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2350", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4482", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16506", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1176", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4205", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3178", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-4887", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-14567", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14355", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7463", "answer": "{\"act\":\"list_events\",\"when\":\"tomorrow\"}"}
+{"id": "massive-en-2711", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}"}
+{"id": "massive-en-11695", "answer": "{\"decline\":true}"}
+{"id": "massive-en-254", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"good track\"}"}
+{"id": "massive-en-10019", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11460", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"sports podcast\"}"}
+{"id": "massive-en-5433", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-5047", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5465", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9971", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6744", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-2812", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4985", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-3595", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}"}
+{"id": "massive-en-4428", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-15457", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15445", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6495", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3695", "answer": "{\"act\":\"set_alarm\",\"when\":\"three today\"}"}
+{"id": "massive-en-16609", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4776", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-16914", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16797", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6542", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14605", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8414", "answer": "{\"act\":\"add_event\",\"what\":\"go to dinner with dave on\",\"when\":\"friday at five p m\"}"}
+{"id": "massive-en-10444", "answer": "{\"act\":\"cancel_event\",\"what\":\"item\"}"}
+{"id": "massive-en-16373", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11141", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2914", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-1205", "answer": "{\"act\":\"cancel_alarm\",\"when\":\"three p m\"}"}
+{"id": "massive-en-3600", "answer": "{\"act\":\"add_event\",\"what\":\"after\",\"when\":\"ten minutes\"}"}
+{"id": "massive-en-11841", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3323", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5062", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"songs\"}"}
+{"id": "massive-en-15906", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8670", "answer": "{\"act\":\"cancel_event\",\"what\":\"events\"}"}
+{"id": "massive-en-15948", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5691", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4152", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song every time i see you\"}"}
+{"id": "massive-en-17098", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10743", "answer": "{\"act\":\"cancel_event\",\"what\":\"that item\"}"}
+{"id": "massive-en-11483", "answer": "{\"decline\":true}"}
+{"id": "massive-en-263", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}"}
+{"id": "massive-en-12846", "answer": "{\"decline\":true}"}
+{"id": "massive-en-385", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5611", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-en-9541", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"sweet song on radio\"}"}
+{"id": "massive-en-10164", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11827", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-en-10608", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6243", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7711", "answer": "{\"act\":\"cancel_event\",\"what\":\"all my other meetings and calls for second as it\",\"when\":\"march\"}"}
+{"id": "massive-en-6417", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16221", "answer": "{\"decline\":true}"}
+{"id": "massive-en-931", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14926", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10832", "answer": "{\"act\":\"list_events\",\"when\":\"next\"}"}
+{"id": "massive-en-6798", "answer": "{\"act\":\"cancel_event\",\"what\":\"event\",\"when\":\"next\"}"}
+{"id": "massive-en-16888", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6181", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6014", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12213", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10353", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1474", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3020", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2094", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-2062", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-15987", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9155", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-14130", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11990", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9706", "answer": "{\"act\":\"play_media\",\"what\":\"jingle bells\"}"}
+{"id": "massive-en-15635", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14189", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11124", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13761", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11812", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14794", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1093", "answer": "{\"act\":\"navigate\",\"destination\":\"washington post website\"}"}
+{"id": "massive-en-7113", "answer": "{\"act\":\"list_events\",\"when\":\"this weekend\"}"}
+{"id": "massive-en-15732", "answer": "{\"decline\":true}"}
+{"id": "massive-en-441", "answer": "{\"decline\":true}"}
+{"id": "massive-en-19", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10352", "answer": "{\"act\":\"play_media\",\"what\":\"papa pear saga\"}"}
+{"id": "massive-en-12856", "answer": "{\"ask\":\"navigate\"}"}
+{"id": "massive-en-3114", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12413", "answer": "{\"act\":\"get_traffic\"}"}
+{"id": "massive-en-15413", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8667", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-9617", "answer": "{\"act\":\"play_media\",\"what\":\"this mornings show\"}"}
+{"id": "massive-en-16754", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1692", "answer": "{\"act\":\"find_place\",\"what\":\"smooth jazz\"}"}
+{"id": "massive-en-8366", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-3364", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11987", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-en-8498", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-5820", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9353", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"music play the radio\"}"}
+{"id": "massive-en-13855", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-1527", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17023", "answer": "{\"decline\":true}"}
+{"id": "massive-en-884", "answer": "{\"act\":\"set_alarm\",\"when\":\"eight am\"}"}
+{"id": "massive-en-4013", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6746", "answer": "{\"act\":\"add_event\",\"what\":\"first as holiday in my calendar\",\"when\":\"week of june\"}"}
+{"id": "massive-en-7655", "answer": "{\"act\":\"add_event\",\"what\":\"reminder for as my bro's birthday\",\"when\":\"april twenty\"}"}
+{"id": "massive-en-2566", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5122", "answer": "{\"act\":\"list_alarms\"}"}
+{"id": "massive-en-3486", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3011", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-en-12252", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7927", "answer": "{\"act\":\"list_events\",\"when\":\"this week\"}"}
+{"id": "massive-en-12233", "answer": "{\"decline\":true}"}
+{"id": "massive-en-128", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-15208", "answer": "{\"decline\":true}"}
+{"id": "massive-en-17170", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6109", "answer": "{\"ask\":\"find_place\"}"}
+{"id": "massive-en-13982", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4178", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8666", "answer": "{\"act\":\"cancel_event\"}"}
+{"id": "massive-en-10990", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3214", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6282", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6761", "answer": "{\"act\":\"cancel_event\",\"when\":\"nine am\"}"}
+{"id": "massive-en-3124", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"random song\"}"}
+{"id": "massive-en-7046", "answer": "{\"act\":\"add_event\",\"what\":\"tal meeting on twenty first at seven\"}"}
+{"id": "massive-en-3306", "answer": "{\"act\":\"get_weather\",\"when\":\"week\"}"}
+{"id": "massive-en-13069", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14504", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-9457", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"song let it go\"}"}
+{"id": "massive-en-8762", "answer": "{\"act\":\"list_events\",\"when\":\"this afternoon\"}"}
+{"id": "massive-en-4104", "answer": "{\"act\":\"get_weather\",\"when\":\"today\",\"place\":\"tucson\"}"}
+{"id": "massive-en-660", "answer": "{\"act\":\"get_time\",\"place\":\"japan\"}"}
+{"id": "massive-en-15472", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2605", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"favorite music\"}"}
+{"id": "massive-en-12299", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9062", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-11875", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5568", "answer": "{\"act\":\"set_alarm\",\"when\":\"nine am on next sunday\"}"}
+{"id": "massive-en-1047", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"sad rock songs\"}"}
+{"id": "massive-en-3426", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-3050", "answer": "{\"decline\":true}"}
+{"id": "massive-en-8977", "answer": "{\"act\":\"add_event\",\"what\":\"reminders about pending bill payments\"}"}
+{"id": "massive-en-5600", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4917", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-3037", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6434", "answer": "{\"decline\":true}"}
+{"id": "massive-en-393", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"retro song in my playlist\"}"}
+{"id": "massive-en-9323", "answer": "{\"decline\":true}"}
+{"id": "massive-en-12310", "answer": "{\"decline\":true}"}
+{"id": "massive-en-9656", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-5570", "answer": "{\"decline\":true}"}
+{"id": "massive-en-4813", "answer": "{\"act\":\"get_time\",\"place\":\"another city\"}"}
+{"id": "massive-en-9156", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5219", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-en-2678", "answer": "{\"act\":\"get_weather\",\"when\":\"tonight\"}"}
+{"id": "massive-en-13858", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10523", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15651", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15763", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11085", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16146", "answer": "{\"decline\":true}"}
+{"id": "massive-en-837", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15592", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6469", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2704", "answer": "{\"act\":\"play_media\"}"}
+{"id": "massive-en-15634", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10182", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10792", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11470", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"favorite podcast\"}"}
+{"id": "massive-en-16158", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6159", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2985", "answer": "{\"act\":\"cancel_alarm\"}"}
+{"id": "massive-en-3542", "answer": "{\"decline\":true}"}
+{"id": "massive-en-10105", "answer": "{\"decline\":true}"}
+{"id": "massive-en-3911", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-11914", "answer": "{\"decline\":true}"}
+{"id": "massive-en-14509", "answer": "{\"decline\":true}"}
+{"id": "massive-en-11266", "answer": "{\"act\":\"play_media\",\"kind\":\"podcast\",\"what\":\"podcast\"}"}
+{"id": "massive-en-14508", "answer": "{\"decline\":true}"}
+{"id": "massive-en-16693", "answer": "{\"decline\":true}"}
+{"id": "massive-en-13074", "answer": "{\"decline\":true}"}
+{"id": "massive-en-6372", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5529", "answer": "{\"act\":\"get_time\"}"}
+{"id": "massive-en-8958", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-668", "answer": "{\"decline\":true}"}
+{"id": "massive-en-7878", "answer": "{\"act\":\"cancel_event\"}"}
+{"id": "massive-en-15109", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15792", "answer": "{\"act\":\"list_events\",\"when\":\"am\"}"}
+{"id": "massive-en-631", "answer": "{\"decline\":true}"}
+{"id": "massive-en-2887", "answer": "{\"decline\":true}"}
+{"id": "massive-en-290", "answer": "{\"decline\":true}"}
+{"id": "massive-en-15995", "answer": "{\"decline\":true}"}
+{"id": "massive-en-1870", "answer": "{\"decline\":true}"}
+{"id": "massive-en-5481", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}"}
+{"id": "massive-en-590", "answer": "{\"act\":\"get_weather\"}"}
+{"id": "massive-en-12073", "answer": "{\"act\":\"list_events\"}"}
+{"id": "massive-en-761", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}"}
+{"id": "massive-en-16911", "answer": "{\"decline\":true}"}
+{"id": "massive-de-564", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-de-2134", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-3213", "answer": "{\"act\":\"set_alarm\",\"when\":\"diese\"}"}
+{"id": "massive-de-4516", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-de-5051", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-de-5579", "answer": "{\"ask\":\"set_volume\"}"}
+{"id": "massive-de-6725", "answer": "{\"act\":\"add_event\",\"what\":\"termin\",\"when\":\"am nachmittag\"}"}
+{"id": "massive-de-6774", "answer": "{\"act\":\"add_event\",\"what\":\"ereignis für freitag\"}"}
+{"id": "massive-de-7004", "answer": "{\"decline\":true}"}
+{"id": "massive-de-7542", "answer": "{\"act\":\"add_event\",\"what\":\"daran\",\"when\":\"morgen\"}"}
+{"id": "massive-de-8300", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-8358", "answer": "{\"act\":\"add_event\",\"what\":\"daran\"}"}
+{"id": "massive-de-8539", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-8541", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-8900", "answer": "{\"act\":\"add_event\",\"what\":\"wiederkehrende erinnerung für\",\"when\":\"jeden sonntag\"}"}
+{"id": "massive-de-9112", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-de-9114", "answer": "{\"act\":\"add_event\",\"what\":\"wiederholende erinnerung für kalendereintrag\",\"when\":\"diesen\"}"}
+{"id": "massive-en-564", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-en-2134", "answer": "{\"ask\":\"set_alarm\"}"}
+{"id": "massive-en-4516", "answer": "{\"ask\":\"set_cabin_light\"}"}
+{"id": "massive-en-5051", "answer": "{\"act\":\"set_alarm\",\"when\":\"a\"}"}
+{"id": "massive-en-6774", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-7151", "answer": "{\"act\":\"add_event\",\"what\":\"reminder for\",\"when\":\"every\"}"}
+{"id": "massive-en-7293", "answer": "{\"act\":\"add_event\",\"what\":\"one hour appointment for saturday\",\"when\":\"a one hour\"}"}
+{"id": "massive-en-7697", "answer": "{\"act\":\"add_event\",\"what\":\"reminder for this\"}"}
+{"id": "massive-en-8280", "answer": "{\"act\":\"add_event\",\"what\":\"reminder on fifteenth\",\"when\":\"march\"}"}
+{"id": "massive-en-8541", "answer": "{\"ask\":\"add_event\"}"}
+{"id": "massive-en-8900", "answer": "{\"act\":\"add_event\",\"what\":\"repeating reminder for\",\"when\":\"every sunday\"}"}
+{"id": "massive-en-9114", "answer": "{\"ask\":\"add_event\"}"}

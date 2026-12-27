@@ -1,0 +1,122 @@
+{
+ "computer": {
+  "processor": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+  "threads": 4,
+  "memory GB": 7.7
+ },
+ "systems": {
+  "tuned-q4": [
+   {
+    "sentences": 200,
+    "median ms": 138,
+    "95 % faster than ms": 292,
+    "slowest ms": 671,
+    "memory MB": 445,
+    "file MB": 237,
+    "seconds until ready": 1.5,
+    "tokens per answer": 10.2,
+    "processor load by other programs": 0.077
+   },
+   {
+    "sentences": 200,
+    "median ms": 136,
+    "95 % faster than ms": 295,
+    "slowest ms": 369,
+    "memory MB": 446,
+    "file MB": 237,
+    "seconds until ready": 1.2,
+    "tokens per answer": 10.2,
+    "processor load by other programs": 0.039
+   },
+   {
+    "sentences": 200,
+    "median ms": 136,
+    "95 % faster than ms": 286,
+    "slowest ms": 380,
+    "memory MB": 445,
+    "file MB": 237,
+    "seconds until ready": 1.2,
+    "tokens per answer": 10.2,
+    "processor load by other programs": 0.034
+   }
+  ],
+  "tuned-q8": [
+   {
+    "sentences": 200,
+    "median ms": 205,
+    "95 % faster than ms": 417,
+    "slowest ms": 522,
+    "memory MB": 463,
+    "file MB": 378,
+    "seconds until ready": 1.2,
+    "tokens per answer": 10.5,
+    "processor load by other programs": 0.069
+   },
+   {
+    "sentences": 200,
+    "median ms": 202,
+    "95 % faster than ms": 420,
+    "slowest ms": 543,
+    "memory MB": 454,
+    "file MB": 378,
+    "seconds until ready": 0.9,
+    "tokens per answer": 10.5,
+    "processor load by other programs": 0.036
+   },
+   {
+    "sentences": 200,
+    "median ms": 204,
+    "95 % faster than ms": 431,
+    "slowest ms": 527,
+    "memory MB": 462,
+    "file MB": 378,
+    "seconds until ready": 1.0,
+    "tokens per answer": 10.5,
+    "processor load by other programs": 0.087
+   }
+  ],
+  "tuned-f16": [
+   {
+    "sentences": 200,
+    "median ms": 303,
+    "95 % faster than ms": 663,
+    "slowest ms": 852,
+    "memory MB": 793,
+    "file MB": 708,
+    "seconds until ready": 1.6,
+    "tokens per answer": 10.5,
+    "processor load by other programs": 0.041
+   }
+  ],
+  "granite-350m without examples": [
+   {
+    "sentences": 50,
+    "median ms": 1029,
+    "95 % faster than ms": 1443,
+    "slowest ms": 1532,
+    "memory MB": 578,
+    "file MB": 378,
+    "seconds until ready": 0.9,
+    "tokens per answer": 22.9,
+    "processor load by other programs": 0.053,
+    "median ms without the stored prompt": 12267,
+    "sentences without the stored prompt": 5
+   }
+  ],
+  "granite-1b": [
+   {
+    "sentences": 50,
+    "median ms": 2506,
+    "95 % faster than ms": 3892,
+    "slowest ms": 4078,
+    "memory MB": 2152,
+    "file MB": 1024,
+    "seconds until ready": 2.7,
+    "tokens per answer": 20.0,
+    "processor load by other programs": 0.043,
+    "median ms without the stored prompt": 35123,
+    "sentences without the stored prompt": 5
+   }
+  ]
+ }
+}

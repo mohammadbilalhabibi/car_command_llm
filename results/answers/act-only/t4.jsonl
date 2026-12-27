@@ -1,0 +1,643 @@
+{"id": "t4-103182", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"all\"}", "sure": {"all": 0.57209, "least": 0.67556, "choice": 0.99477}}
+{"id": "t4-69221", "answer": "{\"act\":\"add_event\",\"what\":\"i'll be there soon\"}", "sure": {"all": 0.25959, "least": 0.29122, "choice": 0.94773}}
+{"id": "t4-138402", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.93489, "least": 0.94066, "choice": 0.99462}}
+{"id": "t4-132330", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.98871, "least": 0.99337, "choice": 0.98884}}
+{"id": "t4-108193", "answer": "{\"act\":\"set_seat_heating\",\"value\":1}", "sure": {"all": 0.37323, "least": 0.39734, "choice": 0.39474}}
+{"id": "t4-80223", "answer": "{\"act\":\"navigate\",\"destination\":\"work\"}", "sure": {"all": 0.99256, "least": 0.99478, "choice": 0.99327}}
+{"id": "t4-130172", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.9984, "least": 0.99863, "choice": 0.99999}}
+{"id": "t4-97359", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"101.1 fm\"}", "sure": {"all": 0.87426, "least": 0.93496, "choice": 0.99896}}
+{"id": "t4-57574", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.62862, "least": 0.787, "choice": 0.63001}}
+{"id": "t4-136511", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.98449, "least": 0.9849, "choice": 0.9999}}
+{"id": "t4-38770", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.79654, "least": 0.85075, "choice": 0.83075}}
+{"id": "t4-74402", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"rear_right\"}", "sure": {"all": 0.16184, "least": 0.36709, "choice": 0.93986}}
+{"id": "t4-38843", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.81059, "least": 0.84647, "choice": 0.9941}}
+{"id": "t4-26051", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.17493, "least": 0.30971, "choice": 0.56976}}
+{"id": "t4-67471", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.22275, "least": 0.25153, "choice": 0.22278}}
+{"id": "t4-146474", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\",\"zone\":\"driver\"}", "sure": {"all": 0.56681, "least": 0.59117, "choice": 0.9991}}
+{"id": "t4-40128", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.96656, "least": 0.98212, "choice": 0.97159}}
+{"id": "t4-82099", "answer": "{\"act\":\"media_control\",\"action\":\"next\"}", "sure": {"all": 0.99925, "least": 0.99966, "choice": 0.99973}}
+{"id": "t4-27102", "answer": "{\"act\":\"set_cabin_light\",\"value\":60}", "sure": {"all": 0.00626, "least": 0.04365, "choice": 0.00651}}
+{"id": "t4-19229", "answer": "{\"act\":\"call_contact\",\"name\":\"my friend\"}", "sure": {"all": 0.39752, "least": 0.45497, "choice": 0.45474}}
+{"id": "t4-88931", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.11134, "least": 0.2796, "choice": 0.1171}}
+{"id": "t4-129216", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.58811, "least": 0.58902, "choice": 0.99876}}
+{"id": "t4-27638", "answer": "{\"act\":\"set_fan\",\"value\":65,\"unit\":\"percent\"}", "sure": {"all": 2e-05, "least": 0.00176, "choice": 0.01692}}
+{"id": "t4-95934", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.83332, "least": 0.89515, "choice": 0.93687}}
+{"id": "t4-116738", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"sunroof\"}", "sure": {"all": 0.98561, "least": 0.9924, "choice": 0.99573}}
+{"id": "t4-83634", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.99192, "least": 0.99683, "choice": 0.99511}}
+{"id": "t4-53804", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.97745, "least": 0.98397, "choice": 0.99981}}
+{"id": "t4-151593", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.96189, "least": 0.97861, "choice": 0.98483}}
+{"id": "t4-130258", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99575, "least": 0.99678, "choice": 0.99677}}
+{"id": "t4-118878", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"sunroof\"}", "sure": {"all": 0.57497, "least": 0.63657, "choice": 0.63498}}
+{"id": "t4-141359", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.99156, "least": 0.99167, "choice": 0.99996}}
+{"id": "t4-69805", "answer": "{\"act\":\"add_event\",\"what\":\"last text\"}", "sure": {"all": 0.1436, "least": 0.21295, "choice": 0.21269}}
+{"id": "t4-16317", "answer": "{\"act\":\"call_contact\",\"name\":\"who's calling\"}", "sure": {"all": 0.3009, "least": 0.48222, "choice": 0.47669}}
+{"id": "t4-150662", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\"}", "sure": {"all": 0.56353, "least": 0.57033, "choice": 0.99973}}
+{"id": "t4-25524", "answer": "{\"act\":\"play_media\",\"what\":\"cruise control\"}", "sure": {"all": 0.92427, "least": 0.95798, "choice": 0.95791}}
+{"id": "t4-106934", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.33886, "least": 0.36263, "choice": 0.99801}}
+{"id": "t4-270", "answer": "{\"act\":\"set_fan\",\"change\":\"max\"}", "sure": {"all": 0.78054, "least": 0.78167, "choice": 0.78156}}
+{"id": "t4-133953", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.40461, "least": 0.52937, "choice": 0.52937}}
+{"id": "t4-90447", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"calm\"}", "sure": {"all": 0.88938, "least": 0.95076, "choice": 0.9998}}
+{"id": "t4-65900", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.60897, "least": 0.61206, "choice": 0.61199}}
+{"id": "t4-86376", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.46486, "least": 0.71523, "choice": 0.46496}}
+{"id": "t4-50031", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.67839, "least": 0.69348, "choice": 0.99679}}
+{"id": "t4-39338", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.55833, "least": 0.62012, "choice": 0.91651}}
+{"id": "t4-149212", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"all\"}", "sure": {"all": 0.67712, "least": 0.75035, "choice": 0.9955}}
+{"id": "t4-120133", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"sunroof\"}", "sure": {"all": 0.9965, "least": 0.99818, "choice": 0.99863}}
+{"id": "t4-24682", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.7733}}
+{"id": "t4-20828", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.12993, "least": 0.34565, "choice": 0.12996}}
+{"id": "t4-84654", "answer": "{\"act\":\"set_alarm\",\"when\":\"park distance\"}", "sure": {"all": 0.03175, "least": 0.08767, "choice": 0.44693}}
+{"id": "t4-137247", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.9968, "least": 0.99833, "choice": 0.99848}}
+{"id": "t4-133057", "answer": "{\"act\":\"cancel_event\",\"what\":\"trip\"}", "sure": {"all": 0.259, "least": 0.55545, "choice": 0.4686}}
+{"id": "t4-31747", "answer": "{\"act\":\"defrost\",\"change\":\"on\"}", "sure": {"all": 0.87226, "least": 0.87315, "choice": 0.99958}}
+{"id": "t4-79719", "answer": "{\"act\":\"navigate\",\"destination\":\"cafe\"}", "sure": {"all": 0.51935, "least": 0.525, "choice": 0.99306}}
+{"id": "t4-151294", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.83508, "least": 0.89689, "choice": 0.93147}}
+{"id": "t4-76840", "answer": "{\"act\":\"cancel_event\"}", "sure": {"all": 0.00587, "least": 0.00665, "choice": 0.00587}}
+{"id": "t4-35640", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.04144, "least": 0.04232, "choice": 0.99655}}
+{"id": "t4-150342", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"all\"}", "sure": {"all": 0.72312, "least": 0.7783, "choice": 0.99675}}
+{"id": "t4-90364", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"pop\"}", "sure": {"all": 0.95919, "least": 0.96662, "choice": 0.99986}}
+{"id": "t4-148489", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"driver\"}", "sure": {"all": 0.69997, "least": 0.83457, "choice": 0.99859}}
+{"id": "t4-53549", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99875, "least": 0.9993, "choice": 0.99974}}
+{"id": "t4-150272", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"all\"}", "sure": {"all": 0.82331, "least": 0.84035, "choice": 0.99981}}
+{"id": "t4-75911", "answer": "{\"act\":\"navigate\",\"destination\":\"i'm lost\"}", "sure": {"all": 0.26221, "least": 0.49576, "choice": 0.86551}}
+{"id": "t4-119412", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"sunroof\"}", "sure": {"all": 0.98878, "least": 0.99006, "choice": 0.99932}}
+{"id": "t4-24883", "answer": "{\"act\":\"set_fan\",\"change\":\"off\",\"zone\":\"passenger\"}", "sure": {"all": 0.03546, "least": 0.18628, "choice": 0.13835}}
+{"id": "t4-103116", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.83904, "least": 0.91495, "choice": 0.97597}}
+{"id": "t4-83848", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.32743, "least": 0.32878, "choice": 0.99598}}
+{"id": "t4-65412", "answer": "{\"act\":\"media_control\",\"action\":\"stop\"}", "sure": {"all": 0.95513, "least": 0.96468, "choice": 0.99266}}
+{"id": "t4-48162", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.82308, "least": 0.83274, "choice": 0.99196}}
+{"id": "t4-49634", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.67321, "least": 0.73263, "choice": 0.99845}}
+{"id": "t4-48932", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.71109, "least": 0.73632, "choice": 0.9924}}
+{"id": "t4-8578", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.05747, "least": 0.23114, "choice": 0.08705}}
+{"id": "t4-69652", "answer": "{\"act\":\"add_event\",\"what\":\"on my way\"}", "sure": {"all": 0.75508, "least": 0.84139, "choice": 0.84105}}
+{"id": "t4-130157", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.49477, "least": 0.49749, "choice": 0.99956}}
+{"id": "t4-18088", "answer": "{\"act\":\"call_contact\",\"name\":\"action decline\"}", "sure": {"all": 0.1527, "least": 0.40134, "choice": 0.4754}}
+{"id": "t4-23948", "answer": "{\"act\":\"get_weather\",\"when\":\"tonight\"}", "sure": {"all": 0.93324, "least": 0.96603, "choice": 0.9402}}
+{"id": "t4-36795", "answer": "{\"act\":\"play_media\",\"what\":\"winding road\"}", "sure": {"all": 0.26373, "least": 0.47997, "choice": 0.85203}}
+{"id": "t4-40590", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.00643, "least": 0.01084, "choice": 0.69589}}
+{"id": "t4-10115", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"red\"}", "sure": {"all": 0.59944, "least": 0.61422, "choice": 0.99658}}
+{"id": "t4-20786", "answer": "{\"act\":\"set_window\",\"change\":\"close\"}", "sure": {"all": 0.22565, "least": 0.5584, "choice": 0.51194}}
+{"id": "t4-148584", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"driver\"}", "sure": {"all": 0.34127, "least": 0.57399, "choice": 0.99969}}
+{"id": "t4-105202", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.68429, "least": 0.68514, "choice": 0.68496}}
+{"id": "t4-73132", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"rear_right\"}", "sure": {"all": 0.12524, "least": 0.17571, "choice": 0.7239}}
+{"id": "t4-141521", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.99941, "least": 0.99956, "choice": 0.99994}}
+{"id": "t4-56272", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.92976, "least": 0.95954, "choice": 0.92977}}
+{"id": "t4-111243", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.96478, "least": 0.96739, "choice": 0.99962}}
+{"id": "t4-73046", "answer": "{\"act\":\"play_media\",\"what\":\"mirrors\"}", "sure": {"all": 0.3432, "least": 0.52047, "choice": 0.52042}}
+{"id": "t4-123221", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.96295, "least": 0.96408, "choice": 0.999}}
+{"id": "t4-133732", "answer": "{\"act\":\"cancel_event\",\"what\":\"trip meter\"}", "sure": {"all": 0.19125, "least": 0.51536, "choice": 0.47024}}
+{"id": "t4-97123", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"jazz\"}", "sure": {"all": 0.73345, "least": 0.77009, "choice": 0.99993}}
+{"id": "t4-21275", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"rear\"}", "sure": {"all": 0.24935, "least": 0.38407, "choice": 0.32559}}
+{"id": "t4-86013", "answer": "{\"act\":\"add_event\",\"what\":\"phone\"}", "sure": {"all": 0.46084, "least": 0.56007, "choice": 0.99564}}
+{"id": "t4-33374", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"driver\"}", "sure": {"all": 0.12555, "least": 0.23363, "choice": 0.59055}}
+{"id": "t4-132465", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.97525, "least": 0.98683, "choice": 0.97593}}
+{"id": "t4-90998", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"90s\"}", "sure": {"all": 0.67106, "least": 0.69165, "choice": 0.99978}}
+{"id": "t4-49864", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.91121, "least": 0.9522, "choice": 0.99003}}
+{"id": "t4-65667", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.63121, "least": 0.66213, "choice": 0.95365}}
+{"id": "t4-4248", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.70671, "least": 0.71166, "choice": 0.71148}}
+{"id": "t4-72184", "answer": "{\"act\":\"add_event\",\"what\":\"message\"}", "sure": {"all": 0.69557, "least": 0.81943, "choice": 0.81907}}
+{"id": "t4-33881", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.80953, "least": 0.89685, "choice": 0.99516}}
+{"id": "t4-58026", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.97328, "least": 0.97559, "choice": 0.97515}}
+{"id": "t4-100686", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.9147, "least": 0.92013, "choice": 0.99972}}
+{"id": "t4-45100", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.91989, "least": 0.95751, "choice": 0.98967}}
+{"id": "t4-90307", "answer": "{\"act\":\"play_media\",\"what\":\"relaxing\"}", "sure": {"all": 0.53278, "least": 0.56007, "choice": 0.9567}}
+{"id": "t4-113770", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.89729, "least": 0.90024, "choice": 0.99789}}
+{"id": "t4-16294", "answer": "{\"act\":\"call_contact\",\"name\":\"that call\"}", "sure": {"all": 0.60561, "least": 0.64654, "choice": 0.94192}}
+{"id": "t4-27606", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.37766, "least": 0.42566, "choice": 0.42328}}
+{"id": "t4-40017", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.76125, "least": 0.77356, "choice": 0.76233}}
+{"id": "t4-11632", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99925, "least": 0.99978, "choice": 0.99961}}
+{"id": "t4-146901", "answer": "{\"act\":\"set_temperature\",\"change\":\"max\"}", "sure": {"all": 4e-05, "least": 0.00016, "choice": 0.24074}}
+{"id": "t4-19287", "answer": "{\"act\":\"call_contact\",\"name\":\"my brother\"}", "sure": {"all": 0.77956, "least": 0.78077, "choice": 0.9985}}
+{"id": "t4-6848", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.95614, "least": 0.97582, "choice": 0.9845}}
+{"id": "t4-35565", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.72301, "least": 0.72986, "choice": 0.99968}}
+{"id": "t4-49411", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.99099, "least": 0.99561, "choice": 0.99752}}
+{"id": "t4-34532", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.95139, "least": 0.96943, "choice": 0.99905}}
+{"id": "t4-105181", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.99556, "least": 0.99588, "choice": 0.99986}}
+{"id": "t4-24854", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.3679, "least": 0.54024, "choice": 0.38781}}
+{"id": "t4-100291", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.98246, "least": 0.99094, "choice": 0.99931}}
+{"id": "t4-33558", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.94375, "least": 0.95282, "choice": 0.95255}}
+{"id": "t4-9575", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.24484, "least": 0.42839, "choice": 0.29431}}
+{"id": "t4-5632", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.9971, "least": 0.99852, "choice": 0.99739}}
+{"id": "t4-50990", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.9126, "least": 0.94095, "choice": 0.99522}}
+{"id": "t4-48457", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.98523, "least": 0.9911, "choice": 0.99908}}
+{"id": "t4-35456", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.71822, "least": 0.73014, "choice": 0.9995}}
+{"id": "t4-130728", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.81841, "least": 0.89143, "choice": 0.81848}}
+{"id": "t4-55163", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.10876, "least": 0.1262, "choice": 0.11195}}
+{"id": "t4-15931", "answer": "{\"act\":\"call_contact\",\"name\":\"call coming in\"}", "sure": {"all": 0.52509, "least": 0.66019, "choice": 0.65795}}
+{"id": "t4-149531", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.37983, "least": 0.50738, "choice": 0.37992}}
+{"id": "t4-113493", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.04275, "least": 0.04553, "choice": 0.04347}}
+{"id": "t4-27855", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.43334, "least": 0.55988, "choice": 0.79369}}
+{"id": "t4-69593", "answer": "{\"act\":\"add_event\",\"what\":\"reply to jake\"}", "sure": {"all": 0.55547, "least": 0.6851, "choice": 0.68409}}
+{"id": "t4-18310", "answer": "{\"act\":\"media_control\",\"action\":\"stop\"}", "sure": {"all": 0.03364, "least": 0.18644, "choice": 0.52833}}
+{"id": "t4-58110", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.98266, "least": 0.98328, "choice": 0.99958}}
+{"id": "t4-18798", "answer": "{\"act\":\"call_contact\",\"name\":\"phone call\"}", "sure": {"all": 0.80489, "least": 0.81353, "choice": 0.99277}}
+{"id": "t4-79597", "answer": "{\"act\":\"find_place\",\"what\":\"gas station\"}", "sure": {"all": 0.99271, "least": 0.99313, "choice": 0.99995}}
+{"id": "t4-94986", "answer": "{\"act\":\"media_control\",\"action\":\"previous\"}", "sure": {"all": 0.93383, "least": 0.95141, "choice": 0.95137}}
+{"id": "t4-117244", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"sunroof\"}", "sure": {"all": 0.99798, "least": 0.99894, "choice": 0.99853}}
+{"id": "t4-47267", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.92595, "least": 0.93365, "choice": 0.93252}}
+{"id": "t4-15913", "answer": "{\"act\":\"call_contact\",\"name\":\"somebody's\"}", "sure": {"all": 0.53364, "least": 0.59917, "choice": 0.59604}}
+{"id": "t4-136243", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.99906, "least": 0.99945, "choice": 0.99945}}
+{"id": "t4-127957", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.8762, "least": 0.8853, "choice": 0.99481}}
+{"id": "t4-10278", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99977, "least": 0.99995, "choice": 0.99989}}
+{"id": "t4-27704", "answer": "{\"act\":\"play_media\",\"what\":\"cruise control\"}", "sure": {"all": 0.53444, "least": 0.68944, "choice": 0.68942}}
+{"id": "t4-105199", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.97683, "least": 0.97699, "choice": 0.99986}}
+{"id": "t4-52768", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.99872, "least": 0.99916, "choice": 0.99962}}
+{"id": "t4-69675", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.29441, "least": 0.30789, "choice": 0.29443}}
+{"id": "t4-97495", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"90.7 fm\"}", "sure": {"all": 0.85698, "least": 0.89215, "choice": 0.99514}}
+{"id": "t4-128776", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99936, "least": 0.99984, "choice": 0.99985}}
+{"id": "t4-44883", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.83206, "least": 0.85096, "choice": 0.84493}}
+{"id": "t4-53583", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99613, "least": 0.99733, "choice": 0.99983}}
+{"id": "t4-14947", "answer": "{\"act\":\"call_contact\",\"name\":\"my phone\"}", "sure": {"all": 0.88902, "least": 0.89311, "choice": 0.99711}}
+{"id": "t4-42428", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.99429, "least": 0.99511, "choice": 0.99458}}
+{"id": "t4-43343", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.98451, "least": 0.98482, "choice": 0.98476}}
+{"id": "t4-93364", "answer": "{\"act\":\"media_control\",\"action\":\"repeat\"}", "sure": {"all": 0.68211, "least": 0.81727, "choice": 0.83488}}
+{"id": "t4-144229", "answer": "{\"act\":\"set_volume\",\"value\":7}", "sure": {"all": 0.99943, "least": 0.99973, "choice": 0.99993}}
+{"id": "t4-67502", "answer": "{\"act\":\"list_events\",\"when\":\"last three messages\"}", "sure": {"all": 0.93707, "least": 0.95467, "choice": 0.94086}}
+{"id": "t4-33900", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.00073, "least": 0.00083, "choice": 0.98576}}
+{"id": "t4-118783", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"sunroof\"}", "sure": {"all": 0.99586, "least": 0.99833, "choice": 0.99955}}
+{"id": "t4-45989", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.88797, "least": 0.9052, "choice": 0.90301}}
+{"id": "t4-129115", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.9992, "least": 0.99942, "choice": 0.99997}}
+{"id": "t4-109430", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"max\",\"zone\":\"driver\"}", "sure": {"all": 0.93221, "least": 0.93277, "choice": 0.93272}}
+{"id": "t4-137401", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.9932, "least": 0.99536, "choice": 0.99908}}
+{"id": "t4-82425", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"upbeat\"}", "sure": {"all": 0.65107, "least": 0.72737, "choice": 0.99854}}
+{"id": "t4-104501", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\",\"zone\":\"driver\"}", "sure": {"all": 0.61444, "least": 0.74402, "choice": 0.99992}}
+{"id": "t4-67546", "answer": "{\"act\":\"add_event\",\"what\":\"urgent message\"}", "sure": {"all": 0.32531, "least": 0.35565, "choice": 0.35559}}
+{"id": "t4-41371", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.50669, "least": 0.51084, "choice": 0.51064}}
+{"id": "t4-3258", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.93592, "least": 0.96851, "choice": 0.96818}}
+{"id": "t4-125457", "answer": "{\"act\":\"set_temperature\",\"change\":\"down\"}", "sure": {"all": 0.99876, "least": 0.99898, "choice": 0.99997}}
+{"id": "t4-20496", "answer": "{\"act\":\"call_contact\",\"name\":\"my friend\"}", "sure": {"all": 0.97094, "least": 0.97356, "choice": 0.99757}}
+{"id": "t4-91165", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.88937, "least": 0.88983, "choice": 0.99991}}
+{"id": "t4-11746", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.99911, "least": 0.99954, "choice": 0.99974}}
+{"id": "t4-74197", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"driver\"}", "sure": {"all": 0.13954, "least": 0.43134, "choice": 0.52842}}
+{"id": "t4-37882", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.08761, "least": 0.10661, "choice": 0.10194}}
+{"id": "t4-62860", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.99573, "least": 0.99596, "choice": 0.99588}}
+{"id": "t4-131343", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.97683, "least": 0.98113, "choice": 0.97689}}
+{"id": "t4-95416", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"local tunes\"}", "sure": {"all": 0.47295, "least": 0.55797, "choice": 0.99974}}
+{"id": "t4-75965", "answer": "{\"act\":\"navigate\",\"destination\":\"back tracking\"}", "sure": {"all": 0.18888, "least": 0.50263, "choice": 0.64306}}
+{"id": "t4-97672", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"upbeat\"}", "sure": {"all": 0.37971, "least": 0.64289, "choice": 0.97788}}
+{"id": "t4-37258", "answer": "{\"act\":\"play_media\",\"what\":\"sport mode\"}", "sure": {"all": 0.93096, "least": 0.96308, "choice": 0.96221}}
+{"id": "t4-82138", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"upbeat\"}", "sure": {"all": 0.6434, "least": 0.7904, "choice": 0.8427}}
+{"id": "t4-104353", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\",\"zone\":\"driver\"}", "sure": {"all": 0.96022, "least": 0.96059, "choice": 0.96058}}
+{"id": "t4-371", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.45725, "least": 0.644, "choice": 0.47568}}
+{"id": "t4-50357", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.72243, "least": 0.75971, "choice": 0.98643}}
+{"id": "t4-90781", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.96413, "least": 0.96831, "choice": 0.99853}}
+{"id": "t4-42879", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"fuel\"}", "sure": {"all": 0.99923, "least": 0.99939, "choice": 0.99938}}
+{"id": "t4-62709", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.558, "least": 0.55822, "choice": 0.55816}}
+{"id": "t4-58642", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.99523, "least": 0.99827, "choice": 0.99789}}
+{"id": "t4-120167", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"sunroof\"}", "sure": {"all": 0.99657, "least": 0.99886, "choice": 0.99807}}
+{"id": "t4-110374", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"up\"}", "sure": {"all": 0.98409, "least": 0.99261, "choice": 0.99474}}
+{"id": "t4-8096", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.03403, "least": 0.0523, "choice": 0.03761}}
+{"id": "t4-107635", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.65735, "least": 0.67341, "choice": 0.99449}}
+{"id": "t4-111033", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"max\"}", "sure": {"all": 0.99712, "least": 0.99805, "choice": 0.99723}}
+{"id": "t4-12107", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.52419, "least": 0.69921, "choice": 0.55533}}
+{"id": "t4-44133", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.98551, "least": 0.99112, "choice": 0.99499}}
+{"id": "t4-16758", "answer": "{\"act\":\"cancel_event\",\"what\":\"call\"}", "sure": {"all": 0.01526, "least": 0.02598, "choice": 0.01636}}
+{"id": "t4-69349", "answer": "{\"act\":\"add_event\",\"what\":\"message\"}", "sure": {"all": 0.23904, "least": 0.42721, "choice": 0.68866}}
+{"id": "t4-42292", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"fuel\"}", "sure": {"all": 0.99973, "least": 0.99988, "choice": 0.99997}}
+{"id": "t4-119728", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"sunroof\"}", "sure": {"all": 0.93903, "least": 0.9622, "choice": 0.97687}}
+{"id": "t4-143565", "answer": "{\"act\":\"set_volume\",\"change\":\"min\"}", "sure": {"all": 0.46712, "least": 0.4686, "choice": 0.99987}}
+{"id": "t4-132653", "answer": "{\"act\":\"add_event\",\"what\":\"trip\"}", "sure": {"all": 0.36737, "least": 0.39257, "choice": 0.3924}}
+{"id": "t4-21", "answer": "{\"act\":\"set_fan\",\"change\":\"up\"}", "sure": {"all": 0.97606, "least": 0.9769, "choice": 0.99966}}
+{"id": "t4-134181", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.98537, "least": 0.98716, "choice": 0.99901}}
+{"id": "t4-86664", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.7834, "least": 0.85603, "choice": 0.79068}}
+{"id": "t4-82562", "answer": "{\"act\":\"media_control\",\"action\":\"next\"}", "sure": {"all": 0.97172, "least": 0.97451, "choice": 0.99759}}
+{"id": "t4-127885", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.80252, "least": 0.82802, "choice": 0.80994}}
+{"id": "t4-13026", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"battery\"}", "sure": {"all": 0.9998, "least": 0.99993, "choice": 0.99988}}
+{"id": "t4-110497", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.97274, "least": 0.97355, "choice": 0.99991}}
+{"id": "t4-49284", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99788, "least": 0.9991, "choice": 0.99904}}
+{"id": "t4-21520", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"speed\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.9595}}
+{"id": "t4-36864", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.30586, "least": 0.36973, "choice": 0.34251}}
+{"id": "t4-107547", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\",\"zone\":\"driver\"}", "sure": {"all": 0.728, "least": 0.8628, "choice": 0.89468}}
+{"id": "t4-110909", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.97149, "least": 0.9736, "choice": 0.99948}}
+{"id": "t4-83631", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.62902, "least": 0.63447, "choice": 0.9915}}
+{"id": "t4-870", "answer": "{\"act\":\"set_fan\",\"change\":\"min\"}", "sure": {"all": 0.32697, "least": 0.33898, "choice": 0.33898}}
+{"id": "t4-55874", "answer": "{\"act\":\"play_media\",\"what\":\"lane keep assist\"}", "sure": {"all": 0.40938, "least": 0.41187, "choice": 0.41185}}
+{"id": "t4-610", "answer": "{\"act\":\"set_fan\",\"change\":\"off\"}", "sure": {"all": 0.99563, "least": 0.99678, "choice": 0.99669}}
+{"id": "t4-143814", "answer": "{\"act\":\"set_volume\",\"value\":30}", "sure": {"all": 0.99948, "least": 0.99954, "choice": 0.99997}}
+{"id": "t4-26857", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.56249, "least": 0.56986, "choice": 0.56558}}
+{"id": "t4-49883", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.99674, "least": 0.99869, "choice": 0.99845}}
+{"id": "t4-34351", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.94239, "least": 0.95713, "choice": 0.99773}}
+{"id": "t4-52575", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99309, "least": 0.9956, "choice": 0.99993}}
+{"id": "t4-79974", "answer": "{\"act\":\"find_place\",\"what\":\"gas station\"}", "sure": {"all": 0.99933, "least": 0.99966, "choice": 0.99995}}
+{"id": "t4-74018", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"driver\"}", "sure": {"all": 0.33696, "least": 0.49673, "choice": 0.73181}}
+{"id": "t4-47746", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.9842, "least": 0.9934, "choice": 0.9967}}
+{"id": "t4-27500", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.61051, "least": 0.67036, "choice": 0.66876}}
+{"id": "t4-129955", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99224, "least": 0.99481, "choice": 0.9982}}
+{"id": "t4-106494", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.42033, "least": 0.62379, "choice": 0.97358}}
+{"id": "t4-21045", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"rear\"}", "sure": {"all": 0.16012, "least": 0.31086, "choice": 0.27829}}
+{"id": "t4-5682", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.99753, "least": 0.9986, "choice": 0.99824}}
+{"id": "t4-72946", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"rear_right\"}", "sure": {"all": 0.53203, "least": 0.68061, "choice": 0.79032}}
+{"id": "t4-123972", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.95036, "least": 0.97196, "choice": 0.97193}}
+{"id": "t4-33494", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.49919, "least": 0.68297, "choice": 0.68121}}
+{"id": "t4-68604", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.77343, "least": 0.78192, "choice": 0.77362}}
+{"id": "t4-37511", "answer": "{\"act\":\"play_media\",\"what\":\"drive mode set it\"}", "sure": {"all": 0.20305, "least": 0.52495, "choice": 0.89573}}
+{"id": "t4-94344", "answer": "{\"act\":\"media_control\",\"action\":\"previous\"}", "sure": {"all": 0.97654, "least": 0.98117, "choice": 0.9955}}
+{"id": "t4-33302", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.95656, "least": 0.9654, "choice": 0.99803}}
+{"id": "t4-41566", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.59209, "least": 0.59918, "choice": 0.5987}}
+{"id": "t4-73691", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"all\"}", "sure": {"all": 0.41147, "least": 0.70551, "choice": 0.75006}}
+{"id": "t4-4858", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.06895, "least": 0.20687, "choice": 0.11124}}
+{"id": "t4-10563", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.75392, "least": 0.76288, "choice": 0.99988}}
+{"id": "t4-54085", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.9946, "least": 0.99591, "choice": 0.9999}}
+{"id": "t4-69506", "answer": "{\"act\":\"add_event\",\"what\":\"okay\"}", "sure": {"all": 0.53504, "least": 0.56632, "choice": 0.56482}}
+{"id": "t4-83230", "answer": "{\"act\":\"media_control\",\"action\":\"next\"}", "sure": {"all": 0.8964, "least": 0.93273, "choice": 0.96446}}
+{"id": "t4-99628", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.993, "least": 0.99628, "choice": 0.99979}}
+{"id": "t4-10888", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.95475, "least": 0.9626, "choice": 0.99992}}
+{"id": "t4-134156", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.76466, "least": 0.79341, "choice": 0.96414}}
+{"id": "t4-125674", "answer": "{\"act\":\"set_temperature\",\"change\":\"down\"}", "sure": {"all": 0.89079, "least": 0.92028, "choice": 0.98661}}
+{"id": "t4-100769", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\",\"zone\":\"all\"}", "sure": {"all": 0.43981, "least": 0.60916, "choice": 0.99912}}
+{"id": "t4-147836", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.46893, "least": 0.53141, "choice": 0.53134}}
+{"id": "t4-46835", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.97047, "least": 0.97477, "choice": 0.97394}}
+{"id": "t4-54536", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.52834, "least": 0.60711, "choice": 0.54873}}
+{"id": "t4-101392", "answer": "{\"act\":\"set_fan\",\"change\":\"off\",\"zone\":\"all\"}", "sure": {"all": 0.17853, "least": 0.2063, "choice": 0.9894}}
+{"id": "t4-76825", "answer": "{\"act\":\"navigate\",\"destination\":\"disabled\"}", "sure": {"all": 0.00113, "least": 0.02583, "choice": 0.55933}}
+{"id": "t4-2311", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.83484, "least": 0.86891, "choice": 0.96884}}
+{"id": "t4-38626", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.87145, "least": 0.91225, "choice": 0.97669}}
+{"id": "t4-40883", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.08577, "least": 0.11315, "choice": 0.79751}}
+{"id": "t4-90521", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.94384, "least": 0.95315, "choice": 0.99055}}
+{"id": "t4-91542", "answer": "{\"act\":\"play_media\",\"what\":\"jazz\"}", "sure": {"all": 0.99111, "least": 0.99179, "choice": 0.99976}}
+{"id": "t4-99687", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99718, "least": 0.99826, "choice": 0.99992}}
+{"id": "t4-25672", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.00981, "least": 0.01197, "choice": 0.82348}}
+{"id": "t4-91720", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.96382, "least": 0.96703, "choice": 0.99845}}
+{"id": "t4-9355", "answer": "{\"act\":\"set_cabin_light\",\"value\":50}", "sure": {"all": 0.03124, "least": 0.08032, "choice": 0.05659}}
+{"id": "t4-10689", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.84581, "least": 0.84694, "choice": 0.99979}}
+{"id": "t4-71884", "answer": "{\"act\":\"add_event\",\"what\":\"text response\"}", "sure": {"all": 0.22716, "least": 0.41, "choice": 0.40858}}
+{"id": "t4-43777", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.41272, "least": 0.5249, "choice": 0.9779}}
+{"id": "t4-40566", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.29576, "least": 0.42076, "choice": 0.76274}}
+{"id": "t4-76411", "answer": "{\"act\":\"cancel_event\",\"what\":\"navigation\"}", "sure": {"all": 0.00217, "least": 0.00318, "choice": 0.00217}}
+{"id": "t4-98144", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"radio 93.5\"}", "sure": {"all": 0.45557, "least": 0.51724, "choice": 0.99948}}
+{"id": "t4-106096", "answer": "{\"act\":\"find_place\",\"what\":\"seat position\"}", "sure": {"all": 0.61027, "least": 0.61854, "choice": 0.61818}}
+{"id": "t4-150614", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"all\"}", "sure": {"all": 0.95997, "least": 0.97751, "choice": 0.98452}}
+{"id": "t4-36667", "answer": "{\"act\":\"play_media\",\"what\":\"sport mode\"}", "sure": {"all": 0.92871, "least": 0.95196, "choice": 0.94876}}
+{"id": "t4-77538", "answer": "{\"act\":\"cancel_alarm\"}", "sure": {"all": 0.68842, "least": 0.71121, "choice": 0.68843}}
+{"id": "t4-33252", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.64194, "least": 0.7247, "choice": 0.99875}}
+{"id": "t4-130482", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99909, "least": 0.99961, "choice": 0.99989}}
+{"id": "t4-62772", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.95832, "least": 0.95868, "choice": 0.99989}}
+{"id": "t4-12564", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.38116, "least": 0.50464, "choice": 0.75807}}
+{"id": "t4-81539", "answer": "{\"act\":\"media_control\",\"action\":\"next\"}", "sure": {"all": 0.9911, "least": 0.99463, "choice": 0.99957}}
+{"id": "t4-47111", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.79883, "least": 0.86338, "choice": 0.85936}}
+{"id": "t4-141965", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98355, "least": 0.98364, "choice": 0.99997}}
+{"id": "t4-18520", "answer": "{\"act\":\"call_contact\",\"name\":\"my brother\"}", "sure": {"all": 0.99717, "least": 0.9986, "choice": 0.99776}}
+{"id": "t4-80044", "answer": "{\"act\":\"navigate\",\"destination\":\"nearest gas station\"}", "sure": {"all": 0.967, "least": 0.97451, "choice": 0.99959}}
+{"id": "t4-107806", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.79148, "least": 0.86747, "choice": 0.79154}}
+{"id": "t4-87842", "answer": "{\"act\":\"call_contact\",\"name\":\"my phone\"}", "sure": {"all": 0.48822, "least": 0.61503, "choice": 0.56267}}
+{"id": "t4-79081", "answer": "{\"act\":\"cancel_alarm\"}", "sure": {"all": 0.29483, "least": 0.58561, "choice": 0.29484}}
+{"id": "t4-110431", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"off\"}", "sure": {"all": 0.98487, "least": 0.99054, "choice": 0.99428}}
+{"id": "t4-31636", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.96901, "least": 0.97001, "choice": 0.99988}}
+{"id": "t4-27294", "answer": "{\"act\":\"play_media\",\"what\":\"cruise control for highway driving\"}", "sure": {"all": 0.38482, "least": 0.60068, "choice": 0.59952}}
+{"id": "t4-131195", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.69247, "least": 0.77961, "choice": 0.69294}}
+{"id": "t4-129604", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99937, "least": 0.9998, "choice": 0.99979}}
+{"id": "t4-91435", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"commute playlist\"}", "sure": {"all": 0.94943, "least": 0.97684, "choice": 0.99948}}
+{"id": "t4-93657", "answer": "{\"act\":\"media_control\",\"action\":\"previous\"}", "sure": {"all": 0.98467, "least": 0.98814, "choice": 0.99759}}
+{"id": "t4-35544", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"all\"}", "sure": {"all": 0.57532, "least": 0.6127, "choice": 0.61268}}
+{"id": "t4-130700", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.56106, "least": 0.58147, "choice": 0.56148}}
+{"id": "t4-33550", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.34127, "least": 0.35091, "choice": 0.99772}}
+{"id": "t4-134908", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.99796, "least": 0.99859, "choice": 0.99969}}
+{"id": "t4-113962", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.34598, "least": 0.34707, "choice": 0.99741}}
+{"id": "t4-9925", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99943, "least": 0.99967, "choice": 0.99965}}
+{"id": "t4-79839", "answer": "{\"act\":\"navigate\",\"destination\":\"coffee shop\"}", "sure": {"all": 0.50129, "least": 0.50233, "choice": 0.99818}}
+{"id": "t4-90958", "answer": "{\"act\":\"play_media\",\"what\":\"upbeat\"}", "sure": {"all": 0.97362, "least": 0.98809, "choice": 0.99379}}
+{"id": "t4-41813", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.95782, "least": 0.95871, "choice": 0.99917}}
+{"id": "t4-44332", "answer": "{\"act\":\"get_weather\",\"place\":\"glove compartment\"}", "sure": {"all": 0.58048, "least": 0.68162, "choice": 0.60487}}
+{"id": "t4-22619", "answer": "{\"act\":\"call_contact\",\"name\":\"that call\"}", "sure": {"all": 0.76766, "least": 0.88672, "choice": 0.86598}}
+{"id": "t4-17234", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.99497, "least": 0.99708, "choice": 0.9997}}
+{"id": "t4-21769", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"doors\"}", "sure": {"all": 0.00045, "least": 0.00064, "choice": 0.70476}}
+{"id": "t4-52454", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.97985, "least": 0.98337, "choice": 0.9973}}
+{"id": "t4-58164", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.74429, "least": 0.75548, "choice": 0.74533}}
+{"id": "t4-15961", "answer": "{\"act\":\"call_contact\",\"name\":\"i'm not ready\"}", "sure": {"all": 0.57466, "least": 0.62841, "choice": 0.60807}}
+{"id": "t4-103096", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.83492, "least": 0.91141, "choice": 0.95437}}
+{"id": "t4-26928", "answer": "{\"act\":\"set_cabin_light\",\"value\":60}", "sure": {"all": 0.00668, "least": 0.0075, "choice": 0.00708}}
+{"id": "t4-105854", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.99559, "least": 0.99612, "choice": 0.99992}}
+{"id": "t4-152590", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.47179, "least": 0.65004, "choice": 0.75459}}
+{"id": "t4-140632", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.97955, "least": 0.97963, "choice": 0.99997}}
+{"id": "t4-120355", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.37725, "least": 0.56541, "choice": 0.66764}}
+{"id": "t4-132921", "answer": "{\"act\":\"add_event\",\"what\":\"trip\"}", "sure": {"all": 0.33192, "least": 0.50068, "choice": 0.66604}}
+{"id": "t4-57195", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.8453, "least": 0.90511, "choice": 0.98475}}
+{"id": "t4-112329", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.88899, "least": 0.93477, "choice": 0.889}}
+{"id": "t4-21562", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.33764, "least": 0.57689, "choice": 0.33772}}
+{"id": "t4-99911", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.99774, "least": 0.99916, "choice": 0.99956}}
+{"id": "t4-57943", "answer": "{\"act\":\"add_event\",\"what\":\"check my maintenance status\"}", "sure": {"all": 0.84615, "least": 0.91221, "choice": 0.96189}}
+{"id": "t4-69955", "answer": "{\"act\":\"add_event\",\"what\":\"i'm on my way\"}", "sure": {"all": 0.75485, "least": 0.80871, "choice": 0.93855}}
+{"id": "t4-44340", "answer": "{\"act\":\"play_media\",\"what\":\"pen\"}", "sure": {"all": 0.34709, "least": 0.41756, "choice": 0.41748}}
+{"id": "t4-115895", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.09872, "least": 0.15953, "choice": 0.15525}}
+{"id": "t4-50277", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.96122, "least": 0.96634, "choice": 0.99921}}
+{"id": "t4-97488", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"97.5\"}", "sure": {"all": 0.83296, "least": 0.87444, "choice": 0.87435}}
+{"id": "t4-33279", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.88773, "least": 0.91776, "choice": 0.99557}}
+{"id": "t4-16753", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.45398, "least": 0.45529, "choice": 0.99767}}
+{"id": "t4-7073", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.68404, "least": 0.72843, "choice": 0.72696}}
+{"id": "t4-142938", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.99957, "least": 0.99966, "choice": 0.99997}}
+{"id": "t4-123540", "answer": "{\"act\":\"set_volume\",\"value\":50}", "sure": {"all": 0.76468, "least": 0.86172, "choice": 0.99993}}
+{"id": "t4-53235", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.98373, "least": 0.99108, "choice": 0.99983}}
+{"id": "t4-34353", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.84953, "least": 0.85426, "choice": 0.99934}}
+{"id": "t4-134754", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.97755, "least": 0.97955, "choice": 0.99945}}
+{"id": "t4-106757", "answer": "{\"act\":\"cancel_event\",\"what\":\"next stop\"}", "sure": {"all": 0.42615, "least": 0.66554, "choice": 0.52383}}
+{"id": "t4-68603", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.89899, "least": 0.91466, "choice": 0.899}}
+{"id": "t4-54398", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.98937, "least": 0.99361, "choice": 0.99992}}
+{"id": "t4-10909", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.53456, "least": 0.60796, "choice": 0.99993}}
+{"id": "t4-56436", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.18518, "least": 0.27429, "choice": 0.19087}}
+{"id": "t4-40016", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.86659, "least": 0.91156, "choice": 0.96895}}
+{"id": "t4-30672", "answer": "{\"act\":\"defrost\",\"change\":\"off\"}", "sure": {"all": 0.99855, "least": 0.99865, "choice": 0.99994}}
+{"id": "t4-52396", "answer": "{\"act\":\"navigate\",\"destination\":\"head up display\"}", "sure": {"all": 0.38445, "least": 0.5327, "choice": 0.78222}}
+{"id": "t4-125604", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.97563, "least": 0.98191, "choice": 0.99452}}
+{"id": "t4-101816", "answer": "{\"act\":\"set_temperature\",\"change\":\"down\"}", "sure": {"all": 0.37291, "least": 0.51887, "choice": 0.51887}}
+{"id": "t4-98344", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"rock fm\"}", "sure": {"all": 0.95176, "least": 0.97906, "choice": 0.99989}}
+{"id": "t4-150070", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"all\"}", "sure": {"all": 0.54574, "least": 0.60811, "choice": 0.92138}}
+{"id": "t4-40938", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.17787, "least": 0.45019, "choice": 0.77932}}
+{"id": "t4-30709", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.99691, "least": 0.99704, "choice": 0.99703}}
+{"id": "t4-132781", "answer": "{\"act\":\"navigate\",\"destination\":\"trip\"}", "sure": {"all": 0.42126, "least": 0.43241, "choice": 0.4322}}
+{"id": "t4-40363", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.87145, "least": 0.93594, "choice": 0.94158}}
+{"id": "t4-108448", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.47138, "least": 0.51001, "choice": 0.47141}}
+{"id": "t4-112406", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.54555, "least": 0.60277, "choice": 0.90546}}
+{"id": "t4-141317", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.8581, "least": 0.85858, "choice": 0.85847}}
+{"id": "t4-134381", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.71413, "least": 0.71928, "choice": 0.99815}}
+{"id": "t4-85362", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"doors\"}", "sure": {"all": 0.8463, "least": 0.88519, "choice": 0.88483}}
+{"id": "t4-135128", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.99339, "least": 0.99465, "choice": 0.99957}}
+{"id": "t4-53299", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99716, "least": 0.9987, "choice": 0.99975}}
+{"id": "t4-149161", "answer": "{\"act\":\"set_window\",\"change\":\"open\"}", "sure": {"all": 0.47128, "least": 0.58662, "choice": 0.98546}}
+{"id": "t4-92224", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"yesterday you know\"}", "sure": {"all": 0.2014, "least": 0.50942, "choice": 0.99787}}
+{"id": "t4-84144", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.51976, "least": 0.52109, "choice": 0.99753}}
+{"id": "t4-85165", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.865, "least": 0.93558, "choice": 0.86503}}
+{"id": "t4-9290", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.54716, "least": 0.69607, "choice": 0.5708}}
+{"id": "t4-142660", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98474, "least": 0.9858, "choice": 0.98569}}
+{"id": "t4-40357", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.86353, "least": 0.95289, "choice": 0.93858}}
+{"id": "t4-68684", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.77054, "least": 0.81143, "choice": 0.7706}}
+{"id": "t4-41863", "answer": "{\"act\":\"add_event\",\"what\":\"keep track of the fuel\"}", "sure": {"all": 0.68872, "least": 0.71661, "choice": 0.96292}}
+{"id": "t4-102004", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"all\"}", "sure": {"all": 0.15147, "least": 0.26827, "choice": 0.63073}}
+{"id": "t4-77797", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98823, "least": 0.99006, "choice": 0.99871}}
+{"id": "t4-128833", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99976, "least": 0.99989, "choice": 0.99998}}
+{"id": "t4-21766", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"rear\"}", "sure": {"all": 0.11444, "least": 0.50125, "choice": 0.55465}}
+{"id": "t4-139976", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.9977, "least": 0.99779, "choice": 0.99996}}
+{"id": "t4-10287", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99948, "least": 0.99966, "choice": 0.9999}}
+{"id": "t4-59090", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.98337, "least": 0.98566, "choice": 0.98528}}
+{"id": "t4-36858", "answer": "{\"act\":\"play_media\",\"what\":\"sports driving mode\"}", "sure": {"all": 0.88876, "least": 0.90002, "choice": 0.89983}}
+{"id": "t4-10554", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99599, "least": 0.99797, "choice": 0.99672}}
+{"id": "t4-79417", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.99662, "least": 0.99677, "choice": 0.99992}}
+{"id": "t4-4020", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.99846, "least": 0.99922, "choice": 0.99853}}
+{"id": "t4-120365", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.87129, "least": 0.90464, "choice": 0.90229}}
+{"id": "t4-89165", "answer": "{\"act\":\"add_event\",\"what\":\"phone\",\"when\":\"can you pair it\"}", "sure": {"all": 0.12537, "least": 0.46352, "choice": 0.58677}}
+{"id": "t4-43013", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"fuel\"}", "sure": {"all": 0.99936, "least": 0.99958, "choice": 0.9999}}
+{"id": "t4-40446", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.00046, "least": 0.00072, "choice": 0.68029}}
+{"id": "t4-100545", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.99812, "least": 0.99906, "choice": 0.99969}}
+{"id": "t4-136584", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.99951, "least": 0.99957, "choice": 0.99995}}
+{"id": "t4-102616", "answer": "{\"act\":\"set_fan\",\"change\":\"off\",\"zone\":\"rear\"}", "sure": {"all": 0.24004, "least": 0.30773, "choice": 0.9998}}
+{"id": "t4-144360", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.99267, "least": 0.99282, "choice": 0.99997}}
+{"id": "t4-135967", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.98649, "least": 0.98706, "choice": 0.99947}}
+{"id": "t4-8759", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.4019, "least": 0.50597, "choice": 0.44646}}
+{"id": "t4-24409", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.29929, "least": 0.37479, "choice": 0.32949}}
+{"id": "t4-140370", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.99742, "least": 0.99748, "choice": 0.99996}}
+{"id": "t4-19850", "answer": "{\"act\":\"call_contact\",\"name\":\"911\"}", "sure": {"all": 0.97319, "least": 0.97935, "choice": 0.97665}}
+{"id": "t4-113863", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.61513, "least": 0.68382, "choice": 0.68372}}
+{"id": "t4-54158", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.82148, "least": 0.83282, "choice": 0.99982}}
+{"id": "t4-76452", "answer": "{\"act\":\"cancel_event\"}", "sure": {"all": 0.00664, "least": 0.01016, "choice": 0.00664}}
+{"id": "t4-147218", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\",\"zone\":\"driver\"}", "sure": {"all": 0.37974, "least": 0.46772, "choice": 0.46769}}
+{"id": "t4-110971", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"down\"}", "sure": {"all": 0.99635, "least": 0.99766, "choice": 0.99915}}
+{"id": "t4-131437", "answer": "{\"act\":\"add_event\",\"what\":\"last trip details\"}", "sure": {"all": 0.35325, "least": 0.52519, "choice": 0.95458}}
+{"id": "t4-61445", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.99585, "least": 0.99616, "choice": 0.99596}}
+{"id": "t4-5332", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.7644, "least": 0.76816, "choice": 0.76814}}
+{"id": "t4-57", "answer": "{\"act\":\"set_fan\",\"change\":\"max\"}", "sure": {"all": 0.67835, "least": 0.69989, "choice": 0.99978}}
+{"id": "t4-47684", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.95912, "least": 0.96368, "choice": 0.96352}}
+{"id": "t4-79982", "answer": "{\"act\":\"find_place\",\"what\":\"diner\"}", "sure": {"all": 0.97852, "least": 0.98332, "choice": 0.99994}}
+{"id": "t4-137004", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.99567, "least": 0.99585, "choice": 0.99985}}
+{"id": "t4-68216", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.20367, "least": 0.20552, "choice": 0.20368}}
+{"id": "t4-90341", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.90025, "least": 0.90971, "choice": 0.99969}}
+{"id": "t4-17182", "answer": "{\"act\":\"call_contact\",\"name\":\"call\"}", "sure": {"all": 0.16083, "least": 0.38574, "choice": 0.30622}}
+{"id": "t4-133933", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.99807, "least": 0.9992, "choice": 0.99968}}
+{"id": "t4-70328", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.22127, "least": 0.22526, "choice": 0.22129}}
+{"id": "t4-80079", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.69128, "least": 0.76924, "choice": 0.6915}}
+{"id": "t4-108988", "answer": "{\"act\":\"set_seat_heating\",\"value\":1}", "sure": {"all": 0.88514, "least": 0.89909, "choice": 0.89032}}
+{"id": "t4-102891", "answer": "{\"act\":\"set_fan\",\"change\":\"off\"}", "sure": {"all": 0.68996, "least": 0.6924, "choice": 0.9966}}
+{"id": "t4-16310", "answer": "{\"act\":\"call_contact\",\"name\":\"answer it\"}", "sure": {"all": 0.24419, "least": 0.46144, "choice": 0.45914}}
+{"id": "t4-36146", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.84022, "least": 0.86552, "choice": 0.99773}}
+{"id": "t4-62625", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.99549, "least": 0.99574, "choice": 0.99565}}
+{"id": "t4-75750", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.40579, "least": 0.45227, "choice": 0.4058}}
+{"id": "t4-90688", "answer": "{\"act\":\"play_media\",\"what\":\"relaxing nature sounds\"}", "sure": {"all": 0.94428, "least": 0.98084, "choice": 0.99895}}
+{"id": "t4-14367", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"battery\"}", "sure": {"all": 0.99893, "least": 0.99924, "choice": 0.99914}}
+{"id": "t4-9450", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"max\"}", "sure": {"all": 0.05828, "least": 0.08387, "choice": 0.05848}}
+{"id": "t4-110975", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"off\"}", "sure": {"all": 0.96887, "least": 0.97512, "choice": 0.99364}}
+{"id": "t4-39066", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.60718, "least": 0.61132, "choice": 0.60799}}
+{"id": "t4-133586", "answer": "{\"act\":\"cancel_event\",\"what\":\"trip\"}", "sure": {"all": 0.38094, "least": 0.66683, "choice": 0.53106}}
+{"id": "t4-21106", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"rear\"}", "sure": {"all": 0.01797, "least": 0.04203, "choice": 0.04036}}
+{"id": "t4-40951", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"driver\"}", "sure": {"all": 0.0009, "least": 0.00745, "choice": 0.77658}}
+{"id": "t4-95595", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"classical music\"}", "sure": {"all": 0.89009, "least": 0.92393, "choice": 0.99981}}
+{"id": "t4-109738", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.51958, "least": 0.66139, "choice": 0.97009}}
+{"id": "t4-9208", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.73745, "least": 0.82042, "choice": 0.74738}}
+{"id": "t4-127719", "answer": "{\"act\":\"set_temperature\",\"change\":\"max\"}", "sure": {"all": 0.38594, "least": 0.48068, "choice": 0.81365}}
+{"id": "t4-104030", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\",\"zone\":\"all\"}", "sure": {"all": 0.59613, "least": 0.60092, "choice": 0.99878}}
+{"id": "t4-125727", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.99472, "least": 0.99724, "choice": 0.99965}}
+{"id": "t4-12177", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.39874, "least": 0.5405, "choice": 0.45558}}
+{"id": "t4-27848", "answer": "{\"act\":\"play_media\",\"what\":\"cruise control\"}", "sure": {"all": 0.92204, "least": 0.94116, "choice": 0.98902}}
+{"id": "t4-128941", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99912, "least": 0.99934, "choice": 0.99996}}
+{"id": "t4-5261", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.99452, "least": 0.99498, "choice": 0.99464}}
+{"id": "t4-8402", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.07788, "least": 0.18454, "choice": 0.15952}}
+{"id": "t4-37345", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.47147, "least": 0.54364, "choice": 0.52785}}
+{"id": "t4-85859", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.74995, "least": 0.8017, "choice": 0.77407}}
+{"id": "t4-30842", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.83866}}
+{"id": "t4-150772", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.53236, "least": 0.57956, "choice": 0.95506}}
+{"id": "t4-94271", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.75415, "least": 0.76425, "choice": 0.98857}}
+{"id": "t4-51102", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.85876, "least": 0.86334, "choice": 0.99935}}
+{"id": "t4-102848", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.49131, "least": 0.51316, "choice": 0.99926}}
+{"id": "t4-133259", "answer": "{\"act\":\"add_event\",\"what\":\"trip log\"}", "sure": {"all": 0.69801, "least": 0.76139, "choice": 0.92706}}
+{"id": "t4-15644", "answer": "{\"act\":\"call_contact\",\"name\":\"the phone\"}", "sure": {"all": 0.96834, "least": 0.98217, "choice": 0.98131}}
+{"id": "t4-127982", "answer": "{\"act\":\"set_temperature\",\"value\":72}", "sure": {"all": 0.97803, "least": 0.97812, "choice": 0.99997}}
+{"id": "t4-91628", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"cello ambiance\"}", "sure": {"all": 0.09856, "least": 0.3823, "choice": 0.9885}}
+{"id": "t4-78333", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.97616, "least": 0.98101, "choice": 0.98095}}
+{"id": "t4-36102", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.57812, "least": 0.58957, "choice": 0.99654}}
+{"id": "t4-104269", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"down\"}", "sure": {"all": 0.9994, "least": 0.9996, "choice": 0.99987}}
+{"id": "t4-77650", "answer": "{\"act\":\"cancel_alarm\"}", "sure": {"all": 0.79272, "least": 0.86854, "choice": 0.79272}}
+{"id": "t4-34960", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.83661, "least": 0.86952, "choice": 0.98974}}
+{"id": "t4-140636", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.99943, "least": 0.9995, "choice": 0.99996}}
+{"id": "t4-49569", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.99126, "least": 0.99408, "choice": 0.99971}}
+{"id": "t4-10021", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"purple\"}", "sure": {"all": 0.99836, "least": 0.99923, "choice": 0.99991}}
+{"id": "t4-105389", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.92923, "least": 0.92929, "choice": 0.99995}}
+{"id": "t4-119325", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"sunroof\"}", "sure": {"all": 0.8838, "least": 0.89227, "choice": 0.99323}}
+{"id": "t4-100600", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.99261, "least": 0.99428, "choice": 0.99972}}
+{"id": "t4-49891", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.95881, "least": 0.9661, "choice": 0.99988}}
+{"id": "t4-124767", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.67672, "least": 0.67776, "choice": 0.99976}}
+{"id": "t4-96850", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.90052, "least": 0.90097, "choice": 0.99983}}
+{"id": "t4-11488", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"orange\"}", "sure": {"all": 0.99874, "least": 0.99898, "choice": 0.9999}}
+{"id": "t4-10411", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.99974, "least": 0.99986, "choice": 0.99985}}
+{"id": "t4-132391", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.99612, "least": 0.99759, "choice": 0.99857}}
+{"id": "t4-68384", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.39482, "least": 0.42774, "choice": 0.39485}}
+{"id": "t4-140922", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.99963, "least": 0.99971, "choice": 0.99997}}
+{"id": "t4-56451", "answer": "{\"act\":\"play_media\",\"what\":\"lane assist\"}", "sure": {"all": 0.48479, "least": 0.65017, "choice": 0.65017}}
+{"id": "t4-60411", "answer": "{\"act\":\"media_control\",\"action\":\"repeat\"}", "sure": {"all": 0.99916, "least": 0.99968, "choice": 0.99974}}
+{"id": "t4-25600", "answer": "{\"act\":\"play_media\",\"what\":\"cruise control\"}", "sure": {"all": 0.46782, "least": 0.58078, "choice": 0.58075}}
+{"id": "t4-135964", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.98779, "least": 0.99425, "choice": 0.98883}}
+{"id": "t4-142220", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.99545, "least": 0.99766, "choice": 0.99944}}
+{"id": "t4-111358", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"up\"}", "sure": {"all": 0.79342, "least": 0.86421, "choice": 0.9989}}
+{"id": "t4-137060", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.64212, "least": 0.68878, "choice": 0.64223}}
+{"id": "t4-80787", "answer": "{\"act\":\"navigate\",\"destination\":\"beach\"}", "sure": {"all": 0.63362, "least": 0.76278, "choice": 0.83082}}
+{"id": "t4-32891", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.89119, "least": 0.94595, "choice": 0.9887}}
+{"id": "t4-39899", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"fuel\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.42446}}
+{"id": "t4-113661", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.51903, "least": 0.5309, "choice": 0.9799}}
+{"id": "t4-111954", "answer": "{\"act\":\"set_fan\",\"value\":75,\"unit\":\"percent\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.03727}}
+{"id": "t4-21647", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.37921, "least": 0.38201, "choice": 0.99739}}
+{"id": "t4-30711", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.2027, "least": 0.46543, "choice": 0.20276}}
+{"id": "t4-110589", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.5907, "least": 0.7577, "choice": 0.75755}}
+{"id": "t4-27231", "answer": "{\"act\":\"set_cabin_light\",\"value\":65}", "sure": {"all": 0.00923, "least": 0.06232, "choice": 0.00946}}
+{"id": "t4-110504", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.99068, "least": 0.99138, "choice": 0.99934}}
+{"id": "t4-41932", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.81047, "least": 0.81059, "choice": 0.99997}}
+{"id": "t4-7876", "answer": "{\"act\":\"set_temperature\",\"value\":50}", "sure": {"all": 0.59255, "least": 0.62529, "choice": 0.62527}}
+{"id": "t4-115830", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.06131, "least": 0.08882, "choice": 0.08844}}
+{"id": "t4-110824", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.99258, "least": 0.99601, "choice": 0.99722}}
+{"id": "t4-7720", "answer": "{\"act\":\"set_temperature\",\"change\":\"max\"}", "sure": {"all": 0.93816, "least": 0.96343, "choice": 0.97488}}
+{"id": "t4-134662", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.98332, "least": 0.98552, "choice": 0.99949}}
+{"id": "t4-67851", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.89968, "least": 0.93387, "choice": 0.89973}}
+{"id": "t4-20373", "answer": "{\"act\":\"call_contact\",\"name\":\"the help center\"}", "sure": {"all": 0.79792, "least": 0.85086, "choice": 0.85067}}
+{"id": "t4-95501", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.74939, "least": 0.75102, "choice": 0.99861}}
+{"id": "t4-18389", "answer": "{\"act\":\"call_contact\",\"name\":\"call so i can focus\"}", "sure": {"all": 0.07258, "least": 0.43612, "choice": 0.2498}}
+{"id": "t4-34923", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.65159, "least": 0.68029, "choice": 0.99897}}
+{"id": "t4-97685", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"101.5 fm\"}", "sure": {"all": 0.77025, "least": 0.83132, "choice": 0.98998}}
+{"id": "t4-7526", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.98488, "least": 0.9893, "choice": 0.99559}}
+{"id": "t4-94021", "answer": "{\"act\":\"media_control\",\"action\":\"previous\"}", "sure": {"all": 0.94655, "least": 0.95084, "choice": 0.99577}}
+{"id": "t4-46728", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.94164, "least": 0.95903, "choice": 0.9508}}
+{"id": "t4-2582", "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}", "sure": {"all": 0.48255, "least": 0.54575, "choice": 0.88515}}
+{"id": "t4-60665", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.57207, "least": 0.57589, "choice": 0.99527}}
+{"id": "t4-18437", "answer": "{\"act\":\"call_contact\",\"name\":\"calls\"}", "sure": {"all": 0.01727, "least": 0.15994, "choice": 0.08224}}
+{"id": "t4-39475", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.92917, "least": 0.96071, "choice": 0.99057}}
+{"id": "t4-54569", "answer": "{\"act\":\"play_media\",\"what\":\"lane assistance\"}", "sure": {"all": 0.42151, "least": 0.53756, "choice": 0.53754}}
+{"id": "t4-836", "answer": "{\"act\":\"set_fan\",\"change\":\"up\"}", "sure": {"all": 0.50555, "least": 0.50681, "choice": 0.99992}}
+{"id": "t4-53876", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.95801, "least": 0.95908, "choice": 0.9999}}
+{"id": "t4-35311", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.16429, "least": 0.16563, "choice": 0.99857}}
+{"id": "t4-1855", "answer": "{\"act\":\"set_fan\",\"change\":\"down\"}", "sure": {"all": 0.98113, "least": 0.98219, "choice": 0.99967}}
+{"id": "t4-77498", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98112, "least": 0.9898, "choice": 0.98846}}
+{"id": "t4-100083", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99867, "least": 0.99905, "choice": 0.9999}}
+{"id": "t4-6339", "answer": "{\"act\":\"set_temperature\",\"change\":\"down\"}", "sure": {"all": 0.95765, "least": 0.96544, "choice": 0.9925}}
+{"id": "t4-61295", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.96844, "least": 0.97632, "choice": 0.99211}}
+{"id": "t4-39230", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.82672, "least": 0.91296, "choice": 0.92154}}
+{"id": "t4-49004", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.97467, "least": 0.97736, "choice": 0.97636}}
+{"id": "t4-124318", "answer": "{\"act\":\"set_volume\",\"change\":\"max\"}", "sure": {"all": 0.94772, "least": 0.94777, "choice": 0.99997}}
+{"id": "t4-32605", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"all\"}", "sure": {"all": 0.55306, "least": 0.66592, "choice": 0.64323}}
+{"id": "t4-130191", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99957, "least": 0.9998, "choice": 0.99997}}
+{"id": "t4-93815", "answer": "{\"act\":\"media_control\",\"action\":\"previous\"}", "sure": {"all": 0.99541, "least": 0.99749, "choice": 0.99743}}
+{"id": "t4-68995", "answer": "{\"act\":\"add_event\",\"what\":\"jake on my way\"}", "sure": {"all": 0.3744, "least": 0.5824, "choice": 0.92085}}
+{"id": "t4-36773", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.19532, "least": 0.28593, "choice": 0.19889}}
+{"id": "t4-7157", "answer": "{\"act\":\"set_temperature\",\"value\":50}", "sure": {"all": 0.91569, "least": 0.94878, "choice": 0.94876}}
+{"id": "t4-54599", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.32692, "least": 0.54914, "choice": 0.32694}}
+{"id": "t4-98508", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.82982, "least": 0.83645, "choice": 0.9991}}
+{"id": "t4-90940", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.42552, "least": 0.57338, "choice": 0.74423}}
+{"id": "t4-129471", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99878, "least": 0.99938, "choice": 0.99937}}
+{"id": "t4-151753", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.9602, "least": 0.96271, "choice": 0.9627}}
+{"id": "t4-87052", "answer": "{\"act\":\"add_event\",\"what\":\"phone connect to sync\"}", "sure": {"all": 0.52477, "least": 0.57783, "choice": 0.55135}}
+{"id": "t4-48201", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.75141, "least": 0.84814, "choice": 0.98874}}
+{"id": "t4-20919", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.20665, "least": 0.33254, "choice": 0.32845}}
+{"id": "t4-28146", "answer": "{\"act\":\"set_fan\",\"value\":65,\"unit\":\"percent\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.29718}}
+{"id": "t4-146666", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.14669, "least": 0.16139, "choice": 0.16136}}
+{"id": "t4-81504", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.09379, "least": 0.1062, "choice": 0.88477}}
+{"id": "t4-41991", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.80226, "least": 0.80853, "choice": 0.9924}}
+{"id": "t4-101559", "answer": "{\"act\":\"set_fan\",\"change\":\"up\"}", "sure": {"all": 0.41384, "least": 0.4823, "choice": 0.47994}}
+{"id": "t4-40121", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.84804, "least": 0.91346, "choice": 0.97114}}
+{"id": "t4-35721", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.82925, "least": 0.8438, "choice": 0.99978}}
+{"id": "t4-83541", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.85131, "least": 0.85681, "choice": 0.99364}}
+{"id": "t4-137335", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.99271, "least": 0.99613, "choice": 0.99663}}
+{"id": "t4-65609", "answer": "{\"act\":\"media_control\",\"action\":\"stop\"}", "sure": {"all": 0.93138, "least": 0.93313, "choice": 0.99917}}
+{"id": "t4-62120", "answer": "{\"act\":\"media_control\",\"action\":\"shuffle\"}", "sure": {"all": 0.64431, "least": 0.7555, "choice": 0.75524}}
+{"id": "t4-48180", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.98704, "least": 0.99518, "choice": 0.99671}}
+{"id": "t4-76829", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.92648, "least": 0.92654, "choice": 0.99998}}
+{"id": "t4-100771", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.99305, "least": 0.99584, "choice": 0.99964}}
+{"id": "t4-111303", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.7327, "least": 0.73511, "choice": 0.99742}}
+{"id": "t4-11939", "answer": "{\"act\":\"set_alarm\",\"when\":\"automatic hold\"}", "sure": {"all": 0.24115, "least": 0.49597, "choice": 0.25867}}
+{"id": "t4-37234", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.06635, "least": 0.14167, "choice": 0.13128}}
+{"id": "t4-5351", "answer": "{\"act\":\"set_fan\",\"change\":\"down\"}", "sure": {"all": 0.49338, "least": 0.49447, "choice": 0.49446}}
+{"id": "t4-105851", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.92062, "least": 0.92304, "choice": 0.99791}}
+{"id": "t4-20224", "answer": "{\"act\":\"call_contact\",\"name\":\"john\"}", "sure": {"all": 0.99824, "least": 0.99849, "choice": 0.99832}}
+{"id": "t4-19086", "answer": "{\"act\":\"call_contact\",\"name\":\"sarah\"}", "sure": {"all": 0.99433, "least": 0.99686, "choice": 0.99764}}
+{"id": "t4-37187", "answer": "{\"act\":\"play_media\",\"what\":\"drive mode to sport\"}", "sure": {"all": 0.39377, "least": 0.57225, "choice": 0.88117}}
+{"id": "t4-111380", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.94928, "least": 0.94968, "choice": 0.99964}}
+{"id": "t4-79144", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98839, "least": 0.98901, "choice": 0.99965}}
+{"id": "t4-151177", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.86259, "least": 0.87644, "choice": 0.86284}}
+{"id": "t4-110783", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.82426, "least": 0.82431, "choice": 0.99995}}
+{"id": "t4-39295", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.82993, "least": 0.91383, "choice": 0.92388}}
+{"id": "t4-112014", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.1917, "least": 0.32237, "choice": 0.31339}}
+{"id": "t4-96195", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\",\"what\":\"news station\"}", "sure": {"all": 0.54569, "least": 0.60567, "choice": 0.99887}}
+{"id": "t4-21745", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\",\"zone\":\"rear\"}", "sure": {"all": 0.00851, "least": 0.01911, "choice": 0.01903}}
+{"id": "t4-66998", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.80462, "least": 0.81791, "choice": 0.8047}}
+{"id": "t4-119372", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"sunroof\"}", "sure": {"all": 0.75452, "least": 0.84559, "choice": 0.84538}}
+{"id": "t4-100110", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.98752, "least": 0.99303, "choice": 0.99943}}
+{"id": "t4-144121", "answer": "{\"act\":\"set_volume\",\"value\":5}", "sure": {"all": 0.99943, "least": 0.99967, "choice": 0.99995}}
+{"id": "t4-14900", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"battery\"}", "sure": {"all": 0.99988, "least": 0.99994, "choice": 0.99997}}
+{"id": "t4-109128", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.59554, "least": 0.79351, "choice": 0.81371}}
+{"id": "t4-110859", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.90215, "least": 0.90247, "choice": 0.99983}}
+{"id": "t4-84806", "answer": "{\"act\":\"set_alarm\",\"when\":\"park distance\"}", "sure": {"all": 0.1245, "least": 0.37015, "choice": 0.44409}}
+{"id": "t4-118521", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"sunroof\"}", "sure": {"all": 0.83429, "least": 0.89399, "choice": 0.9336}}
+{"id": "t4-53699", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.99189, "least": 0.99517, "choice": 0.99996}}
+{"id": "t4-100602", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.80613, "least": 0.84197, "choice": 0.99964}}
+{"id": "t4-24598", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.45286, "least": 0.72733, "choice": 0.544}}
+{"id": "t4-48585", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.84491, "least": 0.92273, "choice": 0.91739}}
+{"id": "t4-31628", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.82898, "least": 0.83496, "choice": 0.83465}}
+{"id": "t4-73399", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"front\"}", "sure": {"all": 0.10574, "least": 0.24448, "choice": 0.85689}}
+{"id": "t4-32541", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.91496, "least": 0.94668, "choice": 0.99562}}
+{"id": "t4-153049", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.74647, "least": 0.86963, "choice": 0.92187}}
+{"id": "t4-41458", "answer": "{\"act\":\"set_fan\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.01335, "least": 0.08083, "choice": 0.90915}}
+{"id": "t4-119684", "answer": "{\"act\":\"set_fan\",\"change\":\"up\",\"zone\":\"front\"}", "sure": {"all": 0.00159, "least": 0.00374, "choice": 0.45792}}
+{"id": "t4-106925", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.79863, "least": 0.88526, "choice": 0.79875}}
+{"id": "t4-48568", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\",\"zone\":\"passenger\"}", "sure": {"all": 0.05165, "least": 0.1077, "choice": 0.90174}}
+{"id": "t4-111816", "answer": "{\"act\":\"set_cabin_light\",\"value\":65}", "sure": {"all": 0.01012, "least": 0.01049, "choice": 0.0102}}
+{"id": "t4-116062", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.30513, "least": 0.61569, "choice": 0.40558}}
+{"id": "t4-45971", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"doors\"}", "sure": {"all": 0.1766, "least": 0.17671, "choice": 0.9995}}
+{"id": "t4-66979", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.36302, "least": 0.39426, "choice": 0.36303}}
+{"id": "t4-124132", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.99951, "least": 0.99965, "choice": 0.99993}}
+{"id": "t4-92262", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.90226, "least": 0.90304, "choice": 0.9999}}
+{"id": "t4-142097", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98594, "least": 0.98624, "choice": 0.99997}}
+{"id": "t4-39350", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.90812, "least": 0.92827, "choice": 0.9273}}
+{"id": "t4-96454", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.92005, "least": 0.92131, "choice": 0.99981}}
+{"id": "t4-126680", "answer": "{\"act\":\"set_temperature\",\"value\":75}", "sure": {"all": 0.99413, "least": 0.9958, "choice": 0.99998}}
+{"id": "t4-131682", "answer": "{\"act\":\"list_events\",\"when\":\"today\"}", "sure": {"all": 0.88527, "least": 0.92959, "choice": 0.90875}}
+{"id": "t4-53637", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.99648, "least": 0.99781, "choice": 0.99935}}
+{"id": "t4-77895", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.99677, "least": 0.99703, "choice": 0.99991}}
+{"id": "t4-474", "answer": "{\"act\":\"set_fan\",\"change\":\"down\"}", "sure": {"all": 0.99496, "least": 0.99708, "choice": 0.99703}}
+{"id": "t4-120598", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.06787, "least": 0.07858, "choice": 0.07831}}
+{"id": "t4-126571", "answer": "{\"act\":\"set_temperature\",\"change\":\"down\"}", "sure": {"all": 0.9204, "least": 0.92623, "choice": 0.99711}}
+{"id": "t4-1998", "answer": "{\"act\":\"set_fan\",\"change\":\"max\"}", "sure": {"all": 0.66713, "least": 0.75858, "choice": 0.92336}}
+{"id": "t4-57636", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"service\"}", "sure": {"all": 0.59771, "least": 0.61524, "choice": 0.59867}}
+{"id": "t4-33141", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.93795, "least": 0.97203, "choice": 0.9786}}
+{"id": "t4-149778", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"all\"}", "sure": {"all": 0.54648, "least": 0.68242, "choice": 0.99986}}
+{"id": "t4-41948", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"fuel\"}", "sure": {"all": 0.99986, "least": 0.99994, "choice": 0.99997}}
+{"id": "t4-112857", "answer": "{\"act\":\"set_cabin_light\",\"value\":30}", "sure": {"all": 0.10571, "least": 0.10717, "choice": 0.106}}
+{"id": "t4-129072", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"tire_pressure\"}", "sure": {"all": 0.99693, "least": 0.99854, "choice": 0.9999}}
+{"id": "t4-25290", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.43587, "least": 0.61035, "choice": 0.60838}}
+{"id": "t4-134889", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.99888, "least": 0.99944, "choice": 0.99972}}
+{"id": "t4-61169", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.5218, "least": 0.67704, "choice": 0.67699}}
+{"id": "t4-108294", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.64786, "least": 0.66147, "choice": 0.64786}}
+{"id": "t4-74043", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"windows\"}", "sure": {"all": 0.25712, "least": 0.30024, "choice": 0.86228}}
+{"id": "t4-5628", "answer": "{\"act\":\"set_climate\",\"change\":\"off\"}", "sure": {"all": 0.97181, "least": 0.97664, "choice": 0.99555}}
+{"id": "t4-34809", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.65227, "least": 0.70422, "choice": 0.7041}}
+{"id": "t4-71986", "answer": "{\"act\":\"add_event\",\"what\":\"tony\"}", "sure": {"all": 0.30102, "least": 0.39375, "choice": 0.77685}}
+{"id": "t4-64", "answer": "{\"act\":\"set_fan\",\"change\":\"max\"}", "sure": {"all": 0.99379, "least": 0.99696, "choice": 0.99682}}
+{"id": "t4-68624", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.9508, "least": 0.95606, "choice": 0.95081}}
+{"id": "t4-106852", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"up\"}", "sure": {"all": 0.18661, "least": 0.46806, "choice": 0.86586}}
+{"id": "t4-143046", "answer": "{\"act\":\"set_volume\",\"change\":\"max\"}", "sure": {"all": 0.82272, "least": 0.82283, "choice": 0.99988}}
+{"id": "t4-106393", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.86329, "least": 0.91191, "choice": 0.86414}}
+{"id": "t4-119326", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"sunroof\"}", "sure": {"all": 0.54008, "least": 0.59141, "choice": 0.9212}}
+{"id": "t4-28001", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.0017, "least": 0.00274, "choice": 0.62929}}
+{"id": "t4-67856", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.19595, "least": 0.21575, "choice": 0.19598}}
+{"id": "t4-95952", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.89497, "least": 0.90008, "choice": 0.99862}}
+{"id": "t4-74766", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"rear\"}", "sure": {"all": 0.48248, "least": 0.6061, "choice": 0.79754}}
+{"id": "t4-51414", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.98261, "least": 0.99391, "choice": 0.99396}}
+{"id": "t4-21896", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"windows\"}", "sure": {"all": 0.0282, "least": 0.02974, "choice": 0.95393}}
+{"id": "t4-9284", "answer": "{\"act\":\"set_fan\",\"change\":\"up\"}", "sure": {"all": 0.60867, "least": 0.66078, "choice": 0.65814}}
+{"id": "t4-18418", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.76136, "least": 0.80461, "choice": 0.80443}}
+{"id": "t4-70459", "answer": "{\"act\":\"add_event\",\"what\":\"pass on my regards\"}", "sure": {"all": 0.40777, "least": 0.60571, "choice": 0.60554}}
+{"id": "t4-80864", "answer": "{\"act\":\"navigate\",\"destination\":\"nearest gas station\"}", "sure": {"all": 0.95604, "least": 0.95688, "choice": 0.99981}}
+{"id": "t4-146766", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.3429, "least": 0.54647, "choice": 0.62936}}
+{"id": "t4-92145", "answer": "{\"act\":\"play_media\",\"kind\":\"music\",\"what\":\"holiday\"}", "sure": {"all": 0.65311, "least": 0.68338, "choice": 0.99971}}
+{"id": "t4-34164", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.44508, "least": 0.47891, "choice": 0.9371}}
+{"id": "t4-144481", "answer": "{\"act\":\"set_volume\",\"value\":50}", "sure": {"all": 0.99933, "least": 0.99957, "choice": 0.99996}}
+{"id": "t4-67201", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.88322, "least": 0.88771, "choice": 0.88323}}
+{"id": "t4-43718", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"doors\"}", "sure": {"all": 0.9967, "least": 0.99704, "choice": 0.99697}}
+{"id": "t4-17849", "answer": "{\"act\":\"call_contact\",\"name\":\"i can't be distracted\"}", "sure": {"all": 0.0936, "least": 0.13818, "choice": 0.12594}}
+{"id": "t4-110447", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\",\"zone\":\"passenger\"}", "sure": {"all": 0.99911, "least": 0.99924, "choice": 0.99914}}
+{"id": "t4-76464", "answer": "{\"act\":\"navigate\",\"destination\":\"previous\"}", "sure": {"all": 0.14595, "least": 0.20387, "choice": 0.79271}}
+{"id": "t4-74622", "answer": "{\"act\":\"defrost\",\"change\":\"on\",\"zone\":\"front\"}", "sure": {"all": 0.18768, "least": 0.24103, "choice": 0.89075}}
+{"id": "t4-140875", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.96047, "least": 0.9606, "choice": 0.9999}}
+{"id": "t4-37774", "answer": "{\"act\":\"play_media\",\"what\":\"sports mode\"}", "sure": {"all": 0.54352, "least": 0.55752, "choice": 0.55749}}
+{"id": "t4-141966", "answer": "{\"act\":\"set_volume\",\"change\":\"mute\"}", "sure": {"all": 0.98352, "least": 0.98384, "choice": 0.99995}}
+{"id": "t4-55080", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.14474, "least": 0.36331, "choice": 0.35715}}
+{"id": "t4-144869", "answer": "{\"act\":\"set_volume\",\"value\":5}", "sure": {"all": 0.9996, "least": 0.99987, "choice": 0.99996}}
+{"id": "t4-30845", "answer": "{\"act\":\"defrost\",\"change\":\"on\"}", "sure": {"all": 0.85601, "least": 0.85634, "choice": 0.99982}}
+{"id": "t4-109654", "answer": "{\"act\":\"add_event\",\"what\":\"memory position\"}", "sure": {"all": 0.32266, "least": 0.56331, "choice": 0.56195}}
+{"id": "t4-149366", "answer": "{\"act\":\"set_window\",\"change\":\"close\"}", "sure": {"all": 0.75849, "least": 0.77912, "choice": 0.98658}}
+{"id": "t4-107851", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.5922, "least": 0.61102, "choice": 0.59227}}
+{"id": "t4-73731", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"front\"}", "sure": {"all": 0.21808, "least": 0.3465, "choice": 0.66939}}
+{"id": "t4-77163", "answer": "{\"act\":\"cancel_event\",\"what\":\"navigation\"}", "sure": {"all": 0.10267, "least": 0.1324, "choice": 0.10279}}
+{"id": "t4-118791", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"sunroof\"}", "sure": {"all": 0.91486, "least": 0.95192, "choice": 0.96257}}
+{"id": "t4-100641", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.96627, "least": 0.97373, "choice": 0.99341}}
+{"id": "t4-38507", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.94018, "least": 0.95546, "choice": 0.99438}}

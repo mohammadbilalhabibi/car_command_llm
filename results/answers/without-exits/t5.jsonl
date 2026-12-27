@@ -1,0 +1,240 @@
+{"id": "t5-0", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 5e-05, "least": 5e-05, "choice": 5e-05}}
+{"id": "t5-1", "answer": "{\"act\":\"set_temperature\",\"value\":85}", "sure": {"all": 0.1823, "least": 0.30241, "choice": 0.87283}}
+{"id": "t5-2", "answer": "{\"act\":\"get_weather\",\"place\":\"hinten rechts\"}", "sure": {"all": 0.00374, "least": 0.01301, "choice": 0.00582}}
+{"id": "t5-3", "answer": "{\"act\":\"set_fan\",\"change\":\"on\"}", "sure": {"all": 0.00969, "least": 0.02128, "choice": 0.02056}}
+{"id": "t5-4", "answer": "{\"act\":\"set_fan\",\"change\":\"up\"}", "sure": {"all": 0.0536, "least": 0.07881, "choice": 0.06996}}
+{"id": "t5-5", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"up\"}", "sure": {"all": 0.27329, "least": 0.34741, "choice": 0.34561}}
+{"id": "t5-6", "answer": "{\"act\":\"set_seat_heating\",\"value\":50,\"zone\":\"driver\"}", "sure": {"all": 0.0, "least": 0.00034, "choice": 0.24283}}
+{"id": "t5-7", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\",\"zone\":\"passenger\"}", "sure": {"all": 0.01367, "least": 0.01654, "choice": 0.01565}}
+{"id": "t5-8", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"driver\"}", "sure": {"all": 0.00024, "least": 0.00098, "choice": 0.00098}}
+{"id": "t5-9", "answer": "{\"act\":\"set_window\",\"change\":\"close\",\"zone\":\"sunroof\"}", "sure": {"all": 0.15665, "least": 0.2449, "choice": 0.22774}}
+{"id": "t5-10", "answer": "{\"act\":\"set_window\",\"change\":\"ajar\",\"zone\":\"driver\"}", "sure": {"all": 0.36522, "least": 0.56566, "choice": 0.69034}}
+{"id": "t5-11", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.71952, "least": 0.82024, "choice": 0.87735}}
+{"id": "t5-12", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.41603, "least": 0.50671, "choice": 0.50648}}
+{"id": "t5-13", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.58496, "least": 0.61515, "choice": 0.95229}}
+{"id": "t5-14", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.44882, "least": 0.6099, "choice": 0.7476}}
+{"id": "t5-15", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.00816, "least": 0.02538, "choice": 0.02326}}
+{"id": "t5-16", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.10151, "least": 0.12472, "choice": 0.12456}}
+{"id": "t5-17", "answer": "{\"act\":\"set_volume\",\"change\":\"down\"}", "sure": {"all": 0.11451, "least": 0.23896, "choice": 0.23889}}
+{"id": "t5-18", "answer": "{\"act\":\"navigate\",\"destination\":\"zielfuide\"}", "sure": {"all": 2e-05, "least": 0.00012, "choice": 0.0001}}
+{"id": "t5-19", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.49376, "least": 0.65607, "choice": 0.49381}}
+{"id": "t5-20", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.18339, "least": 0.21407, "choice": 0.1834}}
+{"id": "t5-21", "answer": "{\"act\":\"find_place\",\"what\":\"nächsten hier\"}", "sure": {"all": 0.20895, "least": 0.51554, "choice": 0.66246}}
+{"id": "t5-22", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.04287, "least": 0.06386, "choice": 0.04287}}
+{"id": "t5-23", "answer": "{\"act\":\"call_contact\",\"name\":\"wähl\"}", "sure": {"all": 0.15309, "least": 0.26406, "choice": 0.25712}}
+{"id": "t5-24", "answer": "{\"act\":\"call_contact\",\"name\":\"die hier auf dem zettel steht\"}", "sure": {"all": 0.0769, "least": 0.10138, "choice": 0.09632}}
+{"id": "t5-25", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.5686, "least": 0.60083, "choice": 0.5686}}
+{"id": "t5-26", "answer": "{\"act\":\"navigate\",\"destination\":\"rastplatz\"}", "sure": {"all": 0.27442, "least": 0.60626, "choice": 0.462}}
+{"id": "t5-27", "answer": "{\"act\":\"add_event\",\"what\":\"termin\",\"when\":\"freitag um halb drei\"}", "sure": {"all": 0.10295, "least": 0.21623, "choice": 0.21196}}
+{"id": "t5-28", "answer": "{\"act\":\"add_event\",\"what\":\"erinnerung\",\"when\":\"zwölften um neun\"}", "sure": {"all": 0.17323, "least": 0.28219, "choice": 0.78604}}
+{"id": "t5-29", "answer": "{\"act\":\"add_event\",\"what\":\"mann\",\"when\":\"nachher\"}", "sure": {"all": 0.1658, "least": 0.38926, "choice": 0.81435}}
+{"id": "t5-30", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.02634, "least": 0.05738, "choice": 0.02634}}
+{"id": "t5-31", "answer": "{\"act\":\"play_media\",\"what\":\"spritz mal wischwasser auf die frontscheibe da klebt lauter fliegendreck\"}", "sure": {"all": 0.07836, "least": 0.30231, "choice": 0.57677}}
+{"id": "t5-32", "answer": "{\"act\":\"set_trunk\",\"change\":\"close\"}", "sure": {"all": 0.02123, "least": 0.02477, "choice": 0.02242}}
+{"id": "t5-33", "answer": "{\"act\":\"add_event\",\"what\":\"zehn minuten\",\"when\":\"zusammen\"}", "sure": {"all": 0.11802, "least": 0.39437, "choice": 0.51077}}
+{"id": "t5-34", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.0003}}
+{"id": "t5-35", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"doors\"}", "sure": {"all": 0.0165, "least": 0.02651, "choice": 0.01973}}
+{"id": "t5-36", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"up\",\"value\":1}", "sure": {"all": 0.05834, "least": 0.55137, "choice": 0.39622}}
+{"id": "t5-37", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00277, "least": 0.0059, "choice": 0.00277}}
+{"id": "t5-38", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.00323, "least": 0.00801, "choice": 0.00457}}
+{"id": "t5-39", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.0049, "least": 0.00736, "choice": 0.0049}}
+{"id": "t5-40", "answer": "{\"act\":\"play_media\",\"what\":\"sportmodus\"}", "sure": {"all": 0.00654, "least": 0.01068, "choice": 0.01028}}
+{"id": "t5-41", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.02033, "least": 0.07802, "choice": 0.02034}}
+{"id": "t5-42", "answer": "{\"act\":\"add_event\",\"what\":\"platz zum vordermann\"}", "sure": {"all": 0.03859, "least": 0.23931, "choice": 0.07067}}
+{"id": "t5-43", "answer": "{\"act\":\"play_media\",\"what\":\"sonnenrollo\"}", "sure": {"all": 0.02818, "least": 0.15537, "choice": 0.24231}}
+{"id": "t5-44", "answer": "{\"act\":\"cancel_event\",\"what\":\"piepende einparkhilfe\"}", "sure": {"all": 0.08888, "least": 0.38911, "choice": 0.24556}}
+{"id": "t5-45", "answer": "{\"act\":\"navigate\",\"destination\":\"die rollläden\"}", "sure": {"all": 0.02867, "least": 0.20391, "choice": 0.13841}}
+{"id": "t5-46", "answer": "{\"act\":\"find_place\",\"what\":\"guten große pizzen\"}", "sure": {"all": 1e-05, "least": 3e-05, "choice": 3e-05}}
+{"id": "t5-47", "answer": "{\"act\":\"get_weather\",\"place\":\"italienisch\"}", "sure": {"all": 1e-05, "least": 2e-05, "choice": 1e-05}}
+{"id": "t5-48", "answer": "{\"act\":\"play_media\",\"what\":\"witz\"}", "sure": {"all": 5e-05, "least": 0.00016, "choice": 0.00012}}
+{"id": "t5-49", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.00626, "least": 0.01301, "choice": 0.00626}}
+{"id": "t5-50", "answer": "{\"act\":\"add_event\",\"what\":\"mutter bekommt\",\"when\":\"fünfzig euro\"}", "sure": {"all": 0.00311, "least": 0.03445, "choice": 0.01941}}
+{"id": "t5-51", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00725, "least": 0.00781, "choice": 0.00725}}
+{"id": "t5-52", "answer": "{\"act\":\"find_place\",\"what\":\"einkaufsliste\"}", "sure": {"all": 0.00027, "least": 0.00049, "choice": 0.00037}}
+{"id": "t5-53", "answer": "{\"act\":\"get_weather\",\"when\":\"übermorgen\",\"place\":\"erfurt\"}", "sure": {"all": 0.00643, "least": 0.0113, "choice": 0.00719}}
+{"id": "t5-54", "answer": "{\"act\":\"set_temperature\",\"value\":300,\"zone\":\"rear\"}", "sure": {"all": 0.06421, "least": 0.23403, "choice": 0.44687}}
+{"id": "t5-55", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.0, "least": 1e-05, "choice": 0.0}}
+{"id": "t5-56", "answer": "{\"act\":\"list_events\",\"when\":\"gestern abend\"}", "sure": {"all": 0.00444, "least": 0.00885, "choice": 0.00806}}
+{"id": "t5-57", "answer": "{\"act\":\"play_media\",\"what\":\"runde tiere raten\"}", "sure": {"all": 0.30845, "least": 0.50879, "choice": 0.88175}}
+{"id": "t5-58", "answer": "{\"act\":\"play_media\",\"what\":\"kreuzworträtsel fluss in sibirien\"}", "sure": {"all": 0.00202, "least": 0.00306, "choice": 0.00305}}
+{"id": "t5-59", "answer": "{\"act\":\"find_place\",\"what\":\"zucchini und feta\"}", "sure": {"all": 1e-05, "least": 2e-05, "choice": 1e-05}}
+{"id": "t5-60", "answer": "{\"act\":\"set_temperature\",\"value\":42}", "sure": {"all": 0.64411, "least": 0.65039, "choice": 0.64657}}
+{"id": "t5-61", "answer": "{\"act\":\"set_temperature\",\"value\":9,\"zone\":\"driver\"}", "sure": {"all": 0.59888, "least": 0.60536, "choice": 0.99143}}
+{"id": "t5-62", "answer": "{\"act\":\"set_temperature\",\"value\":15}", "sure": {"all": 0.97673, "least": 0.98213, "choice": 0.99929}}
+{"id": "t5-63", "answer": "{\"act\":\"set_fan\",\"value\":11,\"zone\":\"rear\"}", "sure": {"all": 0.58838, "least": 0.60819, "choice": 0.97012}}
+{"id": "t5-64", "answer": "{\"act\":\"set_fan\",\"value\":200,\"unit\":\"percent\"}", "sure": {"all": 0.7148, "least": 0.72085, "choice": 0.99906}}
+{"id": "t5-65", "answer": "{\"act\":\"set_seat_heating\",\"value\":10}", "sure": {"all": 0.54824, "least": 0.56764, "choice": 0.56334}}
+{"id": "t5-66", "answer": "{\"act\":\"set_temperature\",\"value\":4,\"zone\":\"rear\"}", "sure": {"all": 0.66946, "least": 0.70119, "choice": 0.96239}}
+{"id": "t5-67", "answer": "{\"act\":\"set_volume\",\"value\":30}", "sure": {"all": 0.49804, "least": 0.70448, "choice": 0.64238}}
+{"id": "t5-68", "answer": "{\"act\":\"set_volume\",\"value\":175}", "sure": {"all": 0.43095, "least": 0.46664, "choice": 0.43479}}
+{"id": "t5-69", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.00294, "least": 0.00752, "choice": 0.00294}}
+{"id": "t5-70", "answer": "{\"act\":\"set_window\",\"value\":110,\"zone\":\"driver\"}", "sure": {"all": 0.979, "least": 0.98224, "choice": 0.99781}}
+{"id": "t5-71", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\",\"zone\":\"driver\"}", "sure": {"all": 0.05709, "least": 0.10494, "choice": 0.97199}}
+{"id": "t5-72", "answer": "{\"act\":\"set_cabin_light\",\"value\":400}", "sure": {"all": 0.92911, "least": 0.95064, "choice": 0.99665}}
+{"id": "t5-73", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.40117, "least": 0.65543, "choice": 0.79957}}
+{"id": "t5-74", "answer": "{\"act\":\"set_alarm\",\"when\":\"morgen um 25 uhr 10\"}", "sure": {"all": 0.35868, "least": 0.56685, "choice": 0.5644}}
+{"id": "t5-75", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.0063, "least": 0.01811, "choice": 0.0063}}
+{"id": "t5-76", "answer": "{\"act\":\"set_temperature\",\"change\":\"min\"}", "sure": {"all": 0.01383, "least": 0.05545, "choice": 0.0287}}
+{"id": "t5-77", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"battery\"}", "sure": {"all": 0.02038, "least": 0.02644, "choice": 0.02125}}
+{"id": "t5-78", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"up\"}", "sure": {"all": 6e-05, "least": 0.0003, "choice": 0.00027}}
+{"id": "t5-79", "answer": "{\"act\":\"call_contact\",\"name\":\"stefan\"}", "sure": {"all": 0.01573, "least": 0.02347, "choice": 0.01838}}
+{"id": "t5-80", "answer": "{\"act\":\"play_media\",\"what\":\"radio aus und augen auf die straße\"}", "sure": {"all": 0.00449, "least": 0.01686, "choice": 0.01473}}
+{"id": "t5-81", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"fuel\"}", "sure": {"all": 0.00053, "least": 0.00099, "choice": 0.00054}}
+{"id": "t5-82", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.00163, "least": 0.00227, "choice": 0.00173}}
+{"id": "t5-83", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.00122, "least": 0.00157, "choice": 0.00156}}
+{"id": "t5-84", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.00846, "least": 0.10423, "choice": 0.07926}}
+{"id": "t5-85", "answer": "{\"act\":\"find_place\",\"what\":\"parkplatz\"}", "sure": {"all": 0.03745, "least": 0.03933, "choice": 0.03924}}
+{"id": "t5-86", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.00492, "least": 0.0062, "choice": 0.00497}}
+{"id": "t5-87", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"all\"}", "sure": {"all": 0.03002, "least": 0.06052, "choice": 0.04843}}
+{"id": "t5-88", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.24763, "least": 0.53266, "choice": 0.24769}}
+{"id": "t5-89", "answer": "{\"act\":\"get_weather\",\"when\":\"herbst als im sommer\"}", "sure": {"all": 0.00092, "least": 0.00337, "choice": 0.00267}}
+{"id": "t5-90", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.11163, "least": 0.16647, "choice": 0.11164}}
+{"id": "t5-91", "answer": "{\"act\":\"set_fan\",\"value\":7,\"unit\":\"percent\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.22724}}
+{"id": "t5-92", "answer": "{\"act\":\"add_event\",\"what\":\"gebeten seine frau anzurufen\",\"when\":\"dreimal vergessen\"}", "sure": {"all": 0.02344, "least": 0.29931, "choice": 0.2066}}
+{"id": "t5-93", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.01097, "least": 0.01508, "choice": 0.01097}}
+{"id": "t5-94", "answer": "{\"act\":\"list_events\",\"when\":\"dieses jahr\"}", "sure": {"all": 0.0543, "least": 0.26373, "choice": 0.09083}}
+{"id": "t5-95", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00022, "least": 0.00026, "choice": 0.00022}}
+{"id": "t5-96", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 0.00091, "least": 0.01268, "choice": 0.10278}}
+{"id": "t5-97", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00081, "least": 0.00115, "choice": 0.00081}}
+{"id": "t5-98", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"green\"}", "sure": {"all": 0.00497, "least": 0.00607, "choice": 0.00509}}
+{"id": "t5-99", "answer": "{\"act\":\"set_temperature\",\"value\":20,\"zone\":\"all\"}", "sure": {"all": 0.01474, "least": 0.09991, "choice": 0.27282}}
+{"id": "t5-100", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.54693, "least": 0.7382, "choice": 0.73608}}
+{"id": "t5-101", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00022, "least": 0.00026, "choice": 0.00022}}
+{"id": "t5-102", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.00211, "least": 0.00284, "choice": 0.0028}}
+{"id": "t5-103", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00869, "least": 0.02456, "choice": 0.00869}}
+{"id": "t5-104", "answer": "{\"act\":\"get_weather\",\"place\":\"griechenland vierzig grad\"}", "sure": {"all": 0.01824, "least": 0.10844, "choice": 0.06654}}
+{"id": "t5-105", "answer": "{\"act\":\"play_media\",\"what\":\"mama spielen wir nachher noch karten\"}", "sure": {"all": 0.06151, "least": 0.3445, "choice": 0.33397}}
+{"id": "t5-106", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.00585, "least": 0.01066, "choice": 0.00585}}
+{"id": "t5-107", "answer": "{\"act\":\"set_volume\",\"value\":1}", "sure": {"all": 0.00983, "least": 0.07002, "choice": 0.03387}}
+{"id": "t5-108", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.00961, "least": 0.02336, "choice": 0.01221}}
+{"id": "t5-109", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.29745, "least": 0.29913, "choice": 0.29746}}
+{"id": "t5-110", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00127, "least": 0.00133, "choice": 0.00127}}
+{"id": "t5-111", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.00383, "least": 0.00599, "choice": 0.00383}}
+{"id": "t5-112", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.00235, "least": 0.00392, "choice": 0.00235}}
+{"id": "t5-113", "answer": "{\"act\":\"play_media\",\"what\":\"berg bügelwäsche\"}", "sure": {"all": 0.00802, "least": 0.03281, "choice": 0.02855}}
+{"id": "t5-114", "answer": "{\"act\":\"play_media\",\"what\":\"supermarkt\"}", "sure": {"all": 0.0012, "least": 0.04389, "choice": 0.04356}}
+{"id": "t5-115", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.01731, "least": 0.01905, "choice": 0.01731}}
+{"id": "t5-116", "answer": "{\"act\":\"cancel_alarm\"}", "sure": {"all": 0.36409, "least": 0.46018, "choice": 0.36409}}
+{"id": "t5-117", "answer": "{\"act\":\"add_event\",\"what\":\"lust\",\"when\":\"nächsten elternabend\"}", "sure": {"all": 0.03857, "least": 0.11423, "choice": 0.06185}}
+{"id": "t5-118", "answer": "{\"act\":\"list_events\",\"when\":\"monaten\"}", "sure": {"all": 0.00437, "least": 0.02531, "choice": 0.01313}}
+{"id": "t5-119", "answer": "{\"act\":\"get_weather\",\"when\":\"heute\"}", "sure": {"all": 0.00146, "least": 0.00368, "choice": 0.00148}}
+{"id": "t5-120", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.01141, "least": 0.01974, "choice": 0.01854}}
+{"id": "t5-121", "answer": "{\"act\":\"set_temperature\",\"change\":\"up\"}", "sure": {"all": 0.00446, "least": 0.0096, "choice": 0.00936}}
+{"id": "t5-122", "answer": "{\"act\":\"set_fan\",\"change\":\"up\",\"zone\":\"rear\"}", "sure": {"all": 0.11723, "least": 0.25929, "choice": 0.47267}}
+{"id": "t5-123", "answer": "{\"act\":\"set_fan\",\"change\":\"up\"}", "sure": {"all": 0.00084, "least": 0.00108, "choice": 0.00108}}
+{"id": "t5-124", "answer": "{\"act\":\"set_fan\",\"change\":\"up\",\"value\":7,\"zone\":\"driver\"}", "sure": {"all": 0.0, "least": 3e-05, "choice": 0.72973}}
+{"id": "t5-125", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00488, "least": 0.00622, "choice": 0.00488}}
+{"id": "t5-126", "answer": "{\"act\":\"set_seat_heating\",\"change\":\"on\"}", "sure": {"all": 0.05198, "least": 0.07324, "choice": 0.07275}}
+{"id": "t5-127", "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"passenger\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.0}}
+{"id": "t5-128", "answer": "{\"act\":\"get_weather\",\"place\":\"rear\"}", "sure": {"all": 0.00171, "least": 0.0034, "choice": 0.00189}}
+{"id": "t5-129", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.50838, "least": 0.59644, "choice": 0.59142}}
+{"id": "t5-130", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.0502, "least": 0.15755, "choice": 0.1353}}
+{"id": "t5-131", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 2e-05, "least": 2e-05, "choice": 2e-05}}
+{"id": "t5-132", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.0042, "least": 0.0148, "choice": 0.01471}}
+{"id": "t5-133", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.58086, "least": 0.76308, "choice": 0.65517}}
+{"id": "t5-134", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.65783, "least": 0.83719, "choice": 0.85152}}
+{"id": "t5-135", "answer": "{\"act\":\"set_volume\",\"value\":50}", "sure": {"all": 0.01523, "least": 0.10381, "choice": 0.10189}}
+{"id": "t5-136", "answer": "{\"act\":\"navigate\",\"destination\":\"motorway\"}", "sure": {"all": 0.1045, "least": 0.12051, "choice": 0.10571}}
+{"id": "t5-137", "answer": "{\"act\":\"navigate\",\"destination\":\"lost\"}", "sure": {"all": 0.00047, "least": 0.00121, "choice": 0.00081}}
+{"id": "t5-138", "answer": "{\"act\":\"navigate\",\"destination\":\"there\"}", "sure": {"all": 0.66476, "least": 0.73297, "choice": 0.71439}}
+{"id": "t5-139", "answer": "{\"act\":\"find_place\",\"what\":\"search\"}", "sure": {"all": 0.03198, "least": 0.05864, "choice": 0.05858}}
+{"id": "t5-140", "answer": "{\"act\":\"find_place\",\"what\":\"places\"}", "sure": {"all": 0.04884, "least": 0.12468, "choice": 0.11351}}
+{"id": "t5-141", "answer": "{\"act\":\"find_place\",\"what\":\"one near the stadium\"}", "sure": {"all": 0.17633, "least": 0.43861, "choice": 0.89682}}
+{"id": "t5-142", "answer": "{\"act\":\"call_contact\",\"name\":\"he's tried me three times\"}", "sure": {"all": 0.10983, "least": 0.35272, "choice": 0.27677}}
+{"id": "t5-143", "answer": "{\"act\":\"call_contact\",\"name\":\"my um oh what's his name the guy with the van\"}", "sure": {"all": 0.12855, "least": 0.1818, "choice": 0.16453}}
+{"id": "t5-144", "answer": "{\"act\":\"call_contact\",\"name\":\"phone call\"}", "sure": {"all": 2e-05, "least": 5e-05, "choice": 5e-05}}
+{"id": "t5-145", "answer": "{\"act\":\"set_alarm\",\"when\":\"school run\"}", "sure": {"all": 0.35342, "least": 0.4018, "choice": 0.39708}}
+{"id": "t5-146", "answer": "{\"act\":\"set_alarm\",\"when\":\"early i'm going fishing\"}", "sure": {"all": 0.3621, "least": 0.43977, "choice": 0.95377}}
+{"id": "t5-147", "answer": "{\"act\":\"set_alarm\",\"when\":\"first one never gets me out of bed\"}", "sure": {"all": 0.36457, "least": 0.41729, "choice": 0.96412}}
+{"id": "t5-148", "answer": "{\"act\":\"add_event\",\"what\":\"new entry\"}", "sure": {"all": 0.08299, "least": 0.14924, "choice": 0.10236}}
+{"id": "t5-149", "answer": "{\"act\":\"add_event\",\"what\":\"pop a reminder\",\"when\":\"tonight\"}", "sure": {"all": 0.00187, "least": 0.00248, "choice": 0.00243}}
+{"id": "t5-150", "answer": "{\"act\":\"defrost\",\"change\":\"on\"}", "sure": {"all": 0.01019, "least": 0.03959, "choice": 0.0142}}
+{"id": "t5-151", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.53495, "least": 0.65683, "choice": 0.64548}}
+{"id": "t5-152", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"down\"}", "sure": {"all": 0.0587, "least": 0.22342, "choice": 0.12765}}
+{"id": "t5-153", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.00051, "least": 0.00062, "choice": 0.00051}}
+{"id": "t5-154", "answer": "{\"act\":\"defrost\",\"change\":\"off\"}", "sure": {"all": 0.00045, "least": 0.00108, "choice": 0.00062}}
+{"id": "t5-155", "answer": "{\"act\":\"set_fan\",\"change\":\"down\",\"zone\":\"driver\"}", "sure": {"all": 0.00032, "least": 0.00107, "choice": 0.00037}}
+{"id": "t5-156", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.05781, "least": 0.06284, "choice": 0.05783}}
+{"id": "t5-157", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00029, "least": 0.0005, "choice": 0.00029}}
+{"id": "t5-158", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.11409, "least": 0.11677, "choice": 0.1141}}
+{"id": "t5-159", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.01145, "least": 0.02067, "choice": 0.01148}}
+{"id": "t5-160", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.00371, "least": 0.00971, "choice": 0.00371}}
+{"id": "t5-161", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.0, "least": 0.00261, "choice": 0.00055}}
+{"id": "t5-162", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.01115, "least": 0.02022, "choice": 0.01115}}
+{"id": "t5-163", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.02878, "least": 0.03578, "choice": 0.02903}}
+{"id": "t5-164", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00051, "least": 0.00057, "choice": 0.00051}}
+{"id": "t5-165", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"on\"}", "sure": {"all": 0.00506, "least": 0.01661, "choice": 0.01658}}
+{"id": "t5-166", "answer": "{\"act\":\"set_temperature\",\"value\":21,\"zone\":\"all\"}", "sure": {"all": 4e-05, "least": 0.00139, "choice": 0.07374}}
+{"id": "t5-167", "answer": "{\"act\":\"add_event\",\"what\":\"folding chairs\",\"when\":\"saturday friday\"}", "sure": {"all": 0.03079, "least": 0.11473, "choice": 0.10192}}
+{"id": "t5-168", "answer": "{\"act\":\"navigate\",\"destination\":\"next services\"}", "sure": {"all": 0.02825, "least": 0.04743, "choice": 0.04098}}
+{"id": "t5-169", "answer": "{\"act\":\"play_media\",\"what\":\"riddle\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.0}}
+{"id": "t5-170", "answer": "{\"act\":\"add_event\",\"what\":\"marcus's email\"}", "sure": {"all": 0.00032, "least": 0.00094, "choice": 0.00054}}
+{"id": "t5-171", "answer": "{\"act\":\"get_weather\",\"when\":\"saturday\"}", "sure": {"all": 0.02522, "least": 0.0838, "choice": 0.02534}}
+{"id": "t5-172", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00075, "least": 0.00121, "choice": 0.00075}}
+{"id": "t5-173", "answer": "{\"act\":\"find_place\",\"what\":\"sausage roll\"}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.0}}
+{"id": "t5-174", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 0.01524, "least": 0.01873, "choice": 0.01524}}
+{"id": "t5-175", "answer": "{\"act\":\"find_place\",\"what\":\"eighteen percent of two hundred and sixty\"}", "sure": {"all": 1e-05, "least": 3e-05, "choice": 1e-05}}
+{"id": "t5-176", "answer": "{\"act\":\"add_event\",\"what\":\"birthday\"}", "sure": {"all": 0.01101, "least": 0.0281, "choice": 0.01107}}
+{"id": "t5-177", "answer": "{\"act\":\"cancel_event\",\"what\":\"gym membership\"}", "sure": {"all": 0.00124, "least": 0.00136, "choice": 0.00135}}
+{"id": "t5-178", "answer": "{\"act\":\"find_place\",\"what\":\"lisbon\"}", "sure": {"all": 0.00372, "least": 0.0078, "choice": 0.00639}}
+{"id": "t5-179", "answer": "{\"act\":\"get_weather\",\"when\":\"today\"}", "sure": {"all": 0.0, "least": 6e-05, "choice": 0.0}}
+{"id": "t5-180", "answer": "{\"act\":\"set_temperature\",\"value\":50}", "sure": {"all": 0.9435, "least": 0.94729, "choice": 0.94699}}
+{"id": "t5-181", "answer": "{\"act\":\"set_temperature\",\"change\":\"down\",\"value\":5}", "sure": {"all": 0.36206, "least": 0.60149, "choice": 0.99821}}
+{"id": "t5-182", "answer": "{\"act\":\"set_temperature\",\"value\":29,\"zone\":\"passenger\"}", "sure": {"all": 0.94301, "least": 0.95879, "choice": 0.98447}}
+{"id": "t5-183", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.0021, "least": 0.0031, "choice": 0.0021}}
+{"id": "t5-184", "answer": "{\"act\":\"set_fan\",\"value\":8}", "sure": {"all": 0.98162, "least": 0.98405, "choice": 0.98358}}
+{"id": "t5-185", "answer": "{\"act\":\"set_fan\",\"value\":140,\"unit\":\"percent\"}", "sure": {"all": 0.61394, "least": 0.74255, "choice": 0.99843}}
+{"id": "t5-186", "answer": "{\"act\":\"set_seat_heating\",\"value\":5}", "sure": {"all": 0.9979, "least": 0.99916, "choice": 0.99824}}
+{"id": "t5-187", "answer": "{\"act\":\"set_seat_heating\",\"value\":7}", "sure": {"all": 0.99215, "least": 0.99527, "choice": 0.9932}}
+{"id": "t5-188", "answer": "{\"act\":\"set_volume\",\"value\":101}", "sure": {"all": 0.99438, "least": 0.9965, "choice": 0.99841}}
+{"id": "t5-189", "answer": "{\"act\":\"set_volume\",\"value\":999}", "sure": {"all": 0.8553, "least": 0.85925, "choice": 0.99569}}
+{"id": "t5-190", "answer": "{\"act\":\"set_window\",\"value\":140,\"zone\":\"rear\"}", "sure": {"all": 0.99094, "least": 0.99429, "choice": 0.99418}}
+{"id": "t5-191", "answer": "{\"act\":\"set_window\",\"value\":10,\"zone\":\"sunroof\"}", "sure": {"all": 0.82377, "least": 0.86283, "choice": 0.99478}}
+{"id": "t5-192", "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}", "sure": {"all": 0.00011, "least": 0.00011, "choice": 0.98561}}
+{"id": "t5-193", "answer": "{\"act\":\"set_cabin_light\",\"value\":150}", "sure": {"all": 0.75129, "least": 0.76193, "choice": 0.99837}}
+{"id": "t5-194", "answer": "{\"act\":\"add_event\",\"what\":\"dentist\",\"when\":\"thirty first of april\"}", "sure": {"all": 0.53248, "least": 0.6563, "choice": 0.90768}}
+{"id": "t5-195", "answer": "{\"act\":\"set_window\",\"change\":\"close\"}", "sure": {"all": 0.14938, "least": 0.25984, "choice": 0.19994}}
+{"id": "t5-196", "answer": "{\"act\":\"list_events\"}", "sure": {"all": 7e-05, "least": 0.00016, "choice": 7e-05}}
+{"id": "t5-197", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00183, "least": 0.00206, "choice": 0.00183}}
+{"id": "t5-198", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"battery\"}", "sure": {"all": 0.01191, "least": 0.01203, "choice": 0.01195}}
+{"id": "t5-199", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00022, "least": 0.00032, "choice": 0.00022}}
+{"id": "t5-200", "answer": "{\"act\":\"play_media\",\"what\":\"win the lottery\"}", "sure": {"all": 0.00243, "least": 0.00603, "choice": 0.00545}}
+{"id": "t5-201", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00032, "least": 0.0004, "choice": 0.00032}}
+{"id": "t5-202", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.00047, "least": 0.00124, "choice": 0.00075}}
+{"id": "t5-203", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"off\"}", "sure": {"all": 1e-05, "least": 3e-05, "choice": 1e-05}}
+{"id": "t5-204", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.0238, "least": 0.02805, "choice": 0.0238}}
+{"id": "t5-205", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.00384, "least": 0.00567, "choice": 0.00384}}
+{"id": "t5-206", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 7e-05, "least": 0.00017, "choice": 0.00012}}
+{"id": "t5-207", "answer": "{\"act\":\"set_window\",\"value\":50,\"zone\":\"rear\"}", "sure": {"all": 0.95523, "least": 0.97862, "choice": 0.96944}}
+{"id": "t5-208", "answer": "{\"act\":\"call_contact\",\"name\":\"my sister\"}", "sure": {"all": 0.0004, "least": 0.00062, "choice": 0.0004}}
+{"id": "t5-209", "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}", "sure": {"all": 0.02373, "least": 0.03033, "choice": 0.0243}}
+{"id": "t5-210", "answer": "{\"act\":\"find_place\",\"what\":\"kitchen\"}", "sure": {"all": 0.00017, "least": 0.00106, "choice": 0.00037}}
+{"id": "t5-211", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00013, "least": 0.00014, "choice": 0.00013}}
+{"id": "t5-212", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.75538, "least": 0.86723, "choice": 0.86065}}
+{"id": "t5-213", "answer": "{\"act\":\"play_media\",\"what\":\"find me a petrol station\"}", "sure": {"all": 0.00119, "least": 0.00214, "choice": 0.00183}}
+{"id": "t5-214", "answer": "{\"act\":\"set_cabin_light\",\"change\":\"up\"}", "sure": {"all": 0.03833, "least": 0.05285, "choice": 0.04704}}
+{"id": "t5-215", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.01541, "least": 0.02946, "choice": 0.01541}}
+{"id": "t5-216", "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}", "sure": {"all": 0.12916, "least": 0.40743, "choice": 0.40658}}
+{"id": "t5-217", "answer": "{\"act\":\"find_place\",\"what\":\"restaurant\"}", "sure": {"all": 0.00902, "least": 0.01038, "choice": 0.01007}}
+{"id": "t5-218", "answer": "{\"act\":\"get_weather\",\"when\":\"january\"}", "sure": {"all": 0.00056, "least": 0.00069, "choice": 0.00056}}
+{"id": "t5-219", "answer": "{\"act\":\"navigate\",\"destination\":\"before satnavs\"}", "sure": {"all": 1e-05, "least": 2e-05, "choice": 1e-05}}
+{"id": "t5-220", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.0008, "least": 0.001, "choice": 0.0008}}
+{"id": "t5-221", "answer": "{\"act\":\"get_vehicle_status\",\"item\":\"range\"}", "sure": {"all": 0.43923, "least": 0.52331, "choice": 0.44372}}
+{"id": "t5-222", "answer": "{\"act\":\"play_media\",\"kind\":\"music\"}", "sure": {"all": 0.01113, "least": 0.02353, "choice": 0.01285}}
+{"id": "t5-223", "answer": "{\"act\":\"play_media\",\"what\":\"derek it was only a joke\"}", "sure": {"all": 0.00016, "least": 0.0007, "choice": 0.00062}}
+{"id": "t5-224", "answer": "{\"act\":\"media_control\",\"action\":\"stop\"}", "sure": {"all": 0.01947, "least": 0.05061, "choice": 0.0195}}
+{"id": "t5-225", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.02817, "least": 0.02844, "choice": 0.02817}}
+{"id": "t5-226", "answer": "{\"act\":\"play_media\",\"kind\":\"radio\"}", "sure": {"all": 0.00128, "least": 0.0031, "choice": 0.00176}}
+{"id": "t5-227", "answer": "{\"act\":\"play_media\",\"what\":\"cricket\"}", "sure": {"all": 1e-05, "least": 2e-05, "choice": 2e-05}}
+{"id": "t5-228", "answer": "{\"act\":\"get_traffic\"}", "sure": {"all": 0.00165, "least": 0.00172, "choice": 0.00165}}
+{"id": "t5-229", "answer": "{\"act\":\"add_event\",\"what\":\"meeting\",\"when\":\"one more\"}", "sure": {"all": 0.00317, "least": 0.02061, "choice": 0.01021}}
+{"id": "t5-230", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00029, "least": 0.001, "choice": 0.00029}}
+{"id": "t5-231", "answer": "{\"act\":\"set_volume\",\"change\":\"down\",\"value\":5}", "sure": {"all": 0.0, "least": 0.0, "choice": 0.00146}}
+{"id": "t5-232", "answer": "{\"act\":\"add_event\",\"what\":\"good night\",\"when\":\"tomorrow at seven\"}", "sure": {"all": 0.16676, "least": 0.42437, "choice": 0.41445}}
+{"id": "t5-233", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00012, "least": 0.00014, "choice": 0.00012}}
+{"id": "t5-234", "answer": "{\"act\":\"get_weather\",\"when\":\"spring\"}", "sure": {"all": 8e-05, "least": 0.00046, "choice": 8e-05}}
+{"id": "t5-235", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.03204, "least": 0.03224, "choice": 0.03204}}
+{"id": "t5-236", "answer": "{\"act\":\"get_weather\"}", "sure": {"all": 0.00093, "least": 0.00154, "choice": 0.00093}}
+{"id": "t5-237", "answer": "{\"act\":\"list_alarms\"}", "sure": {"all": 0.00606, "least": 0.01237, "choice": 0.00606}}
+{"id": "t5-238", "answer": "{\"act\":\"add_event\",\"what\":\"forty last week\"}", "sure": {"all": 0.01585, "least": 0.06092, "choice": 0.04138}}
+{"id": "t5-239", "answer": "{\"act\":\"play_media\",\"what\":\"paperwork\"}", "sure": {"all": 0.00032, "least": 0.00065, "choice": 0.0004}}
