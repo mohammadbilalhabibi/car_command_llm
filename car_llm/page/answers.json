@@ -1,0 +1,204 @@
+{
+ "sure": "choice",
+ "threshold": 0.90743,
+ "answers": {
+  "mach das fenster hinten links halb auf": {
+   "answer": "{\"act\":\"set_window\",\"value\":50,\"zone\":\"rear_left\"}",
+   "sure": {
+    "all": 0.99789,
+    "least": 0.99934,
+    "choice": 0.99891
+   },
+   "ms": 254
+  },
+  "mir ist kalt mach die sitzheizung auf stufe zwei": {
+   "answer": "{\"act\":\"set_seat_heating\",\"value\":2}",
+   "sure": {
+    "all": 0.99464,
+    "least": 0.99702,
+    "choice": 0.99548
+   },
+   "ms": 195
+  },
+  "stell die temperatur auf 45 grad": {
+   "answer": "{\"act\":\"set_temperature\",\"value\":45}",
+   "sure": {
+    "all": 0.98605,
+    "least": 0.98734,
+    "choice": 0.98722
+   },
+   "ms": 164
+  },
+  "navigiere mich zum hauptbahnhof": {
+   "answer": "{\"act\":\"navigate\",\"destination\":\"hauptbahnhof\"}",
+   "sure": {
+    "all": 0.95361,
+    "least": 0.95567,
+    "choice": 0.99795
+   },
+   "ms": 204
+  },
+  "navigiere mich": {
+   "answer": "{\"ask\":\"navigate\"}",
+   "sure": {
+    "all": 0.99952,
+    "least": 0.99955,
+    "choice": 0.99952
+   },
+   "ms": 83
+  },
+  "ich muss was einladen mach mal den kofferraum auf": {
+   "answer": "{\"act\":\"set_trunk\",\"change\":\"open\"}",
+   "sure": {
+    "all": 0.975,
+    "least": 0.97651,
+    "choice": 0.97633
+   },
+   "ms": 187
+  },
+  "lass das schiebedach zu es regnet gleich": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.53043,
+    "least": 0.53044,
+    "choice": 0.53043
+   },
+   "ms": 113
+  },
+  "mach die scheibenwischer an": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.9978,
+    "least": 0.9978,
+    "choice": 0.9978
+   },
+   "ms": 128
+  },
+  "set the temperature to 23.5 degrees on the driver's side": {
+   "answer": "{\"act\":\"set_temperature\",\"value\":23.5,\"zone\":\"driver\"}",
+   "sure": {
+    "all": 0.83734,
+    "least": 0.84046,
+    "choice": 0.84032
+   },
+   "ms": 299
+  },
+  "turn the cabin light blue": {
+   "answer": "{\"act\":\"set_cabin_light\",\"color\":\"blue\"}",
+   "sure": {
+    "all": 0.99924,
+    "least": 0.9993,
+    "choice": 0.99928
+   },
+   "ms": 200
+  },
+  "play some jazz": {
+   "answer": "{\"act\":\"play_media\",\"what\":\"jazz\"}",
+   "sure": {
+    "all": 0.99931,
+    "least": 0.99977,
+    "choice": 0.99964
+   },
+   "ms": 168
+  },
+  "a bit louder please": {
+   "answer": "{\"act\":\"set_volume\",\"change\":\"up\"}",
+   "sure": {
+    "all": 0.99954,
+    "least": 0.99967,
+    "choice": 0.99993
+   },
+   "ms": 160
+  },
+  "wake me up at half past six": {
+   "answer": "{\"act\":\"set_alarm\",\"when\":\"half past six\"}",
+   "sure": {
+    "all": 0.87964,
+    "least": 0.88352,
+    "choice": 0.99782
+   },
+   "ms": 192
+  },
+  "i need an alarm for my nap": {
+   "answer": "{\"ask\":\"set_alarm\"}",
+   "sure": {
+    "all": 0.53517,
+    "least": 0.53541,
+    "choice": 0.53517
+   },
+   "ms": 110
+  },
+  "send anna a message that i'm late": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.99847,
+    "least": 0.99851,
+    "choice": 0.99849
+   },
+   "ms": 116
+  },
+  "my sister always drives with the windows open": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.99981,
+    "least": 0.99983,
+    "choice": 0.99981
+   },
+   "ms": 137
+  },
+  "mach amoi des fenster auf": {
+   "answer": "{\"act\":\"set_window\",\"change\":\"open\",\"zone\":\"driver\"}",
+   "sure": {
+    "all": 0.81959,
+    "least": 0.86291,
+    "choice": 0.98417
+   },
+   "ms": 213
+  },
+  "drah d'heizung a bissl obi": {
+   "answer": "{\"act\":\"set_climate\",\"change\":\"on\"}",
+   "sure": {
+    "all": 0.18545,
+    "least": 0.54599,
+    "choice": 0.23205
+   },
+   "ms": 207
+  },
+  "spui wos vo de spider murphy gang": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.96931,
+    "least": 0.96933,
+    "choice": 0.96931
+   },
+   "ms": 119
+  },
+  "wia werd s'weda moang in rosenheim": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.99967,
+    "least": 0.99971,
+    "choice": 0.99967
+   },
+   "ms": 121
+  },
+  "i mog ned dass d'as fenster aufmachst": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.83861,
+    "least": 0.83862,
+    "choice": 0.83861
+   },
+   "ms": 121
+  },
+  "ruaf an sepp o": {
+   "answer": "{\"decline\":true}",
+   "sure": {
+    "all": 0.96692,
+    "least": 0.96694,
+    "choice": 0.96693
+   },
+   "ms": 114
+  }
+ }
+}

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car commands</title>
+<style>
+:root { --back:#0f141a; --panel:#18202a; --line:#2b3746; --text:#e9eef3; --soft:#94a3b3; --run:#4cc38a; --ask:#f2b84b; --refuse:#e8797f; --code:#8cc0ff; }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--back); color:var(--text); font:15px/1.45 system-ui, "Segoe UI", sans-serif; }
+main { max-width:1180px; margin:0 auto; padding:18px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; }
+header { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+h1 { font-size:19px; font-weight:650; }
+h2 { font-size:12px; font-weight:600; color:var(--soft); margin:12px 0 6px; }
+section { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; }
+.chip { font-size:12px; color:var(--soft); border:1px solid var(--line); border-radius:99px; padding:3px 10px; white-space:nowrap; }
+.car { display:grid; grid-template-columns:300px minmax(0,1fr); gap:14px; align-content:start; }
+svg text { font:600 13px system-ui, "Segoe UI", sans-serif; fill:var(--text); text-anchor:middle; }
+svg .small { font-size:10.5px; font-weight:500; fill:var(--soft); }
+svg * { transition:all .45s; }
+.still * { transition:none !important; animation:none !important; }
+dl { display:grid; gap:7px; align-content:start; }
+dl div { border:1px solid var(--line); border-radius:9px; padding:6px 10px; min-height:47px; }
+dl div.changed { border-color:var(--run); box-shadow:0 0 0 1px var(--run); }
+dt { font-size:11px; color:var(--soft); }
+dd { font-weight:550; overflow-wrap:anywhere; }
+form { display:flex; gap:8px; }
+input[type=text] { flex:1; min-width:0; background:var(--back); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:11px 12px; font-size:16px; }
+button { background:#232e3b; color:var(--text); border:1px solid var(--line); border-radius:9px; padding:5px 10px; font:inherit; font-size:13px; cursor:pointer; text-align:left; }
+button:hover, button:focus-visible { border-color:var(--code); outline:none; }
+form button { background:var(--text); color:var(--back); font-weight:650; font-size:15px; padding:0 18px; }
+.examples { display:flex; flex-wrap:wrap; gap:6px; }
+#result { margin-top:14px; border:1px solid var(--line); border-left:5px solid var(--soft); border-radius:10px; padding:12px 14px; min-height:216px; }
+#result.run { border-left-color:var(--run); } #result.ask { border-left-color:var(--ask); } #result.refuse { border-left-color:var(--refuse); }
+#what { font-weight:700; font-size:14px; } .run #what { color:var(--run); } .ask #what { color:var(--ask); } .refuse #what { color:var(--refuse); }
+#reply { font-size:20px; font-weight:600; margin:2px 0 8px; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; }
+td { padding:4px 0; vertical-align:top; } td:first-child { color:var(--soft); width:118px; }
+code { font:13px ui-monospace, Consolas, monospace; color:var(--code); overflow-wrap:anywhere; }
+.bar { display:inline-block; position:relative; width:130px; height:8px; border-radius:4px; background:var(--back); margin-right:8px; vertical-align:1px; }
+.bar i { position:absolute; inset:0 auto 0 0; border-radius:4px; background:var(--code); } .bar b { position:absolute; top:-4px; width:2px; height:16px; background:var(--text); }
+label { display:flex; align-items:center; gap:8px; font-size:13px; } input[type=range] { width:100%; accent-color:var(--code); } input[type=checkbox] { accent-color:var(--code); width:16px; height:16px; }
+.controls { grid-column:1/-1; display:flex; gap:18px; align-items:center; border-top:1px solid var(--line); padding-top:11px; }
+.controls label:first-child { flex:1; white-space:nowrap; }
+@media (max-width:900px) { main { grid-template-columns:minmax(0,1fr); } header { order:-2; } #talk { order:-1; } }
+@media (max-width:520px) { header, .controls { flex-wrap:wrap; } .controls label:first-child { flex-basis:100%; } .car { grid-template-columns:minmax(0,1fr); } svg { max-width:230px; margin:auto; } dl { grid-template-columns:1fr 1fr; } }
+@media (prefers-reduced-motion:reduce) { svg * { transition:none; animation:none; } }
+@keyframes heat { 50% { opacity:.35; } } .heat { animation:heat 1.4s infinite; }
+</style>
+</head>
+<body>
+<main>
+<header><h1>The car acts, asks or declines</h1><span class="chip" id="mode"></span></header>
+
+<section class="car" aria-label="Simulated car">
+<svg viewBox="0 0 250 470" role="img" aria-label="The car from above">
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="var(--lamp)" stop-opacity=".95"/><stop offset="1" stop-color="var(--lamp)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="paint" x1="0" x2="1"><stop offset="0" stop-color="#2a3543"/><stop offset=".5" stop-color="#364456"/><stop offset="1" stop-color="#2a3543"/></linearGradient>
+  </defs>
+  <path d="M62 46 Q64 16 125 14 Q186 16 188 46 L197 120 L200 330 Q200 420 186 436 Q160 448 125 448 Q90 448 64 436 Q50 420 50 330 L53 120 Z" fill="url(#paint)" stroke="#51627a" stroke-width="2"/>
+  <path d="M80 34 Q125 22 170 34" fill="none" stroke="#51627a" stroke-width="1.5"/>
+  <path d="M66 52 q8 -14 20 -17 M184 52 q-8 -14 -20 -17" stroke="#dbe6f2" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M66 126 Q125 100 184 126 L174 158 Q125 142 76 158 Z" fill="#7f9db8" opacity=".55"/>
+  <g id="heat-front" stroke="#ff9d5c" stroke-width="3" fill="none" stroke-linecap="round"><path class="heat" d="M98 146 q-5 -8 0 -15 q5 -7 0 -14"/><path class="heat" d="M125 141 q-5 -8 0 -15 q5 -7 0 -14"/><path class="heat" d="M152 146 q-5 -8 0 -15 q5 -7 0 -14"/></g>
+  <path d="M76 160 Q125 145 174 160 L178 340 Q125 352 72 340 Z" fill="#111820"/>
+  <circle id="light-driver" cx="98" cy="205" r="62" fill="url(#glow)"/><circle id="light-passenger" cx="152" cy="205" r="62" fill="url(#glow)"/><ellipse id="light-rear" cx="125" cy="298" rx="78" ry="52" fill="url(#glow)"/>
+  <g stroke="#5b6d84" stroke-width="1.5">
+    <rect id="seat-driver" x="80" y="184" width="38" height="46" rx="9"/><rect id="seat-passenger" x="132" y="184" width="38" height="46" rx="9"/><rect id="seat-rear" x="80" y="278" width="90" height="38" rx="9"/>
+  </g>
+  <ellipse cx="99" cy="172" rx="13" ry="5" fill="none" stroke="#a9b8c8" stroke-width="3"/>
+  <text id="temp-driver" x="99" y="205"></text><text id="fan-driver" class="small" x="99" y="221"></text>
+  <text id="temp-passenger" x="151" y="205"></text><text id="fan-passenger" class="small" x="151" y="221"></text>
+  <text id="temp-rear" x="125" y="296"></text><text id="fan-rear" class="small" x="125" y="310"></text>
+  <rect x="98" y="238" width="54" height="30" rx="5" fill="#0b1016" stroke="#5b6d84"/><rect id="sunroof" x="98" y="238" width="54" height="30" rx="5" fill="#9cc7ea"/><text class="small" id="sunroof-text" x="125" y="257" style="fill:#10151c"></text>
+  <g stroke-width="7" stroke-linecap="round">
+    <g stroke="#1b2531"><path d="M66 178 L64 244"/><path d="M184 178 L186 244"/><path d="M64 262 L66 326"/><path d="M186 262 L184 326"/></g>
+    <path id="win-driver" d="M66 178 L64 244" pathLength="100"/><path id="win-passenger" d="M184 178 L186 244" pathLength="100"/><path id="win-rear_left" d="M64 262 L66 326" pathLength="100"/><path id="win-rear_right" d="M186 262 L184 326" pathLength="100"/>
+  </g>
+  <g class="small"><text id="open-driver" class="small" x="27" y="214"></text><text id="open-passenger" class="small" x="223" y="214"></text><text id="open-rear_left" class="small" x="27" y="298"></text><text id="open-rear_right" class="small" x="223" y="298"></text></g>
+  <path d="M74 346 Q125 360 176 346 L182 378 Q125 392 68 378 Z" fill="#7f9db8" opacity=".55"/>
+  <g id="heat-rear" stroke="#ff9d5c" stroke-width="3" fill="none" stroke-linecap="round"><path class="heat" d="M98 380 q-5 -7 0 -13 q5 -6 0 -13"/><path class="heat" d="M125 385 q-5 -7 0 -13 q5 -6 0 -13"/><path class="heat" d="M152 380 q-5 -7 0 -13 q5 -6 0 -13"/></g>
+  <g id="trunk"><path d="M68 388 Q125 402 182 388 L176 430 Q125 442 74 430 Z" fill="#364456" stroke="#51627a" stroke-width="1.5"/><text class="small" id="trunk-text" x="125" y="419"></text></g>
+</svg>
+<dl>
+  <div id="c-climate"><dt>Climate control</dt><dd></dd></div>
+  <div id="c-media"><dt>Media</dt><dd></dd></div>
+  <div id="c-volume"><dt>Volume</dt><dd></dd></div>
+  <div id="c-navigation"><dt>Navigation</dt><dd></dd></div>
+  <div id="c-phone"><dt>Phone</dt><dd></dd></div>
+  <div id="c-alarms"><dt>Alarms</dt><dd></dd></div>
+  <div id="c-events"><dt>Calendar</dt><dd></dd></div>
+  <div id="c-screen"><dt>Screen</dt><dd></dd></div>
+</dl>
+<div class="controls">
+  <label>Speed <input type="range" id="speed" min="0" max="130" step="10"><span id="speed-text" style="min-width:58px"></span></label>
+  <label><input type="checkbox" id="lock"> Child lock</label>
+  <button id="reset" type="button">Reset car</button>
+</div>
+</section>
+
+<section id="talk">
+  <form id="form"><input type="text" id="text" maxlength="200" autocomplete="off" placeholder="German, English or Bavarian ..." aria-label="What you say to the car"><button>Say it</button></form>
+  <div id="result" aria-live="polite">
+    <div id="what">Click a sentence or type one</div><div id="reply"></div>
+    <table id="details" hidden>
+      <tr><td>Model heard</td><td id="heard"></td></tr>
+      <tr><td>Model answered</td><td><code id="answer"></code></td></tr>
+      <tr><td>Sure</td><td id="sure"></td></tr>
+      <tr><td>Validator</td><td id="reason"></td></tr>
+      <tr><td>Time</td><td id="ms"></td></tr>
+    </table>
+  </div>
+  <div id="groups"></div>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const REASONS = { ok:"everything is fine, the car acts", cannot:"the model declined", missing:"the needed part is missing", unsure:"not sure enough, the car asks first",
+  out_of_range:"the value is outside of the limits", not_said:"the model invented a word or a number", other_place:"the driver named another place than the model", driving:"not while driving", child_lock:"the child lock is on", not_understood:"the answer is not a known function" };
+const HEAT = ["#26313e", "#7a4a3a", "#b05a36", "#e0692c"], LAMPS = { white:"#fff3d6", red:"#ff4d4d", green:"#4be07b", blue:"#4d8dff", yellow:"#ffe04d", orange:"#ff9a3d", purple:"#a86bff", pink:"#ff7ac8" };
+const post = (url, body) => fetch(url, { method:"POST", body:JSON.stringify(body) }).then(r => r.json());
+let before = {}, live = false;
+
+function card(name, value) {
+  const box = $("c-" + name), changed = name in before && before[name] !== value;
+  box.lastElementChild.textContent = value; box.classList.toggle("changed", changed); before[name] = value;
+}
+function draw(car) {
+  for (const area of ["driver", "passenger", "rear"]) {
+    $("temp-" + area).textContent = car.temperature[area] + "°";
+    $("fan-" + area).textContent = car.climate || car.fan[area] ? "fan " + Math.round(10 * car.fan[area]) / 10 : "";
+    $("seat-" + area).style.fill = HEAT[Math.ceil(car.seat_heating[area])];
+    $("light-" + area).style.opacity = car.light[area] / 100;
+  }
+  document.documentElement.style.setProperty("--lamp", LAMPS[car.light_color]);
+  for (const w of ["driver", "passenger", "rear_left", "rear_right"]) {
+    $("win-" + w).style.stroke = "#9cc7ea"; $("win-" + w).style.strokeDasharray = `${Math.max(0.01, 100 - car.windows[w])} 200`;
+    $("win-" + w).style.opacity = car.windows[w] >= 100 ? 0 : 1; $("open-" + w).textContent = car.windows[w] ? car.windows[w] + " %" : "";
+  }
+  $("sunroof").style.height = Math.max(0, 30 * (1 - car.windows.sunroof / 100)) + "px"; $("sunroof-text").textContent = car.windows.sunroof ? "" : "roof";
+  $("trunk").style.transform = car.trunk ? "translateY(22px)" : ""; $("trunk-text").textContent = car.trunk ? "boot open" : "boot";
+  for (const g of ["front", "rear"]) $("heat-" + g).style.opacity = car.defrost[g] ? 1 : 0;
+  card("climate", car.climate ? "on" : "off"); card("media", (car.playing ? "▶ " : "❚❚ ") + car.media);
+  card("volume", car.muted ? "muted" : car.volume + " %"); card("navigation", car.destination ? "→ " + car.destination : "no destination");
+  card("phone", car.call ? "calling " + car.call : "–"); card("alarms", car.alarms.join(", ") || "none"); card("events", car.events.join(", ") || "empty");
+  card("screen", car.screen || "–");
+  $("speed").value = car.speed; $("speed-text").textContent = car.speed + " km/h"; $("lock").checked = car.child_lock;
+}
+function show(r) {
+  $("result").className = r.error ? "" : r.action; $("details").hidden = !!r.error;
+  $("what").textContent = r.error ? "No answer" : { run:"The car acts", ask:"The car asks", refuse:"The car does nothing" }[r.action];
+  $("reply").textContent = r.error || r.reply;
+  if (!r.error) {
+    $("heard").textContent = r.heard; $("answer").textContent = r.answer; $("reason").textContent = REASONS[r.reason]; $("ms").textContent = r.ms + (live ? " ms on this computer" : " ms on the processor of my laptop");
+    $("sure").innerHTML = `<span class="bar"><i style="width:${100 * r.sure}%"></i><b style="left:${100 * r.threshold}%"></b></span>`;
+    $("sure").append(`${(100 * r.sure).toFixed(1)} % (acts from ${(100 * r.threshold).toFixed(0)} %)`);
+  }
+  draw(r.car);
+}
+async function say(text) { $("text").value = text; show(await post("/say", { text })); }
+
+$("form").onsubmit = e => { e.preventDefault(); if ($("text").value.trim()) say($("text").value); };
+$("speed").oninput = async e => draw((await post("/car", { speed:+e.target.value })).car);
+$("lock").onchange = async e => draw((await post("/car", { child_lock:e.target.checked })).car);
+$("reset").onclick = async () => { before = {}; draw((await post("/car", { reset:true })).car); };
+
+(async () => {
+  const start = await fetch("/start").then(r => r.json()), all = Object.values(start.examples).flat();
+  live = start.live; $("mode").textContent = live ? "the model runs on this computer" : "saved answers of the model (examples only)";
+  for (const [name, list] of Object.entries(start.examples)) {
+    const title = document.createElement("h2"), box = document.createElement("div"); title.textContent = name; box.className = "examples";
+    for (const text of list) { const b = document.createElement("button"); b.type = "button"; b.textContent = text; b.onclick = () => say(text); box.append(b); }
+    $("groups").append(title, box);
+  }
+  draw(start.car);
+  // For the pictures in the README: ?play=0,8,3 says these examples one after the other; &typed=5 only writes the next one.
+  const query = new URLSearchParams(location.search);
+  if (query.has("play")) {
+    document.body.classList.add("still"); before = {}; draw((await post("/car", { reset:true, speed:+(query.get("speed") || 0) })).car);
+    for (const n of query.get("play").split(",").filter(Boolean)) await say(all[+n]);
+    if (query.has("typed")) $("text").value = all[+query.get("typed")].slice(0, +(query.get("letters") || 200));
+  }
+  document.body.dataset.ready = "yes";
+})();
+</script>
+</body>
+</html>
