@@ -1,0 +1,18 @@
+{
+ "peft_type": "LORA",
+ "task_type": "CAUSAL_LM",
+ "base_model_name_or_path": "ibm-granite/granite-4.0-350m",
+ "r": 16,
+ "lora_alpha": 32,
+ "target_modules": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "input_linear",
+  "output_linear"
+ ],
+ "lora_dropout": 0.0,
+ "bias": "none",
+ "inference_mode": true
+}

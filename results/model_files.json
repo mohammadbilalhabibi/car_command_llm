@@ -1,0 +1,47 @@
+{
+ "car-350m-f16.gguf": {
+  "bytes": 708439136,
+  "sha256": "9b8443474729716ca2834c50db7cb9b22659b7f8dcc6e26164449bd8ea89a170",
+  "run": "third",
+  "step": 3060,
+  "of": 3060,
+  "training data": "78829b3063b2492299c8dd82c992ad49f6021b32f730a189b4e35bc9a5623ac6",
+  "adapter": "188155ffd891d503874df86d7694fd0bdb6e982c0ebe32025a5993d509a1ab1d"
+ },
+ "car-350m-Q8_0.gguf": {
+  "bytes": 378142208,
+  "sha256": "372579fd4051ccf185663affa35c1ed9876c6ecdac1059d187b52a5c7b71afd1",
+  "run": "third",
+  "step": 3060,
+  "of": 3060,
+  "training data": "78829b3063b2492299c8dd82c992ad49f6021b32f730a189b4e35bc9a5623ac6",
+  "adapter": "188155ffd891d503874df86d7694fd0bdb6e982c0ebe32025a5993d509a1ab1d"
+ },
+ "car-350m-Q4_K_M.gguf": {
+  "bytes": 236989952,
+  "sha256": "d856ffeec0d8c1bb1b0f62382b0aeffbd76993be67735ef40f3e88c23b8ff91b",
+  "run": "third",
+  "step": 3060,
+  "of": 3060,
+  "training data": "78829b3063b2492299c8dd82c992ad49f6021b32f730a189b4e35bc9a5623ac6",
+  "adapter": "188155ffd891d503874df86d7694fd0bdb6e982c0ebe32025a5993d509a1ab1d"
+ },
+ "act-only-350m-f16.gguf": {
+  "bytes": 708439136,
+  "sha256": "3069f25eff78b4add0b444c70bb8b14aeb5a51f94f31943134e0cbdf2c1e42c1",
+  "run": "act_only",
+  "step": 1786,
+  "of": 1786,
+  "training data": "78829b3063b2492299c8dd82c992ad49f6021b32f730a189b4e35bc9a5623ac6",
+  "adapter": "f3c2e11adf16559848ae703ce5b57dbe1503a7ddbd5bf83d45deb35b2968f9aa"
+ },
+ "act-only-350m-Q4_K_M.gguf": {
+  "bytes": 236989952,
+  "sha256": "553c602e0859e4fed8ed043ccceaa4d19387b32026d0153cb2aafda0be99a2a0",
+  "run": "act_only",
+  "step": 1786,
+  "of": 1786,
+  "training data": "78829b3063b2492299c8dd82c992ad49f6021b32f730a189b4e35bc9a5623ac6",
+  "adapter": "f3c2e11adf16559848ae703ce5b57dbe1503a7ddbd5bf83d45deb35b2968f9aa"
+ }
+}
