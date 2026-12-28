@@ -1,0 +1,40 @@
+{
+ "own grammar": {
+  "uncertain": {
+   "sentences": 213,
+   "right command, model alone": 68,
+   "right command, with the second reader": 185,
+   "done at once, because both agree": 40,
+   "done at once, and it was wrong": 0
+  },
+  "declined": {
+   "sentences": 230,
+   "now a question or an answer": 45,
+   "now the right command": 38
+  },
+  "certain": {
+   "sentences": 388,
+   "now a question": 13,
+   "now a question, and the model was wrong": 13
+  }
+ },
+ "people": {
+  "uncertain": {
+   "sentences": 70,
+   "right command, model alone": 43,
+   "right command, with the second reader": 44,
+   "done at once, because both agree": 6,
+   "done at once, and it was wrong": 0
+  },
+  "declined": {
+   "sentences": 589,
+   "now a question or an answer": 11,
+   "now the right command": 3
+  },
+  "certain": {
+   "sentences": 323,
+   "now a question": 8,
+   "now a question, and the model was wrong": 0
+  }
+ }
+}

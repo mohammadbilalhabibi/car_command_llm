@@ -22,6 +22,7 @@ SECTIONS = (("**Short answer:**", "## Results"), ("### How the threshold was cho
             ("Both systems answer the same sentences.", "### Almost the same sentence"),
             ("### What I learned", "### What would a mistake do?"),
             ("### Which traps work?", "### Which part does what?"), ("### Speed and memory", "## How it works"),
+            ("6. **Conversation, only in the demo.**", "<summary>All 24 functions</summary>"),
             ("- It needs the threshold:", "- It can be very sure and wrong."))
 NUMBER = re.compile(r"(p < )?(\d+(?:,\d{3})*(?:\.\d+)?)( %)?")
 MEASURED = re.compile(r"\d[\d.,]* ?(?:%|ms\b|MB\b)|p [<=] [\d.]+")
@@ -86,7 +87,7 @@ def problems(text: str, results: dict, lines: list[list[str]]) -> list[str]:
 def check(text: str) -> None:
     """Stops with a list of all problems."""
     results = {name: json.loads((RESULTS / f"{name}.json").read_text(encoding="utf-8"))
-               for name in ("scores", "speed", "words", "patterns")}
+               for name in ("scores", "speed", "words", "patterns", "stored_prompt", "second_reader")}
     results["load"] = [run["processor load by other programs"] for runs in results["speed"]["systems"].values() for run in runs]
     results["load"] = {"lowest": min(results["load"]), "highest": max(results["load"])}
     results["speed"] = middle_values(results["speed"])

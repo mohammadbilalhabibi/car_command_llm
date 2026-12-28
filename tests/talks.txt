@@ -1,0 +1,3778 @@
+# Commands in own words
+> Mach das Fenster hinten links halb auf
+Okay, ich öffne das Fenster hinten links auf 50 Prozent.
+> Könntest du bitte die Musik etwas leiser machen?
+Okay, ich stelle den Ton leiser.
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Etwas dunkler
+Soll ich das Innenlicht dunkler stellen? [Ja/Nein]
+> Play something by Coldplay
+Okay, I'll play Coldplay.
+> Ruf meinen Bruder an
+Soll ich deinen Bruder anrufen? [Ja/Nein]
+
+> Play some jazz
+Okay, I'll play jazz.
+> Louder please
+Okay, I'll turn up the volume.
+> Pause the music
+Okay, I'll pause the music.
+> Play
+Okay, I'll play music.
+> Next song
+Okay, I'll play the next track.
+
+> I want to go to Hamburg
+Okay, I'll start the navigation: Hamburg.
+> Actually, take me to Berlin
+Okay, I'll start the navigation: Berlin.
+
+> Heckscheibe frei machen
+Soll ich die Heckscheibe frei machen? [Ja/Nein]
+> Fenster zu
+Das ist schon so: Das Fahrerfenster ist zu.
+> Sitzheizung auf Stufe 2
+Okay, ich stelle die Sitzheizung beim Fahrer auf Stufe 2.
+> Kofferraum auf
+Okay, ich öffne den Kofferraum.
+> Licht auf Rot
+Okay, ich stelle das Innenlicht auf Rot.
+
+> Take me home
+Okay, I'll start the navigation: home.
+> Ich möchte nach Hause
+Soll ich die Navigation starten: nach Hause? [Ja/Nein]
+> Set a timer for 10 minutes
+Shall I set an alarm: 10 minutes? [Yes/No]
+> Volume 50
+Okay, I'll set the volume to 50 percent.
+> Shut up
+Okay, I'll mute the sound.
+
+> Trag morgen Friseur ein
+Soll ich in den Kalender eintragen: Friseur, morgen? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Friseur, morgen.
+> Was steht morgen an?
+Im Kalender steht: Friseur (morgen).
+
+> waermer bitte
+Okay, ich stelle die Temperatur höher.
+> oeffne das schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+
+> Mach das rechte Fenster auf
+Soll ich das Beifahrerfenster öffnen? [Ja/Nein]
+> Ja
+Okay, ich öffne das Beifahrerfenster.
+
+> nicht so laut
+Soll ich den Ton leiser stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle den Ton leiser.
+
+> Klimaanlage kälter
+Soll ich die Temperatur niedriger stellen? [Ja/Nein]
+
+> Navigate home
+Shall I start the navigation: home? [Yes/No]
+
+> Keine Musik
+Soll ich die Wiedergabe beenden? [Ja/Nein]
+
+> no music
+Okay, I'll stop the music.
+
+> Can you play something?
+Shall I play something? [Yes/No]
+
+> Spiel etwas
+Soll ich etwas spielen? [Ja/Nein]
+
+> Can we turn on the light?
+Okay, I'll turn on the cabin light.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+
+> Kann ich Musik hören?
+Okay, ich spiele Musik.
+
+> Lautstärke auf maximum
+Soll ich den Ton auf das Maximum stellen? [Ja/Nein]
+
+> Kill the music
+Okay, I'll stop the music.
+
+> Reduce the music
+Okay, I'll turn down the volume.
+
+> Weniger Musik
+Okay, ich stelle den Ton leiser.
+
+> Increase the music
+Okay, I'll turn up the volume.
+
+> Play no music
+Shall I stop the music? [Yes/No]
+
+> Spiel bitte keine Musik
+Soll ich die Wiedergabe beenden? [Ja/Nein]
+
+> At 20 percent open the window
+Okay, I'll open the driver's window to 20 percent.
+
+> Um 2 Grad wärmer
+Okay, ich stelle die Temperatur um 2 Grad höher.
+
+> Mach mal das Licht an, wenn es dir nichts ausmacht
+Okay, ich schalte das Innenlicht ein.
+
+> Turn on the seat heating just in case
+Okay, I'll turn on the seat heating for the driver.
+
+> Put the fan in the back on min
+Okay, I'll set the fan to the minimum in the back.
+
+> Play the daily podcast
+Okay, I'll play a podcast.
+
+> Hey, can I open the window?
+Shall I open the driver's window? [Yes/No]
+
+> Can the sunroof be opened?
+Shall I open the sunroof? [Yes/No]
+
+> Wir brauchen kein Licht mehr
+Soll ich das Innenlicht heller stellen? [Ja/Nein]
+
+> Open the window two thirds
+Okay, I'll open the driver's window to 66 percent.
+
+> Mach das Fenster etwas auf
+Okay, ich öffne das Fahrerfenster einen Spalt.
+
+= windows {"driver": 100, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Mach das Fenster fast zu
+Okay, ich schließe das Fahrerfenster bis auf einen Spalt.
+
+> Set the light to red and 80 percent
+Okay, I'll set the cabin light to red and 80 percent everywhere.
+
+> Shut up
+Okay, I'll mute the sound.
+
+> Be quiet
+Okay, I'll mute the sound.
+
+> Genug Musik
+Soll ich die Wiedergabe beenden? [Ja/Nein]
+> Ja
+Okay, ich beende die Wiedergabe.
+
+> Kill the music
+Okay, I'll stop the music.
+> Yes
+Good. Anything else?
+
+> Call Dr. No
+Okay, I'll call Dr. No.
+
+> Spiel Nein Mann
+Okay, ich spiele Nein Mann.
+
+> I could open the window
+Shall I open the driver's window? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Fahr mich bitte heim
+Soll ich die Navigation starten: nach Hause? [Ja/Nein]
+
+> Set a third alarm for 9
+Okay, I'll set an alarm: 9.
+
+# The driver only says how it feels
+> Mir ist kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle die Temperatur höher.
+
+> It is too dark in here
+Shall I turn on the cabin light? [Yes/No]
+> Yes, please
+Okay, I'll turn on the cabin light.
+
+> I am still cold
+Shall I turn up the temperature? [Yes/No]
+
+> Die Scheibe ist beschlagen
+Soll ich die Scheiben frei machen? [Ja/Nein]
+
+> Hier stinkt es
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> The music is too loud
+Shall I turn down the volume? [Yes/No]
+
+> Mir ist langweilig
+Soll ich Musik spielen? [Ja/Nein]
+> Ja
+Okay, ich spiele Musik.
+
+> It's cold in here
+Shall I turn up the temperature? [Yes/No]
+> That's fine
+Okay, I'll turn up the temperature.
+
+> Is it too cold?
+Shall I turn up the temperature? [Yes/No]
+
+> Aber jetzt ist es zu kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+
+> Sollen wir das Fenster öffnen?
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> It is too loud
+Shall I turn down the volume? [Yes/No]
+> Yes, a bit
+Okay, I'll turn down the volume.
+
+> Mir ist zu warm
+Soll ich die Temperatur niedriger stellen? [Ja/Nein]
+> Ja, ein bisschen
+Okay, ich stelle die Temperatur niedriger.
+
+> Mir ist zu warm
+Soll ich die Temperatur niedriger stellen? [Ja/Nein]
+> Etwas
+Okay, ich stelle die Temperatur niedriger.
+
+> It is too loud
+Shall I turn down the volume? [Yes/No]
+> Yes, by a lot
+Okay, I'll turn down the volume.
+
+> It is cold
+Shall I turn up the temperature? [Yes/No]
+> Yes, a bit more
+Okay, I'll turn up the temperature.
+
+> It is cold
+Shall I turn up the temperature? [Yes/No]
+> Yes, two degrees
+Okay, I'll turn up the temperature by 2 degrees.
+
+> Mir ist kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+> Zwei Grad
+Soll ich die Temperatur um 2 Grad höher stellen? [Ja/Nein]
+
+> Mir ist kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+> Um 2 Grad
+Soll ich die Temperatur um 2 Grad höher stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle die Temperatur um 2 Grad höher.
+
+> It is cold
+Shall I turn up the temperature? [Yes/No]
+> 22 degrees
+Shall I set the temperature to 22 degrees? [Yes/No]
+> Yes
+Okay, I'll set the temperature to 22 degrees.
+
+> It is too loud
+Shall I turn down the volume? [Yes/No]
+> Yes, to 10
+Okay, I'll set the volume to 10 percent.
+
+> Zu laut
+Soll ich den Ton leiser stellen? [Ja/Nein]
+> Nicht viel
+Okay, dann mache ich nichts.
+
+> I hate this song
+Shall I play the next track? [Yes/No]
+> Yes
+Okay, I'll play the next track.
+
+> Das Lied gefällt mir nicht
+Soll ich den nächsten Titel spielen? [Ja/Nein]
+> Ja
+Okay, ich spiele den nächsten Titel.
+
+> Die Musik nervt
+Soll ich den nächsten Titel spielen? [Ja/Nein]
+> Nein, mach sie aus
+Okay, ich beende die Wiedergabe.
+
+> A bit loud
+Shall I turn down the volume? [Yes/No]
+> Yes
+Okay, I'll turn down the volume.
+
+> Ganz schön warm hier
+Soll ich die Temperatur niedriger stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle die Temperatur niedriger.
+
+> Boah ist das heiß hier
+Soll ich die Temperatur niedriger stellen? [Ja/Nein]
+
+= light {"driver": 50, "passenger": 50, "rear": 50}
+> It doesn't have to be so bright
+Shall I turn down the cabin light? [Yes/No]
+> Yes
+Okay, I'll turn down the cabin light.
+
+= light {"driver": 50, "passenger": 50, "rear": 50}
+> Too much light
+Shall I turn down the cabin light? [Yes/No]
+> Yes
+Okay, I'll turn down the cabin light.
+
+> Nice and warm in here
+Okay, I'll leave it like that.
+
+> Not loud enough
+Shall I turn up the volume? [Yes/No]
+> Yes
+Okay, I'll turn up the volume.
+
+> Frische Luft bitte
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+> Ja
+Okay, ich öffne das Fahrerfenster.
+
+> The fan is too strong
+Shall I turn down the fan? [Yes/No]
+> Yes
+Okay, I'll turn down the fan.
+
+> Turn on the seat heating
+Okay, I'll turn on the seat heating for the driver.
+> Max
+Okay, I'll set the seat heating to the maximum for the driver.
+> Thanks, that's too hot
+Shall I turn down the seat heating for the driver? [Yes/No]
+> Off
+Okay, I'll turn off the seat heating for the driver.
+
+> Mir ist kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+> Es ist nicht warm genug
+Okay, ich stelle die Temperatur höher.
+
+# What the car refuses
+> Stell die Temperatur auf 45 Grad
+Das geht nur von 16 bis 28.
+> 28
+Okay, ich stelle die Temperatur auf 28 Grad.
+
+> Set the temperature to 30 degrees
+That only works from 16 to 28.
+> Then 25
+Okay, I'll set the temperature to 25 degrees.
+
+= speed 50
+> Open the boot
+The boot only opens when the car stands still.
+
+= child_lock true
+> Open the rear left window
+The child lock is on.
+
+> Order me a pizza
+I do nothing. That was not a command, or I cannot do it.
+> Bestell mir eine Pizza
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+> Mach bitte nicht das Fenster auf
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+> Don't open the window
+I do nothing. That was not a command, or I cannot do it.
+> Lock the doors
+I do nothing. That was not a command, or I cannot do it.
+> Mach die Tür auf
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+> Start the engine
+This simulated car does not have that.
+> Schick Anna eine Nachricht
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Mach es 20 Grad wärmer
+Das ist zu viel. Es geht nur von 16 bis 28.
+> 25
+Okay, ich stelle die Temperatur auf 25 Grad.
+
+> Make it 20 degrees warmer
+That is too much. It only goes from 16 to 28.
+> 5
+Okay, I'll turn up the temperature by 5 degrees.
+
+> Stell die Temperatur auf -20 Grad
+Das geht nur von 16 bis 28.
+
+> Licht auf Braun
+Ich habe nur diese Farben: Rot, Grün, Blau, Gelb, Orange, Lila, Rosa und Weiß.
+> Blau
+Okay, ich stelle das Innenlicht auf Blau.
+
+> Make the light turquoise
+I only have these colours: red, green, blue, yellow, orange, purple, pink and white.
+
+> Fernlicht an
+Das hat dieses simulierte Auto nicht.
+> Mach die Scheibenwischer an
+Das hat dieses simulierte Auto nicht.
+> Is the engine running?
+This simulated car does not have that.
+
+> Turn on the seat heating in ten minutes
+I cannot plan anything, I can only do it right now. Shall I turn on the seat heating for the driver? [Yes/No]
+> Yes
+Okay, I'll turn on the seat heating for the driver.
+
+> Mach die Fenster erst auf, wenn wir stehen
+Ich kann nichts planen, das geht nur sofort. Soll ich alle Fenster öffnen? [Ja/Nein]
+> Nein
+Okay, dann mache ich nichts.
+
+> Set the temperature to 45 degrees
+That only works from 16 to 28.
+> Yes
+I did not ask anything. What can I do for you?
+
+> Turn the volume up by 200 percent
+That is too much. It only goes from 0 to 100.
+> 50
+Okay, I'll turn up the volume by 50 percent.
+
+> At 8 turn on the light
+I cannot plan anything, I can only do it right now. Shall I turn on the cabin light? [Yes/No]
+
+> Mach um 8 die Fenster zu
+Ich kann nichts planen, das geht nur sofort. Soll ich alle Fenster schließen? [Ja/Nein]
+
+> Um 8 das Licht an
+Ich kann nichts planen, das geht nur sofort. Soll ich das Innenlicht einschalten? [Ja/Nein]
+> Ja
+Okay, ich schalte das Innenlicht ein.
+
+> Get the sunroof open and set the temperature to 45
+That only works from 16 to 28.
+Shall I open the sunroof? [Yes/No]
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> 22
+Okay, I'll set the cabin light to 22 percent.
+
+> Get the sunroof open and set the temperature to 45
+That only works from 16 to 28.
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+> And 22 degrees
+Okay, I'll set the temperature to 22 degrees.
+
+> Set the temperature to 45 degrees
+That only works from 16 to 28.
+> Wie warm ist es hier drin?
+Innen sind es 21 Grad.
+
+> Make it 10 degrees warmer and then set it to 20 degrees
+Okay, I'll turn up the temperature by 10 degrees. That is the limit: It is 28 degrees inside.
+Okay, I'll set the temperature to 20 degrees.
+
+> Make it 20 degrees warmer
+That is too much. It only goes from 16 to 28.
+> A bit
+Shall I turn up the temperature? [Yes/No]
+
+> Don't wake me up at 7
+Shall I set an alarm: at 7? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Navigate not to Ulm
+I do not understand exceptions. Please tell me one by one what I should do.
+> To Bonn
+Shall I start the navigation: Bonn? [Yes/No]
+> Yes
+Okay, I'll start the navigation: Bonn.
+
+> We don't need the AC any more, switch it off
+Okay, I'll turn off the climate control.
+
+> Play Don't Stop Me Now
+Okay, I'll play Don't Stop Me Now.
+
+> Mach bitte nicht die Heizung an
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Nich so laut
+Soll ich den Ton leiser stellen? [Ja/Nein]
+
+> Nich so laut
+Soll ich den Ton leiser stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle den Ton leiser.
+
+> Hör auf, die Musik lauter zu machen
+Soll ich den Ton lauter stellen? [Ja/Nein]
+
+> Ich brauche es nicht wärmer
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+> Nein
+Okay, dann mache ich nichts.
+
+> Don't wake me up at 7
+Shall I set an alarm: at 7? [Yes/No]
+> I said don't wake me up at 7
+Okay, then I do nothing.
+> Which alarms are set?
+No alarm is set.
+
+> Weck mich nicht um 7
+Soll ich einen Wecker stellen: um 7? [Ja/Nein]
+> Nein, weck mich bitte nicht um 7
+Okay, dann mache ich nichts.
+
+> Open the boot in 5 min
+I cannot plan anything, I can only do it right now. Shall I open the boot? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Mach in 10 Min. das Licht aus
+Ich kann nichts planen, das geht nur sofort. Soll ich das Innenlicht ausschalten? [Ja/Nein]
+
+> Turn on the light in the evening
+I cannot plan anything, I can only do it right now. Shall I turn on the cabin light? [Yes/No]
+
+> Mach am Montag die Heizung an
+Ich kann nichts planen, das geht nur sofort. Soll ich die Heizung einschalten? [Ja/Nein]
+
+> Ruf Anna heute Nachmittag an
+Ich kann nichts planen, das geht nur sofort. Soll ich Anna anrufen? [Ja/Nein]
+
+> Open the window in case it gets hot
+I cannot plan anything, I can only do it right now. Shall I open the driver's window? [Yes/No]
+
+> Mach das Fenster auf, wenns warm wird
+Ich kann nichts planen, das geht nur sofort. Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> Play music but no rap
+I do not understand exceptions. Please tell me one by one what I should do.
+
+> Spiel Musik, aber keinen Schlager
+Ausnahmen verstehe ich nicht. Sag mir bitte einzeln, was ich machen soll.
+
+> Open all windows without the rear ones
+I do not understand exceptions. Please tell me one by one what I should do.
+
+> Licht an oder Fenster auf
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> Ruf Peter an
+Okay, ich rufe Peter an.
+> Leg nicht auf
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+> Leg auf
+Okay, ich lege auf.
+
+> Mach net lauter
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Play anything but country
+I do not understand exceptions. Please tell me one by one what I should do.
+
+> Open all the windows but the rear ones
+Okay, I'll open the front windows.
+
+> Mach alle Fenster ohne hinten auf
+Ausnahmen verstehe ich nicht. Sag mir bitte einzeln, was ich machen soll.
+
+> Turn off the light at 8:30
+I cannot plan anything, I can only do it right now. Shall I turn off the cabin light? [Yes/No]
+
+> Mach das Licht um halb neun aus
+Ich kann nichts planen, das geht nur sofort. Soll ich das Innenlicht ausschalten? [Ja/Nein]
+
+> Turn on the radio at 8
+I cannot plan anything, I can only do it right now. Shall I play the radio? [Yes/No]
+
+> Turn on the light every time I open the door
+I cannot plan anything, I can only do it right now. Shall I turn on the cabin light? [Yes/No]
+
+> Mach das Fenster auf, es sei denn, es regnet
+Ich kann nichts planen, das geht nur sofort. Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> Always turn on the light
+I cannot plan anything, I can only do it right now. Shall I turn on the cabin light? [Yes/No]
+
+> Turn on the light outside
+This simulated car does not have that.
+
+> Mach das Licht im Kofferraum an
+Das hat dieses simulierte Auto nicht.
+
+> Make the screen darker
+This simulated car does not have that.
+
+> Open the window on the other side
+Shall I open the driver's window? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Turn off the heating in the back
+Shall I turn off the heating? [Yes/No]
+
+> Mach die Heizung nur hinten aus
+Soll ich die Heizung ausschalten? [Ja/Nein]
+
+# Yes and no
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Sure thing
+Okay, I'll open the sunroof.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Open it
+Okay, I'll open the sunroof.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Nah
+Okay, then I do nothing.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Stop
+Okay, then I do nothing.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, cancel
+Okay, then I do nothing.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Not the sunroof
+Okay, then I do nothing.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja, mach mal
+Okay, ich öffne das Schiebedach.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Jawoll
+Okay, ich öffne das Schiebedach.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Nein, danke
+Okay, dann mache ich nichts.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Lieber doch nicht
+Okay, dann mache ich nichts.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Warte
+Okay, dann mache ich nichts.
+
+> Yes
+I did not ask anything. What can I do for you?
+
+> Nein
+Ich habe gerade nichts gefragt. Was soll ich machen?
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Shall I?
+Shall I open the sunroof? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, on her mobile
+Shall I open the sunroof? [Yes/No]
+
+> Klimaanlage
+Soll ich die Klimaanlage einschalten? [Ja/Nein]
+> Anmachen
+Das ist schon so: Die Klimaanlage ist an.
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> Yes
+Good. Anything else?
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> Stop
+Sorry. What should I do instead?
+
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Gut
+Schön. Was noch?
+> Nein, doch nicht
+Entschuldigung. Was soll ich stattdessen machen?
+
+> Trag morgen Friseur ein
+Soll ich in den Kalender eintragen: Friseur, morgen? [Ja/Nein]
+> Ja, trag das ein
+Okay, ich trage in den Kalender ein: Friseur, morgen.
+
+> Mach das rechte Fenster auf
+Soll ich das Beifahrerfenster öffnen? [Ja/Nein]
+> Ja, mach es auf
+Okay, ich öffne das Beifahrerfenster.
+
+> Mach das rechte Fenster auf
+Soll ich das Beifahrerfenster öffnen? [Ja/Nein]
+> Nein, das linke
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> Call Anna or Peter
+Shall I call Anna? [Yes/No]
+> Yes, Peter
+Shall I call Peter? [Yes/No]
+
+> Mach das Fenster auf oder zu
+Soll ich das Fahrerfenster schließen? [Ja/Nein]
+> Auf
+Okay, ich öffne das Fahrerfenster.
+
+> Set a timer for 10 minutes
+Shall I set an alarm: 10 minutes? [Yes/No]
+> Yes, a timer
+Okay, I'll set an alarm: 10 minutes.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, when we arrive
+I cannot plan anything, I can only do it right now. Shall I open the sunroof? [Yes/No]
+
+> Navigate home
+Shall I start the navigation: home? [Yes/No]
+> Yes, navigate there
+Okay, I'll start the navigation: home.
+
+> Do something with the music
+Shall I play music? [Yes/No]
+> Stop
+Okay, then I do nothing.
+
+> Add a meeting with Tom tomorrow at 9
+Shall I add to the calendar: meeting with Tom, tomorrow at 9? [Yes/No]
+> Add it
+Okay, I'll add to the calendar: meeting with Tom, tomorrow at 9.
+
+> Set an alarm for 7
+Okay, I'll set an alarm: 7.
+> Set an alarm for 8
+Okay, I'll set an alarm: 8.
+> Cancel the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> Both
+Okay, I'll delete all alarms.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, open the sunroof
+Okay, then I do nothing.
+
+> Call Anna
+Okay, I'll call Anna.
+> Yes, call her
+Good. Anything else?
+
+> Next song
+Okay, I'll play the next track.
+> Yes, the next one
+Okay, I'll play the next track.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Yes, turn on the light
+Good. Anything else?
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, tomorrow
+Okay, then I do nothing.
+
+> It is cold
+Shall I turn up the temperature? [Yes/No]
+> No, I am cold
+Okay, then I do nothing.
+
+> Next song
+Okay, I'll play the next track.
+> Yes, next song
+Okay, I'll play the next track.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Okay, thanks
+You are welcome.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> How do I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Open the sunroof
+Okay, I'll open the sunroof.
+
+> Darf ich das Schiebedach öffnen?
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Kann ich das Schiebedach öffnen?
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Öffne das Schiebedach
+Okay, ich öffne das Schiebedach.
+
+> How do I call Anna
+Shall I call Anna? [Yes/No]
+> Yes
+Okay, I'll call Anna.
+
+> Should I turn on the light
+Shall I turn on the cabin light? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Soll ich das Licht anmachen
+Soll ich das Innenlicht einschalten? [Ja/Nein]
+> Ja
+Okay, ich schalte das Innenlicht ein.
+
+> Hör auf, lauter zu machen
+Soll ich den Ton lauter stellen? [Ja/Nein]
+> Hör auf, lauter zu machen
+Okay, dann mache ich nichts.
+
+> How do I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> But how do I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+
+> Can I open the window?
+Shall I open the driver's window? [Yes/No]
+> Yes, but only a bit
+Okay, I'll open the driver's window a little.
+
+> Can I open the window?
+Shall I open the driver's window? [Yes/No]
+> Yes, and the sunroof
+Okay, I'll open the driver's window.
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Wait
+Okay, then I do nothing.
+
+> Lautstärke
+Soll ich den Ton lauter stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle den Ton lauter.
+
+# A yes or no with something more
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Only half
+Shall I open the sunroof to 50 percent? [Yes/No]
+> Yes
+Okay, I'll open the sunroof to 50 percent.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, but only half
+Okay, I'll open the sunroof to 50 percent.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, in five minutes
+I cannot plan anything, I can only do it right now. Shall I open the sunroof? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, and turn on the radio
+Okay, I'll open the sunroof.
+Okay, I'll play the radio.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, and the boot
+Okay, I'll open the sunroof.
+Shall I open the boot? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, open the window
+Okay, I'll open the driver's window.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, turn on the light
+Okay, I'll turn on the cabin light.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja, und mach das Licht an
+Okay, ich öffne das Schiebedach.
+Okay, ich schalte das Innenlicht ein.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja, aber mach zuerst das Licht an
+Okay, ich öffne das Schiebedach.
+Okay, ich schalte das Innenlicht ein.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Nein, das Fenster hinten rechts
+Soll ich das Fenster hinten rechts öffnen? [Ja/Nein]
+
+> Give Anna a ring
+Shall I call Anna? [Yes/No]
+> No, Peter
+Shall I call Peter? [Yes/No]
+> Yes
+Okay, I'll call Peter.
+
+> Ruf Anna an
+Okay, ich rufe Anna an.
+> Nicht Anna, Papa
+Soll ich Papa anrufen? [Ja/Nein]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Tell me a joke
+I do nothing. That was not a command, or I cannot do it.
+
+> Give Anna a ring
+Shall I call Anna? [Yes/No]
+> Yes, on her mobile
+Shall I call Anna? [Yes/No]
+
+> Add a meeting with Tom
+Shall I add to the calendar: meeting with Tom? [Yes/No]
+> Yes, tomorrow at 10
+Okay, I'll add to the calendar: meeting with Tom, tomorrow at 10.
+
+> Add a meeting with Tom
+Shall I add to the calendar: meeting with Tom? [Yes/No]
+> Tomorrow at 10 in the office
+Shall I add to the calendar: meeting with Tom, tomorrow at 10 in the office? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, do I need an umbrella?
+You want me to look up the weather. That does not work here, because this demo runs without the internet.
+
+> Give Anna a ring
+Shall I call Anna? [Yes/No]
+> To the airport
+Okay, I'll start the navigation: airport.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> A bit more
+Shall I open the sunroof a little? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, keep it closed
+Okay, then I do nothing.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, and what do I have to do today?
+Okay, I'll open the sunroof.
+If you mean the calendar: Your calendar is empty.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> The door
+Shall I open the boot? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, and make me a coffee
+Okay, I'll open the sunroof.
+(I cannot do the other part.)
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, and turn on the light
+Okay, I'll open the sunroof.
+Okay, I'll turn on the cabin light.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes and thank you
+Okay, I'll open the sunroof.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Ok, and the windows
+Okay, I'll open the sunroof.
+Shall I open all windows? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Ok, now call mum
+Okay, I'll call mum.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, the door
+Shall I open the boot? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> No, it's raining
+Okay, then I do nothing.
+
+> Schiebedach auf
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Nein danke, mir ist zu kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+
+> Give Anna a ring
+Shall I call Anna? [Yes/No]
+> Not Anna, Peter
+Shall I call Peter? [Yes/No]
+> Yes
+Okay, I'll call Peter.
+
+> Schiebedach auf
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Wie weit komme ich noch?
+Du kommst noch 420 Kilometer weit.
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+(Ein fester Wert, denn das Auto ist nur simuliert.)
+> Ja
+Okay, ich öffne das Schiebedach.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> How warm is it in here?
+It is 21 degrees inside.
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> ?
+I cannot read any words in this.
+> Yes
+Okay, I'll open the sunroof.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Hello
+Hello! What can I do for you?
+Shall I open the sunroof? [Yes/No]
+> Never mind
+Okay, then I do nothing.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja, und das Fenster
+Okay, ich öffne das Schiebedach.
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, make me a coffee
+Okay, I'll open the sunroof.
+(I cannot do the other part.)
+
+> Get the sunroof open and set the temperature to 30
+That only works from 16 to 28.
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+> 22
+Okay, I'll set the temperature to 22 degrees.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, all the way
+Okay, I'll open the sunroof.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja, ganz
+Okay, ich öffne das Schiebedach.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, but only a bit
+Okay, I'll open the sunroof a little.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> A bit
+Okay, I'll open the sunroof a little.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, but not all the way
+Okay, I'll open the sunroof to 80 percent.
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Nicht ganz
+Okay, ich öffne das Schiebedach auf 80 Prozent.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes, the passenger's window
+Shall I open the passenger's window? [Yes/No]
+
+> Fahr nach Köln
+Soll ich die Navigation starten: Köln? [Ja/Nein]
+> Ja, und spiel Musik
+Okay, ich starte die Navigation: Köln.
+Okay, ich spiele Musik.
+
+> It is cold
+Shall I turn up the temperature? [Yes/No]
+> Yes, and set it to 23
+Okay, I'll set the temperature to 23 degrees.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> When we arrive, turn on the light
+I cannot plan anything, I can only do it right now. Shall I turn on the cabin light? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> When we arrive, open the sunroof
+I cannot plan anything, I can only do it right now. Shall I open the sunroof? [Yes/No]
+
+> Öffne das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja, aber erst später
+Ich kann nichts planen, das geht nur sofort. Soll ich das Schiebedach öffnen? [Ja/Nein]
+
+> Fahr nach Köln
+Soll ich die Navigation starten: Köln? [Ja/Nein]
+> Nein, Park Hotel
+Soll ich die Navigation starten: Park Hotel? [Ja/Nein]
+
+> Add a meeting with Tom tomorrow at 9
+Shall I add to the calendar: meeting with Tom, tomorrow at 9? [Yes/No]
+> Yes, on Friday with Anna
+Shall I add to the calendar: meeting with Anna, Friday at 9? [Yes/No]
+
+> Remind me to call Anna tomorrow
+Shall I add to the calendar: call Anna, tomorrow? [Yes/No]
+> Call Peter
+Shall I add to the calendar: Call Peter, tomorrow? [Yes/No]
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Turn on the light, no, the radio
+Okay, I'll play the radio.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Open the window, no, leave it
+Okay, then I do nothing.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Are the headlights on?
+This simulated car does not have that.
+Shall I open the sunroof? [Yes/No]
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Turn on the light and open the window
+Okay, I'll turn on the cabin light.
+Okay, I'll open the driver's window.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> No, turn on the light and play some jazz
+Okay, I'll turn on the cabin light.
+Okay, I'll play jazz.
+
+# Something is missing
+> Navigiere mich
+Wohin soll ich navigieren?
+> Nach München
+Okay, ich starte die Navigation: München.
+
+> Navigiere mich
+Wohin soll ich navigieren?
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+
+> Navigate
+Where do you want to go?
+> To the beach, please
+Okay, I'll start the navigation: beach.
+
+> Navigate
+Where do you want to go?
+> I don't know yet
+Okay, then I do nothing.
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Morgen
+Für wann soll ich den Wecker stellen?
+> Um 7
+Okay, ich stelle einen Wecker: morgen um 7.
+
+> Stell einen Wecker
+Für wann soll ich den Wecker stellen?
+> Morgen früh
+Für wann soll ich den Wecker stellen?
+> Um halb sieben
+Okay, ich stelle einen Wecker: morgen früh um halb sieben.
+
+> Set an alarm
+What time should the alarm be?
+> For half past six
+Okay, I'll set an alarm: half past six.
+
+> Change the temperature in the back
+How warm should it be?
+> 22
+Okay, I'll set the temperature to 22 degrees in the back.
+
+> Ändere die Temperatur beim Beifahrer
+Wie warm soll es sein?
+> Auf 23 Grad
+Okay, ich stelle die Temperatur beim Beifahrer auf 23 Grad.
+
+> Change the temperature
+How warm should it be?
+> Higher
+Okay, I'll turn up the temperature.
+
+> Change the temperature
+How warm should it be?
+> 45
+That only works from 16 to 28.
+
+> Change the volume
+How loud should it be?
+> To 40 percent
+Okay, I'll set the volume to 40 percent.
+
+> Change the fan in the back
+Which level for the fan?
+> 5
+Okay, I'll set the fan to level 5 in the back.
+
+> Klima
+Soll die Klimaanlage an oder aus?
+> An bitte
+Das ist schon so: Die Klimaanlage ist an.
+
+> Fenster
+Soll ich das Fenster öffnen oder schließen?
+> Schließen bitte
+Das ist schon so: Das Fahrerfenster ist zu.
+
+> Set an alarm
+What time should the alarm be?
+> Tomorrow morning
+What time should the alarm be?
+> Six thirty
+Okay, I'll set an alarm: tomorrow morning six thirty.
+
+> Stell einen Wecker
+Für wann soll ich den Wecker stellen?
+> Morgen um 7:30 Uhr
+Okay, ich stelle einen Wecker: morgen um 7:30 Uhr.
+
+> Stell einen Wecker für morgen
+Für wann soll ich den Wecker stellen?
+> Um 7
+Okay, ich stelle einen Wecker: morgen um 7.
+
+> Wake me up
+What time should the alarm be?
+> In the morning
+What time should the alarm be?
+> At six
+Okay, I'll set an alarm: in the morning at six.
+
+> Trag einen Termin ein
+Was soll ich eintragen?
+> Zahnarzt morgen um 10
+Okay, ich trage in den Kalender ein: Zahnarzt, morgen um 10.
+
+> Add an appointment
+What should I put into the calendar?
+> Tomorrow at 10
+What should I put into the calendar?
+> Dentist
+Shall I add to the calendar: Dentist, tomorrow at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: Dentist, tomorrow at 10.
+
+> Add an appointment
+What should I put into the calendar?
+> Call Anna
+Shall I add to the calendar: Call Anna? [Yes/No]
+
+> Add an appointment
+What should I put into the calendar?
+> Do I need an umbrella?
+You want me to look up the weather. That does not work here, because this demo runs without the internet.
+What should I put into the calendar?
+
+> Call somebody
+Who should I call?
+> Mum
+Okay, I'll call Mum.
+
+> Stell die Temperatur auf 45 Grad
+Das geht nur von 16 bis 28.
+> Um 7
+Das geht nur von 16 bis 28.
+
+> Set the temperature to 30 degrees
+That only works from 16 to 28.
+> Why?
+I do not know that. I only know this car and the time.
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Bitte nicht so früh
+Für wann soll ich den Wecker stellen?
+> Um 9
+Okay, ich stelle einen Wecker: um 9.
+
+> Navigate
+Where do you want to go?
+> Where are we?
+I do not know that. I only know this car and the time.
+
+> Navigate
+Where do you want to go?
+> What?
+Where do you want to go?
+> To Munich
+Okay, I'll start the navigation: Munich.
+
+> Navigiere mich
+Wohin soll ich navigieren?
+> Mir ist kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+
+> Mach einen Termin
+Was soll ich eintragen?
+> Navigiere nach Ulm
+Okay, ich starte die Navigation: Ulm.
+
+> Navigate
+Where do you want to go?
+> Somewhere nice
+Where do you want to go?
+
+> Navigate
+Where do you want to go?
+> Tomorrow
+Where do you want to go?
+
+> Add an appointment
+What should I put into the calendar?
+> Where are we?
+What should I put into the calendar?
+
+> Add an appointment
+What should I put into the calendar?
+> Dentist tomorrow
+Okay, I'll add to the calendar: Dentist, tomorrow.
+
+> Call somebody
+Who should I call?
+> My mother
+Okay, I'll call your mother.
+
+> Navigate
+Where do you want to go?
+> That is really none of your business
+Where do you want to go?
+
+> Stell die Temperatur ein
+Wie warm soll es sein?
+> Lauter
+Okay, ich stelle den Ton lauter.
+
+> Add an appointment
+What should I put into the calendar?
+> What do I have to do today?
+If you mean the calendar: Your calendar is empty.
+What should I put into the calendar?
+
+> Set the temperature
+How warm should it be?
+> In the back
+How warm should it be?
+> 22
+Okay, I'll set the temperature to 22 degrees in the back.
+> A bit more
+Okay, I'll turn up the temperature in the back.
+
+> Navigate
+Where do you want to go?
+> Okay, to Berlin
+Okay, I'll start the navigation: Berlin.
+
+> Change the fan
+Which level for the fan?
+> 50 percent
+Okay, I'll set the fan to 50 percent.
+
+> Change the temperature for the driver and the passenger
+How warm should it be?
+> 22
+For which place in the car exactly?
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Mach es um 8
+Okay, ich stelle einen Wecker: um 8.
+
+> Navigate
+Where do you want to go?
+> The weather is nice today
+Where do you want to go?
+> To Munich
+Okay, I'll start the navigation: Munich.
+
+> Trag etwas in den Kalender ein
+Was soll ich eintragen?
+> Anna anrufen
+Soll ich in den Kalender eintragen: Anna anrufen? [Ja/Nein]
+
+> Navigate
+Where do you want to go?
+> Park Hotel
+Shall I start the navigation: Park Hotel? [Yes/No]
+
+> Navigate
+Where do you want to go?
+> Order pizza
+I do nothing. That was not a command, or I cannot do it.
+
+> Navigate
+Where do you want to go?
+> Yes, turn on the radio
+Okay, I'll play the radio.
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Um 9
+Okay, ich stelle einen Wecker: um 9.
+
+> Call her
+Who should I call?
+> Anna
+Shall I call Anna? [Yes/No]
+
+> Can you call her?
+Who should I call?
+
+> Ruf ihn an
+Wen soll ich anrufen?
+> Peter
+Soll ich Peter anrufen? [Ja/Nein]
+
+> Turn on the light and call her
+Okay, I'll turn on the cabin light.
+Who should I call?
+
+> Change the volume
+How loud should it be?
+> It is too loud
+Okay, I'll turn down the volume.
+
+> Change the volume
+How loud should it be?
+> The light
+How should the light be?
+
+> Navigate
+Where do you want to go?
+> Call Anna
+Okay, I'll call Anna.
+
+> Wake me up
+What time should the alarm be?
+> At 7 then
+Okay, I'll set an alarm: at 7.
+
+> Set an alarm
+What time should the alarm be?
+> The usual
+What time should the alarm be?
+
+> Navigate
+Where do you want to go?
+> The place where we were last summer
+Where do you want to go?
+
+> Call
+Who should I call?
+> Tomorrow
+Who should I call?
+
+> Call someone
+Who should I call?
+> Anna, no, Peter
+Okay, I'll call Peter.
+
+> Set the temperature
+How warm should it be?
+> 22, no, 23
+Okay, I'll set the temperature to 23 degrees.
+
+> Navigate
+Where do you want to go?
+> Bonn, no, Ulm
+Shall I start the navigation: Ulm? [Yes/No]
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Um 7, quatsch, um 8
+Okay, ich stelle einen Wecker: um 8.
+
+> Set an alarm
+What time should the alarm be?
+> Rammstein
+Shall I set an alarm: Rammstein? [Yes/No]
+
+> Add an appointment
+What should I put into the calendar?
+> Turn off the light at home
+Shall I add to the calendar: Turn off the light at home? [Yes/No]
+
+> Navigiere mich
+Wohin soll ich navigieren?
+> Das war gestern wirklich ein sehr schöner Film mit Anna
+Wohin soll ich navigieren?
+
+> Set the temperature
+How warm should it be?
+> Low
+Okay, I'll set the temperature to the minimum.
+
+> Change the volume
+How loud should it be?
+> A bit
+How loud should it be?
+
+> Set an alarm
+What time should the alarm be?
+> At 7 or 8
+Shall I set an alarm: at 7 or 8? [Yes/No]
+
+> Set the temperature
+How warm should it be?
+> 22 and turn on the light
+Okay, I'll set the temperature to 22 degrees.
+Okay, I'll turn on the cabin light.
+
+> Add an appointment
+What should I put into the calendar?
+> Mum and dad
+Shall I add to the calendar: Mum and dad? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: Mum and dad.
+> What is on my calendar?
+Your whole calendar: Mum and dad.
+
+> Call
+Who should I call?
+> Everyone but Anna
+I do not understand exceptions. Please tell me one by one what I should do.
+
+> Navigate
+Where do you want to go?
+> Not Ulm but Bonn
+Shall I start the navigation: Bonn? [Yes/No]
+> Yes
+Okay, I'll start the navigation: Bonn.
+
+> Wake me up
+What time should the alarm be?
+> At 25 o'clock
+What time should the alarm be?
+> At 7
+Okay, I'll set an alarm: at 7.
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Morgen
+Für wann soll ich den Wecker stellen?
+> Um 25 Uhr
+Für wann soll ich den Wecker stellen?
+> Um 7
+Okay, ich stelle einen Wecker: morgen um 7.
+
+> Stell den Wecker auf 25:00
+Für wann soll ich den Wecker stellen?
+
+> Can you call people?
+Who should I call?
+> Anna
+Shall I call Anna? [Yes/No]
+
+> Change the temperature
+How warm should it be?
+> Warm
+Okay, I'll turn up the temperature.
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Darf ich das Schiebedach öffnen? Und ist das Licht an?
+Das Innenlicht ist aus.
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+
+# The driver corrects what the car has done
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Nein, um 8
+Soll ich einen Wecker stellen: um 8? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 8.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 8.
+
+> Set an alarm for tomorrow at 7
+Okay, I'll set an alarm: tomorrow at 7.
+> No, on Friday
+Shall I set an alarm: Friday at 7? [Yes/No]
+> Yes
+Okay, I'll set an alarm: Friday at 7.
+> Which alarms are set?
+Your alarms: Friday at 7.
+
+> Navigate to the airport
+Okay, I'll start the navigation: airport.
+> No, to the station
+Shall I start the navigation: station? [Yes/No]
+> Yes
+Okay, I'll start the navigation: station.
+
+> Navigiere nach Hamburg
+Okay, ich starte die Navigation: Hamburg.
+> Nein, Berlin
+Soll ich die Navigation starten: Berlin? [Ja/Nein]
+> Ja
+Okay, ich starte die Navigation: Berlin.
+
+> Mach das Fenster hinten links auf
+Okay, ich öffne das Fenster hinten links.
+> Nein, hinten rechts
+Soll ich das Fenster hinten rechts öffnen? [Ja/Nein]
+
+> Open the rear left window
+Okay, I'll open the rear left window.
+> No, the right one
+Shall I open the rear right window? [Yes/No]
+
+> Mach das Fenster hinten links auf
+Okay, ich öffne das Fenster hinten links.
+> Nein, das Schiebedach
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+
+> Set the temperature to 22 degrees
+Okay, I'll set the temperature to 22 degrees.
+> No, 23
+Shall I set the temperature to 23 degrees? [Yes/No]
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> No, turn it off
+Okay, I'll turn off the cabin light.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> No, that's wrong
+Sorry. What should I do instead?
+
+> Play some jazz
+Okay, I'll play jazz.
+> No more music
+Okay, I'll stop the music.
+
+> Add a meeting with Tom tomorrow at 10
+Shall I add to the calendar: meeting with Tom, tomorrow at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, tomorrow at 10.
+> No, at 11
+Shall I add to the calendar: meeting with Tom, tomorrow at 11? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, tomorrow at 11.
+> No, with Anna
+Shall I add to the calendar: meeting with Anna, tomorrow at 11? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Anna, tomorrow at 11.
+> What's on my calendar?
+Your whole calendar: meeting with Anna (tomorrow at 11).
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, turn on the light
+Okay, I'll turn on the cabin light.
+> Which alarms are set?
+Your alarms: at 7.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, tell me a joke
+Sorry. What should I do instead?
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, at 7
+Sorry. What should I do instead?
+
+> Navigate to Berlin
+Okay, I'll start the navigation: Berlin.
+> I meant Hamburg
+Shall I start the navigation: Hamburg? [Yes/No]
+> Yes
+Okay, I'll start the navigation: Hamburg.
+
+> Navigate to Berlin
+Okay, I'll start the navigation: Berlin.
+> But fast
+I do nothing. That was not a command, or I cannot do it.
+> Or not
+I did not ask anything. What can I do for you?
+
+> Navigate to Berlin
+Okay, I'll start the navigation: Berlin.
+> But avoid the motorway
+I do nothing. That was not a command, or I cannot do it.
+
+> Navigiere nach Ulm
+Okay, ich starte die Navigation: Ulm.
+> Ich meinte Bonn
+Soll ich die Navigation starten: Bonn? [Ja/Nein]
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Actually no
+Sorry. What should I do instead?
+
+> Weck mich morgen um 6
+Okay, ich stelle einen Wecker: morgen um 6.
+> Lieber um 7
+Soll ich einen Wecker stellen: morgen um 7? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: morgen um 7.
+> Welche Wecker sind gestellt?
+Deine Wecker: morgen um 7.
+
+> Wake me up at six
+Okay, I'll set an alarm: at six.
+> Make it seven
+Shall I set an alarm: at seven? [Yes/No]
+
+> Remind me to buy milk
+Okay, I'll add to the calendar: buy milk.
+> Tomorrow
+Shall I add to the calendar: buy milk, tomorrow? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: buy milk, tomorrow.
+> What's in my calendar?
+Your whole calendar: buy milk (tomorrow).
+
+> Trag Zahnarzt morgen um 10 ein
+Soll ich in den Kalender eintragen: Zahnarzt, morgen um 10? [Ja/Nein]
+> Verschieb das auf Freitag
+Soll ich in den Kalender eintragen: Zahnarzt, Freitag um 10? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Zahnarzt, Freitag um 10.
+> Was steht im Kalender?
+Dein ganzer Kalender: Zahnarzt (Freitag um 10).
+
+> Wake me up at 8 pm
+Okay, I'll set an alarm: at 8 pm.
+> No, at 8 am
+Shall I set an alarm: at 8 am? [Yes/No]
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> No, not the light!
+Sorry. What should I do instead?
+
+> Remind me to buy milk
+Okay, I'll add to the calendar: buy milk.
+> Blue
+Shall I play Blue? [Yes/No]
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, at 8
+Shall I set an alarm: at 8? [Yes/No]
+> No, at 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 9.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Mach es doch schon um 6
+Soll ich einen Wecker stellen: um 6? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 6.
+
+> Navigiere nach Ulm
+Okay, ich starte die Navigation: Ulm.
+> Lieber nach Bonn
+Soll ich die Navigation starten: Bonn? [Ja/Nein]
+> Ja
+Okay, ich starte die Navigation: Bonn.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Weck mich um 8
+Okay, ich stelle einen Wecker: um 8.
+> Nein, um 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7, um 9.
+
+> Set an alarm for 7 am
+Okay, I'll set an alarm: 7 am.
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Move the alarm to 8
+Shall I set an alarm: at 8? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 8.
+> Which alarms are set?
+Your alarms: at 8.
+
+> Add a meeting with Tom tomorrow at 10
+Shall I add to the calendar: meeting with Tom, tomorrow at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, tomorrow at 10.
+> No, on Friday with Anna
+Shall I add to the calendar: meeting with Anna, Friday at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Anna, Friday at 10.
+> What's on my calendar?
+Your whole calendar: meeting with Anna (Friday at 10).
+
+> Stell die Temperatur auf 22, nein auf 23 Grad
+Soll ich die Temperatur auf 23 Grad stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle die Temperatur auf 23 Grad.
+
+> Mach lauter, äh leiser
+Okay, ich stelle den Ton leiser.
+
+> Set the temperature to 21 or 22
+Shall I set the temperature to 21 degrees? [Yes/No]
+> 22
+Shall I set the temperature to 22 degrees? [Yes/No]
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Which alarms are set?
+Your alarms: at 8.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, also wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Which alarms are set?
+Your alarms: at 7, at 8.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Stell noch einen Wecker auf 8
+Okay, ich stelle einen Wecker: 8.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7, 8.
+
+> Trag morgen Friseur ein
+Soll ich in den Kalender eintragen: Friseur, morgen? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Friseur, morgen.
+> Nein, trag morgen Zahnarzt ein
+Soll ich in den Kalender eintragen: Zahnarzt, morgen? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Zahnarzt, morgen.
+> Was steht im Kalender?
+Dein ganzer Kalender: Zahnarzt (morgen).
+
+> Remind me to call Anna
+Shall I add to the calendar: call Anna? [Yes/No]
+> No, to call Peter
+Shall I add to the calendar: call Peter? [Yes/No]
+
+> Erinnere mich an den Zahnarzt
+Okay, ich trage in den Kalender ein: Zahnarzt.
+> Nein, an den Friseur
+Soll ich in den Kalender eintragen: Friseur? [Ja/Nein]
+
+> Open the trunk
+Okay, I'll open the boot.
+> Yes, the trunk
+Good. Anything else?
+
+> Open the trunk
+Okay, I'll open the boot.
+> Not the trunk
+Sorry. What should I do instead?
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> Yes, but not now
+Sorry. What should I do instead?
+
+> Make it louder
+Okay, I'll turn up the volume.
+> Yes, louder
+Okay, I'll turn up the volume.
+
+> Play some jazz
+Okay, I'll play jazz.
+> No
+Sorry. What should I do instead?
+> Stop
+Okay, I'll stop the music.
+
+> Play some jazz
+Okay, I'll play jazz.
+> No, stop
+Okay, I'll stop the music.
+
+> Play some jazz
+Okay, I'll play jazz.
+> No, rock
+Okay, I'll play rock.
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> No, rather ...
+Sorry. What should I do instead?
+
+> Navigate to Munich
+Okay, I'll start the navigation: Munich.
+> No to Berlin
+Shall I start the navigation: Berlin? [Yes/No]
+
+> Ruf Mama an
+Okay, ich rufe Mama an.
+> Aber nein
+Entschuldigung. Was soll ich stattdessen machen?
+
+> Ruf Mama an
+Okay, ich rufe Mama an.
+> Aber ja
+Schön. Was noch?
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Move the appointment to 8
+I did not understand that.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Move the alarm to 8
+Shall I set an alarm: at 8? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 8.
+> Which alarms are set
+Your alarms: at 8.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, it is raining
+Sorry. What should I do instead?
+
+> Call Anna
+Okay, I'll call Anna.
+> No, Will Smith
+Shall I call Will Smith? [Yes/No]
+
+> Call Anna
+Okay, I'll call Anna.
+> No, someone else
+Sorry. What should I do instead?
+
+> Play Rammstein
+Okay, I'll play Rammstein.
+> No, tomorrow
+Sorry. What should I do instead?
+
+> The window, no, the sunroof
+Open or close the window?
+
+> Is the light on, no, the radio
+Okay, I'll play the radio.
+
+> How is the weather in Ulm, no, in Bonn
+You want me to look up the weather: Bonn. That does not work here, because this demo runs without the internet.
+
+> Turn on the light and set the temperature to 22, no, 23
+Okay, I'll turn on the cabin light.
+Shall I set the temperature to 23 degrees? [Yes/No]
+
+> Mach das Licht an und stell die Temperatur auf 22, nein, 23 Grad
+Okay, ich schalte das Innenlicht ein.
+Soll ich die Temperatur auf 23 Grad stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle die Temperatur auf 23 Grad.
+
+> Turn on the light and open the window, no, the sunroof
+Okay, I'll turn on the cabin light.
+Shall I open the sunroof? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Turn on the light and play music, no, wait
+Okay, then I do nothing.
+
+> Mach das Fenster auf und das Licht an, nein, lass es
+Okay, dann mache ich nichts.
+
+> Mach das Licht und das Radio an, nein, nur das Licht
+Soll ich das Innenlicht einschalten? [Ja/Nein]
+
+> Open all windows except the broken one, no, the sunroof
+Open or close the window?
+
+> Mach alle Fenster auf außer meinem, nein, doch alle
+Soll ich alle Fenster öffnen? [Ja/Nein]
+
+> Turn on all the lights except mine, no, leave it
+Okay, then I do nothing.
+
+> Open the window. No, wait
+Okay, then I do nothing.
+
+> Set an alarm for 7
+Okay, I'll set an alarm: 7.
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Set the alarm to 8 instead
+Okay, I'll set an alarm: 8.
+> Which alarms do I have?
+Your alarms: 8.
+
+> Wecker auf 7
+Okay, ich stelle einen Wecker: 7.
+> Stell den Wecker auf 8 um
+Okay, ich stelle einen Wecker: 8.
+> Welche Wecker habe ich?
+Deine Wecker: 8.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Only in the back
+Okay, I'll turn off the cabin light in the front.
+
+> Licht an
+Okay, ich schalte das Innenlicht ein.
+> Nur hinten
+Okay, ich schalte das Innenlicht vorne aus.
+
+> Open all windows
+Okay, I'll open all windows.
+> Only the rear ones
+Okay, I'll close the front windows.
+
+> Louder
+Okay, I'll turn up the volume.
+> Too much
+Okay, I'll turn down the volume.
+
+> Lauter
+Okay, ich stelle den Ton lauter.
+> Zu viel
+Okay, ich stelle den Ton leiser.
+
+# Two commands in one sentence
+> Close the window and turn off the radio
+It is like that already: The driver's window is closed.
+Okay, I'll stop the music.
+
+> Mach das Licht und die Musik aus
+Das ist schon so: Das Innenlicht ist aus.
+Okay, ich beende die Wiedergabe.
+
+> Turn off the radio and the light
+Okay, I'll stop the music.
+It is like that already: The cabin light is off.
+
+> Schalte die Sitzheizung ein und das Licht aus
+Okay, ich schalte die Sitzheizung beim Fahrer ein.
+Das ist schon so: Das Innenlicht ist aus.
+
+> Make it warmer and brighter
+Okay, I'll turn up the temperature.
+Okay, I'll turn up the cabin light.
+
+> Open the front and the rear windows
+Okay, I'll open the front windows.
+Okay, I'll open the rear windows.
+> Yes
+Good. Anything else?
+> No
+Sorry. What should I do instead?
+
+> Set the driver and passenger temperature to 22
+Okay, I'll set the temperature to 22 degrees for the driver.
+Shall I set the temperature to 22 degrees for the passenger? [Yes/No]
+
+> Navigate to Munich and play some rock music
+Okay, I'll start the navigation: Munich.
+Okay, I'll play music: rock.
+
+> Spiel Queen und mach das Fenster auf
+Okay, ich spiele Queen.
+Okay, ich öffne das Fahrerfenster.
+
+> Turn on the light, open the window and play some music
+Okay, I'll turn on the cabin light.
+Okay, I'll open the driver's window.
+Okay, I'll play music.
+
+> Open the window and make me a coffee
+Okay, I'll open the driver's window.
+(I cannot do the other part.)
+
+> Mach das Fenster auf und bestell mir eine Pizza
+Okay, ich öffne das Fahrerfenster.
+(Den anderen Teil kann ich nicht.)
+
+> Hallo, mach bitte das Licht an
+Okay, ich schalte das Innenlicht ein.
+
+> Stop the music and the navigation
+Okay, I'll stop the music.
+No destination is set.
+
+> Open my email account and check for new email
+I do nothing. That was not a command, or I cannot do it.
+
+> Navigiere nach Hause und spiel Musik
+Okay, ich spiele Musik.
+Soll ich die Navigation starten: nach Hause? [Ja/Nein]
+> Ja
+Okay, ich starte die Navigation: nach Hause.
+
+> Make the light and the music softer
+That is the limit: The cabin light is off.
+Okay, I'll turn down the volume.
+
+> Mach das Licht hinten rot und vorne blau
+Okay, ich stelle das Innenlicht hinten auf Rot.
+Okay, ich stelle das Innenlicht vorne auf Blau.
+
+> Set the temperature to 22 in the front and 20 in the back
+Okay, I'll set the temperature to 22 degrees in the front.
+Okay, I'll set the temperature to 20 degrees in the back.
+
+> Mach das Fenster hinten links auf und hinten rechts nur halb
+Okay, ich öffne das Fenster hinten links.
+Okay, ich öffne das Fenster hinten rechts auf 50 Prozent.
+
+> Alles öffnen
+Okay, ich öffne alle Fenster.
+Okay, ich öffne das Schiebedach.
+Okay, ich öffne den Kofferraum.
+> Close everything
+Okay, I'll close all windows.
+Okay, I'll close the sunroof.
+Okay, I'll close the boot.
+> Mach alles zu
+Das ist schon so: Alle Fenster sind zu.
+Das ist schon so: Das Schiebedach ist zu.
+Das ist schon so: Der Kofferraum ist zu.
+
+> Mach alle Fenster auf außer hinten links
+Okay, ich öffne die vorderen Fenster.
+Okay, ich öffne das Fenster hinten rechts.
+
+> Open all windows except the driver's
+Okay, I'll open the rear windows.
+Okay, I'll open the passenger's window.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Make the light and the music softer
+Okay, I'll turn down the cabin light.
+Okay, I'll turn down the volume.
+
+> Mach das Licht vorne rot und hinten aus
+Okay, ich stelle das Innenlicht vorne auf Rot.
+Soll ich das Innenlicht hinten ausschalten? [Ja/Nein]
+
+> Make the light in the front red and off in the back
+Okay, I'll set the cabin light to red in the front.
+It is like that already: The cabin light in the back is off.
+
+> Sitzheizung Fahrer 3 und Beifahrer aus
+Okay, ich stelle die Sitzheizung beim Fahrer auf Stufe 3.
+Das ist schon so: Die Sitzheizung beim Beifahrer ist aus.
+
+> Seat heating driver 3 and passenger off
+Okay, I'll set the seat heating to level 3 for the driver.
+It is like that already: The seat heating for the passenger is off.
+
+> Open the front windows halfway and close the rear ones
+Okay, I'll open the front windows to 50 percent.
+It is like that already: The rear windows are closed.
+
+> Fenster vorne halb auf und hinten zu
+Okay, ich öffne die vorderen Fenster auf 50 Prozent.
+Das ist schon so: Die hinteren Fenster sind zu.
+
+> Mach das linke Fenster zu und das rechte auf
+Das ist schon so: Das Fahrerfenster ist zu.
+Soll ich das Beifahrerfenster öffnen? [Ja/Nein]
+
+> Open the left and the right window
+Shall I open the driver's window? [Yes/No]
+(After that I will go on with the rest.)
+
+> Light blue in the front, red in the back
+Okay, I'll set the cabin light to blue in the front.
+Okay, I'll set the cabin light to red in the back.
+
+> Vorne Fenster auf, hinten zu
+Okay, ich öffne die vorderen Fenster.
+Das ist schon so: Die hinteren Fenster sind zu.
+
+> In the back turn off the light and in the front make it red
+It is like that already: The cabin light in the back is off.
+Shall I set the cabin light to red in the front? [Yes/No]
+
+> Temperatur auf 22 und beim Beifahrer 24
+Okay, ich stelle die Temperatur auf 22 Grad.
+Okay, ich stelle die Temperatur beim Beifahrer auf 24 Grad.
+
+> Mach die Fenster vorne auf, aber hinten nicht
+Okay, ich öffne die vorderen Fenster.
+
+> Open all windows except the broken one
+I do not understand exceptions. Please tell me one by one what I should do.
+
+> Increase the volume and the temperature
+Okay, I'll turn up the volume.
+Okay, I'll turn up the temperature.
+
+> Erhöhe die Lautstärke und die Temperatur
+Okay, ich stelle den Ton lauter.
+Okay, ich stelle die Temperatur höher.
+
+> Fahr die Fenster und das Schiebedach runter
+Okay, ich öffne alle Fenster.
+Okay, ich öffne das Schiebedach.
+
+> I want the light and the radio on
+Okay, I'll turn on the cabin light.
+Okay, I'll play the radio.
+
+> Ich will das Licht und das Radio an haben
+Okay, ich schalte das Innenlicht ein.
+Okay, ich spiele Radio.
+
+> Start the radio and the seat heating
+Okay, I'll play the radio.
+Okay, I'll turn on the seat heating for the driver.
+
+> Lower the volume, the temperature and the fan
+Okay, I'll turn down the volume.
+Okay, I'll turn down the temperature.
+Okay, I'll turn down the fan.
+
+> Leave the light and the radio on
+I do nothing. That was not a command, or I cannot do it.
+
+> Get the light and the music off
+It is like that already: The cabin light is off.
+Okay, I'll stop the music.
+
+> Mehr Licht und Musik
+Okay, ich stelle das Innenlicht heller.
+Okay, ich spiele Musik.
+
+> Roll down the windows and the sunroof
+Okay, I'll open all windows.
+Okay, I'll open the sunroof.
+
+> Turn on the light and set an alarm
+Okay, I'll turn on the cabin light.
+What time should the alarm be?
+> At 7
+Okay, I'll set an alarm: at 7.
+
+> What time is it, no, open the window
+Okay, I'll open the driver's window.
+
+> Set the temperature to 45, no, 22
+Shall I set the temperature to 22 degrees? [Yes/No]
+
+> Turn on the light, no, banana
+Shall I turn on the cabin light? [Yes/No]
+
+> Könntest du das Licht und das Radio ausmachen
+Das ist schon so: Das Innenlicht ist aus.
+Okay, ich beende die Wiedergabe.
+
+> What's the fuel level and range?
+The tank is 60 percent full.
+You can still drive 420 kilometres.
+(A fixed value, because the car is only simulated.)
+
+> Mach das Licht aus und die Tür auf
+Das ist schon so: Das Innenlicht ist aus.
+(Den anderen Teil kann ich nicht.)
+
+> Open the rear windows except the rear left one
+Okay, I'll open the rear right window.
+
+> Turn on the light, no, make me a coffee
+I do nothing. That was not a command, or I cannot do it.
+
+> Turn on the light except in the back
+Okay, I'll turn on the cabin light in the front.
+
+> At 8 turn on the light and play music
+I cannot plan anything, I can only do it right now. Shall I turn on the cabin light? [Yes/No]
+(After that I will go on with the rest.)
+> No
+Okay, then I do nothing.
+I cannot plan anything, I can only do it right now. Shall I play music? [Yes/No]
+
+> Mach um 8 das Licht und das Radio an
+Ich kann nichts planen, das geht nur sofort. Soll ich das Innenlicht einschalten? [Ja/Nein]
+(Danach geht es mit dem Rest weiter.)
+> Ja
+Okay, ich schalte das Innenlicht ein.
+Ich kann nichts planen, das geht nur sofort. Soll ich Radio spielen? [Ja/Nein]
+
+> Open the window. Or turn on the light
+Shall I open the driver's window? [Yes/No]
+
+> It's freezing this morning, turn on the seat heating
+Okay, I'll turn on the seat heating for the driver.
+
+> Musik aus, dann Anna anrufen, dann nach Hamburg navigieren
+Okay, ich beende die Wiedergabe.
+Okay, ich rufe Anna an.
+Okay, ich starte die Navigation: Hamburg.
+
+= windows {"driver": 100, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> First close the window, then turn on the light
+Okay, I'll close the driver's window.
+Okay, I'll turn on the cabin light.
+
+> Erst Licht an, dann Fenster auf
+Okay, ich schalte das Innenlicht ein.
+Okay, ich öffne das Fahrerfenster.
+
+> Seat heating on for me and the passenger
+Okay, I'll turn on the seat heating for the driver.
+Okay, I'll turn on the seat heating for the passenger.
+> Turn both off
+Okay, I'll turn off the seat heating in the front.
+
+> Sitzheizung vorne an
+Okay, ich schalte die Sitzheizung vorne ein.
+> Beide aus
+Okay, ich schalte die Sitzheizung vorne aus.
+
+= light {"driver": 50, "passenger": 50, "rear": 50}
+> Turn everything off
+Okay, I'll turn off the cabin light.
+Okay, I'll stop the music.
+It is like that already: The seat heating is off.
+Okay, I'll turn off the climate control.
+
+= light {"driver": 50, "passenger": 50, "rear": 50}
+> Mach alles aus
+Okay, ich schalte das Innenlicht aus.
+Okay, ich beende die Wiedergabe.
+Das ist schon so: Die Sitzheizung ist aus.
+Okay, ich schalte die Klimaanlage aus.
+
+> Call Tim and Lisa
+Shall I call Tim? [Yes/No]
+> No, Lisa
+Shall I call Lisa? [Yes/No]
+> Yes
+Okay, I'll call Lisa.
+
+# "And" does not always stand between two commands
+> Play rock and roll
+Okay, I'll play rock and roll.
+
+> Remind me to call Anna and close the window
+Shall I add to the calendar: call Anna and close the window? [Yes/No]
+
+> Erinnere mich daran, Milch und Brot zu kaufen
+Soll ich in den Kalender eintragen: Milch und Brot zu kaufen? [Ja/Nein]
+
+> Lass das Licht und die Musik an
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Navigate to the Fox and Hound
+Okay, I'll start the navigation: Fox and Hound.
+
+# "It" is the thing from the command before
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Turn it off again
+Okay, I'll turn off the cabin light.
+
+> Mach das Fenster hinten links auf
+Okay, ich öffne das Fenster hinten links.
+> Wieder zu
+Okay, ich schließe das Fenster hinten links.
+
+> Öffne das Fenster
+Okay, ich öffne das Fahrerfenster.
+> Mach es wieder zu
+Okay, ich schließe das Fahrerfenster.
+
+> Alle Fenster auf
+Okay, ich öffne alle Fenster.
+> Alle wieder zu
+Okay, ich schließe alle Fenster.
+
+> Seat heating on
+Okay, I'll turn on the seat heating for the driver.
+> Higher
+Okay, I'll turn up the seat heating for the driver.
+> Even higher
+Okay, I'll turn up the seat heating for the driver.
+> Off
+Okay, I'll turn off the seat heating for the driver.
+
+> Mach das Fenster hinten auf
+Okay, ich öffne die hinteren Fenster.
+> Wieder zumachen
+Okay, ich schließe die hinteren Fenster.
+
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Wieder ausmachen
+Okay, ich schalte das Innenlicht aus.
+
+> Make it warmer
+Okay, I'll turn up the temperature.
+> 23
+Okay, I'll set the temperature to 23 degrees.
+
+> Mach die Musik leiser
+Okay, ich stelle den Ton leiser.
+> Auf 20
+Das ist schon so: Die Lautstärke ist 20 Prozent.
+
+> Open the boot
+Okay, I'll open the boot.
+> 50
+I do nothing. That was not a command, or I cannot do it.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Turn it up
+Okay, I'll turn up the volume.
+
+> Is the light on?
+The cabin light is off.
+> Turn it on
+Shall I turn on the cabin light? [Yes/No]
+
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Ein bisschen heller
+Okay, ich stelle das Innenlicht heller.
+> Und wieder aus
+Okay, ich schalte das Innenlicht aus.
+
+> Call Anna
+Okay, I'll call Anna.
+> Hang up
+Okay, I'll hang up.
+> Call her back
+Okay, I'll call Anna.
+
+> Call Anna
+Okay, I'll call Anna.
+> Open all windows
+Okay, I'll open all windows.
+> Close them
+Okay, I'll close all windows.
+
+> Open the rear left window
+Okay, I'll open the rear left window.
+> Open the passenger's window
+Okay, I'll open the passenger's window.
+> Close the window
+Okay, I'll close the passenger's window.
+
+> Open the window
+Okay, I'll open the driver's window.
+> The rear left one
+Okay, I'll open the rear left window.
+
+> Open the window
+Okay, I'll open the driver's window.
+> On the passenger side
+Okay, I'll open the passenger's window.
+
+> Ruf Anna an
+Okay, ich rufe Anna an.
+> Öffne alle Fenster
+Okay, ich öffne alle Fenster.
+> Mach sie zu
+Okay, ich schließe alle Fenster.
+
+> Open all windows
+Okay, I'll open all windows.
+> The rear left one
+It is like that already: The rear left window is open.
+
+> Open the rear left window
+Okay, I'll open the rear left window.
+> Open the sunroof
+Okay, I'll open the sunroof.
+> Close the window
+Okay, I'll close the rear left window.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Open the rear left window
+Okay, I'll open the rear left window.
+> Close it
+Okay, I'll close the rear left window.
+> Close the window
+Okay, I'll close the driver's window.
+
+> Turn on the light on the right
+Shall I turn on the cabin light for the passenger? [Yes/No]
+> Yes
+Okay, I'll turn on the cabin light for the passenger.
+> Turn it off
+Okay, I'll turn off the cabin light for the passenger.
+
+# The driver goes on
+
+> Turn down the volume
+Okay, I'll turn down the volume.
+> A bit more
+Okay, I'll turn down the volume.
+> Again
+Okay, I'll turn down the volume.
+> A bit less
+That is the limit: The volume is at 0 percent.
+
+> Mir ist kalt
+Soll ich die Temperatur höher stellen? [Ja/Nein]
+> Ja
+Okay, ich stelle die Temperatur höher.
+> Noch ein bisschen
+Okay, ich stelle die Temperatur höher.
+
+> Mach das Fenster einen Spalt auf
+Okay, ich öffne das Fahrerfenster einen Spalt.
+> Noch weiter
+Okay, ich öffne das Fahrerfenster auf 30 Prozent.
+> Noch weiter
+Okay, ich öffne das Fahrerfenster auf 50 Prozent.
+> Ganz zu
+Okay, ich schließe das Fahrerfenster.
+
+> Get the sunroof open
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+> Only a bit
+Okay, I'll close the sunroof almost completely.
+> Close that again
+Okay, I'll close the sunroof.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> And in the back too
+It is like that already: The cabin light in the back is at 50 percent.
+> And the radio
+Okay, I'll play the radio.
+
+> Mach die Sitzheizung an
+Okay, ich schalte die Sitzheizung beim Fahrer ein.
+> Beim Beifahrer auch
+Okay, ich schalte die Sitzheizung beim Beifahrer ein.
+> Hinten bitte auch
+Okay, ich schalte die Sitzheizung hinten ein.
+
+> Set the temperature to 22 degrees
+Okay, I'll set the temperature to 22 degrees.
+> And in the back to 20
+Okay, I'll set the temperature to 20 degrees in the back.
+
+> Make it warmer for the driver
+Okay, I'll turn up the temperature for the driver.
+> And for the passenger
+Okay, I'll turn up the temperature for the passenger.
+
+> Mach das Licht aus
+Das ist schon so: Das Innenlicht ist aus.
+> Und die Musik auch
+Okay, ich beende die Wiedergabe.
+
+> Mach das Fenster hinten links auf
+Okay, ich öffne das Fenster hinten links.
+> Rechts auch
+Okay, ich öffne das Fenster hinten rechts.
+
+> Is the light on?
+The cabin light is off.
+> And the climate control?
+The climate control is on.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> And at 8
+Shall I set an alarm: at 8? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 8.
+> Cancel that
+Okay, I'll delete the alarm: at 8.
+
+> Ruf Anna an
+Okay, ich rufe Anna an.
+> Ja
+Schön. Was noch?
+> Und Peter
+Soll ich Peter anrufen? [Ja/Nein]
+
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Rot bitte
+Okay, ich stelle das Innenlicht auf Rot.
+> Und jetzt grün
+Okay, ich stelle das Innenlicht auf Grün.
+
+> Play some jazz
+Okay, I'll play jazz.
+> Blue
+Shall I play Blue? [Yes/No]
+
+> Is the sunroof open?
+All windows and the sunroof are closed.
+> Open it
+Okay, I'll open the sunroof.
+
+> Ist das Fenster hinten links zu?
+Alle Fenster und das Schiebedach sind zu.
+> Mach es auf
+Okay, ich öffne das Fenster hinten links.
+
+> Mach das Fenster zu
+Das ist schon so: Das Fahrerfenster ist zu.
+> Noch mehr
+Das habe ich nicht verstanden.
+
+> Turn on the climate control
+It is like that already: The climate control is on.
+> A bit more
+Shall I turn up the volume? [Yes/No]
+
+> Next song
+Okay, I'll play the next track.
+> Again
+Okay, I'll play the next track.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> And turn on the light
+Okay, I'll turn on the cabin light.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Great, and the music
+Okay, I'll play music.
+> A bit louder
+Okay, I'll turn up the volume.
+> That's enough
+Okay, I'll leave it like that.
+
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Super, und hinten auch
+Das ist schon so: Das Innenlicht hinten steht auf 50 Prozent.
+> Das reicht
+Okay, dann lasse ich es so.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Again
+It is like that already: The driver's window is open.
+
+> Mach es beim Fahrer wärmer
+Okay, ich stelle die Temperatur beim Fahrer höher.
+> Beim Beifahrer auch
+Okay, ich stelle die Temperatur beim Beifahrer höher.
+> Und hinten
+Okay, ich stelle die Temperatur hinten höher.
+
+> Temperatur auf 22
+Okay, ich stelle die Temperatur auf 22 Grad.
+> Und beim Beifahrer 24
+Okay, ich stelle die Temperatur beim Beifahrer auf 24 Grad.
+
+> Fenster 30 Prozent auf
+Okay, ich öffne das Fahrerfenster auf 30 Prozent.
+> Noch 20 Prozent weiter
+Okay, ich öffne das Fahrerfenster auf 50 Prozent.
+> Zu 80 Prozent schließen
+Okay, ich stelle das Fahrerfenster auf 20 Prozent.
+
+> Open the driver's window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Close it a little bit
+Okay, I'll set the driver's window to 30 percent.
+
+> Mach das Fenster hinten links auf
+Okay, ich öffne das Fenster hinten links.
+> Mach das Fenster zu
+Okay, ich schließe das Fenster hinten links.
+
+> Call Anna
+Okay, I'll call Anna.
+> Hang up
+Okay, I'll hang up.
+> Call her again
+Okay, I'll call Anna.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Off in the back
+Okay, I'll turn off the cabin light in the back.
+
+> Open the front windows
+Okay, I'll open the front windows.
+> Close the rear ones
+It is like that already: The rear windows are closed.
+
+> Fenster vorne auf
+Okay, ich öffne die vorderen Fenster.
+> Und hinten nur halb
+Okay, ich öffne die hinteren Fenster auf 50 Prozent.
+
+> Sitzheizung Fahrer 3
+Okay, ich stelle die Sitzheizung beim Fahrer auf Stufe 3.
+> Beifahrer 2
+Okay, ich stelle die Sitzheizung beim Beifahrer auf Stufe 2.
+
+> Mach das linke Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Jetzt das rechte
+Soll ich das Beifahrerfenster öffnen? [Ja/Nein]
+
+> Next song
+Okay, I'll play the next track.
+> Next
+Okay, I'll play the next track.
+
+> Make it quieter
+Okay, I'll turn down the volume.
+> A bit
+Okay, I'll turn down the volume.
+
+> Kälter
+Okay, ich stelle die Temperatur niedriger.
+> Ein bisschen
+Okay, ich stelle die Temperatur niedriger.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Make it darker
+Okay, I'll turn down the cabin light.
+> A bit
+Okay, I'll turn down the cabin light.
+
+> Kälter
+Okay, ich stelle die Temperatur niedriger.
+> Um 2 Grad
+Okay, ich stelle die Temperatur um 2 Grad niedriger.
+
+> Leiser
+Okay, ich stelle den Ton leiser.
+> Um 20 Prozent
+Okay, ich stelle den Ton um 20 Prozent leiser.
+
+> Leiser
+Okay, ich stelle den Ton leiser.
+> Nur ein bisschen
+Okay, dann lasse ich es so.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Only a bit
+Okay, I'll turn down the cabin light.
+
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Nur ein bisschen
+Okay, ich stelle das Innenlicht dunkler.
+
+> Turn on the fan
+Okay, I'll turn on the fan.
+> A bit more
+Okay, I'll turn up the fan.
+
+> Lüftung an
+Okay, ich schalte die Lüftung ein.
+> Noch mehr
+Okay, ich stelle die Lüftung stärker.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Open the window a bit more
+Okay, I'll open the driver's window to 70 percent.
+
+> Make it warmer
+Okay, I'll turn up the temperature.
+> No, a bit more
+Okay, I'll turn up the temperature.
+
+> Make it warmer
+Okay, I'll turn up the temperature.
+> A bit less
+Okay, I'll turn down the temperature.
+
+> Set the temperature to 22
+Okay, I'll set the temperature to 22 degrees.
+> By 2 degrees
+Okay, I'll turn up the temperature by 2 degrees.
+
+> Next song
+Okay, I'll play the next track.
+> A bit
+Shall I play music? [Yes/No]
+
+> Lauter
+Okay, ich stelle den Ton lauter.
+> Nein, viel mehr
+Okay, ich stelle den Ton lauter.
+
+> Make it warmer
+Okay, I'll turn up the temperature.
+> Yes, a bit more
+Okay, I'll turn up the temperature.
+
+> Make it colder
+Okay, I'll turn down the temperature.
+> No, only a bit
+Sorry. What should I do instead?
+
+> Play music
+Okay, I'll play music.
+> Another one
+Okay, I'll play the next track.
+
+> Spiel Musik
+Okay, ich spiele Musik.
+> Nicht das Lied
+Okay, ich spiele den nächsten Titel.
+
+> Play jazz
+Okay, I'll play jazz.
+> Something else
+Okay, I'll play the next track.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Something else
+I do nothing. That was not a command, or I cannot do it.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Nicht ganz
+Okay, ich stelle das Fahrerfenster auf 80 Prozent.
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> No, not all the way
+Okay, I'll set the sunroof to 80 percent.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> A bit more
+Okay, I'll turn up the cabin light.
+
+> Open all windows halfway
+Okay, I'll open all windows to 50 percent.
+> Open the rear left window a bit more
+Okay, I'll open the rear left window to 70 percent.
+
+> Make it 2 degrees colder
+Okay, I'll turn down the temperature by 2 degrees.
+> A bit more
+Okay, I'll turn down the temperature by 2 degrees.
+
+> Open the window
+Okay, I'll open the driver's window.
+> A bit more
+It is like that already: The driver's window is open.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Turn the music up a bit more
+Okay, I'll turn up the volume.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Close it halfway
+Okay, I'll set the driver's window to 50 percent.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Mach es ein bisschen zu
+Okay, ich stelle das Fahrerfenster auf 80 Prozent.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Just a crack
+Okay, I'll close the driver's window almost completely.
+
+> Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Nur einen Spalt
+Okay, ich schließe das Fahrerfenster bis auf einen Spalt.
+
+> Turn on the fan
+Okay, I'll turn on the fan.
+> Full power
+Okay, I'll set the fan to the maximum.
+> A bit less
+Okay, I'll turn down the fan.
+> Off
+Okay, I'll turn off the fan.
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> Yes
+Good. Anything else?
+> Halfway is enough
+Okay, I'll set the sunroof to 50 percent.
+
+> Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Halb reicht
+Okay, ich stelle das Fahrerfenster auf 50 Prozent.
+
+> Turn on the seat heating
+Okay, I'll turn on the seat heating for the driver.
+> Just a little
+Okay, I'll leave it like that.
+
+> Sitzheizung an
+Okay, ich schalte die Sitzheizung beim Fahrer ein.
+> Nur ein bisschen
+Okay, dann lasse ich es so.
+
+> Mach die Musik leiser
+Okay, ich stelle den Ton leiser.
+> Noch leiser
+Okay, ich stelle den Ton leiser.
+> Reicht
+Okay, dann lasse ich es so.
+
+# Questions about the car
+> Is the light on?
+The cabin light is off.
+> Is anything playing?
+Playing now: the radio.
+> How loud is the music?
+The volume is at 30 percent.
+> Are the doors closed?
+All doors are closed. The boot is closed.
+> Did I leave a window open?
+All windows and the sunroof are closed.
+> Where are we going?
+No destination is set.
+> How warm is it in the back?
+It is 21 degrees inside.
+> Which windows are open?
+All windows and the sunroof are closed.
+> How much fuel do we have?
+The tank is 60 percent full.
+(A fixed value, because the car is only simulated.)
+> Is everything closed?
+All windows and the sunroof are closed. All doors are closed. The boot is closed.
+
+> Mach das Fenster hinten rechts auf
+Okay, ich öffne das Fenster hinten rechts.
+> Stell das Licht auf Blau
+Okay, ich stelle das Innenlicht auf Blau.
+> Spiel Queen
+Okay, ich spiele Queen.
+> Navigiere nach Hamburg
+Okay, ich starte die Navigation: Hamburg.
+> Sind alle Fenster zu?
+Offen: das Fenster hinten rechts (100 %).
+> Welche Farbe hat das Licht?
+Das Innenlicht steht auf 50 Prozent. Die Farbe ist Blau.
+> Was läuft gerade?
+Gerade läuft Queen.
+> Wohin fahren wir?
+Das Ziel der Navigation: Hamburg.
+> Ist die Kindersicherung an?
+Die Kindersicherung ist aus.
+> Habe ich den Kofferraum offen gelassen?
+Der Kofferraum ist zu.
+> Wie weit komme ich noch?
+Du kommst noch 420 Kilometer weit.
+(Ein fester Wert, denn das Auto ist nur simuliert.)
+> Wie warm ist es hier drin?
+Innen sind es 21 Grad.
+> Ist alles zu?
+Offen: das Fenster hinten rechts (100 %). Alle Türen sind zu. Der Kofferraum ist zu.
+
+> Reicht der Tank bis Hamburg?
+Falls du die Reichweite meinst: Du kommst noch 420 Kilometer weit.
+(Ein fester Wert, denn das Auto ist nur simuliert.)
+
+> Welche Fenster und Türen sind offen?
+Alle Fenster und das Schiebedach sind zu. Alle Türen sind zu. Der Kofferraum ist zu.
+
+> Navigate to Ulm
+Okay, I'll start the navigation: Ulm.
+> When will we arrive?
+I do not know that, because this demo has no map. The destination is: Ulm.
+
+> Are any windows or doors open?
+All windows and the sunroof are closed. All doors are closed. The boot is closed.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Welche Fenster und Türen sind offen?
+Offen: das Fahrerfenster (100 %). Alle Türen sind zu. Der Kofferraum ist zu.
+
+> What is the temperature?
+It is 21 degrees inside.
+
+> Wie ist die Temperatur?
+Innen sind es 21 Grad.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Is it already open?
+All windows and the sunroof are closed.
+Shall I open the sunroof? [Yes/No]
+
+# What needs the internet, and what the car cannot know
+> How is the weather in Hamburg?
+You want me to look up the weather: Hamburg. That does not work here, because this demo runs without the internet.
+> Find a gas station
+You want me to search for a place: gas station. That does not work here, because this demo runs without the internet.
+> Is it cold outside?
+You want me to look up the weather. That does not work here, because this demo runs without the internet.
+> Who won the World Cup?
+I do not know that. I only know this car and the time.
+> Tell me a joke
+I do nothing. That was not a command, or I cannot do it.
+
+> Wie wird das Wetter morgen?
+Ich soll nach dem Wetter sehen: morgen. Das geht hier nicht, denn diese Demo arbeitet ohne Internet.
+> Gibt es Stau auf der A8?
+Ich soll nach dem Verkehr sehen: A8. Das geht hier nicht, denn diese Demo arbeitet ohne Internet.
+> Wo ist die nächste Tankstelle?
+Ich soll nach einem Ort suchen: Tankstelle. Das geht hier nicht, denn diese Demo arbeitet ohne Internet.
+> Wie heißt der Bundeskanzler?
+Das weiß ich nicht. Ich kenne nur dieses Auto und die Uhrzeit.
+
+> Where are we?
+I do not know that. I only know this car and the time.
+
+# Alarms and the calendar
+> Wake me up at half past six
+Okay, I'll set an alarm: at half past six.
+> Which alarms are set?
+Your alarms: at half past six.
+> Delete the alarm
+Okay, I'll delete the alarm: at half past six.
+> Which alarms are set?
+No alarm is set.
+
+> Delete my alarms
+I found nothing to delete.
+
+= alarms ["7", "8"]
+> Lösche den Wecker
+Das sind mehrere Einträge. Soll ich alle löschen? [Ja/Nein]
+> Ja
+Okay, ich lösche alle Wecker.
+
+= alarms ["7", "8"]
+> Lösche den Wecker um 7
+Soll ich den Wecker löschen: 7? [Ja/Nein]
+
+= alarms ["7", "8"]
+> Delete all alarms
+Okay, I'll delete all alarms.
+
+> Add a meeting with Tom
+Shall I add to the calendar: meeting with Tom? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom.
+> Cancel the meeting with Anna
+Shall I delete from the calendar: meeting with Tom? [Yes/No]
+> No
+Okay, then I do nothing.
+> Cancel the meeting with Tom
+Okay, I'll delete from the calendar: meeting with Tom.
+
+= events ["meeting with tom", "meeting with anna"]
+> Cancel the meeting with Anna
+Okay, I'll delete from the calendar: meeting with anna.
+
+= events ["meeting with tom", "meeting with anna"]
+> Delete the meeting
+That is more than one entry. Shall I delete all of them with “meeting”? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Trag Freitag 18 Uhr Kino mit Lisa ein
+Soll ich in den Kalender eintragen: Kino mit Lisa, Freitag 18 Uhr? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Kino mit Lisa, Freitag 18 Uhr.
+> Was steht diese Woche im Kalender?
+Dein ganzer Kalender: Kino mit Lisa (Freitag 18 Uhr).
+> Lösche den Termin
+Okay, ich lösche aus dem Kalender: Kino mit Lisa (Freitag 18 Uhr).
+
+= events ["dentist (monday at 10)", "buy milk"]
+> Delete the dentist appointment
+Okay, I'll delete from the calendar: dentist (monday at 10).
+
+= events ["friseur (samstag)", "zahnarzt"]
+> Lösche den Friseur am Samstag
+Soll ich aus dem Kalender löschen: friseur (samstag)? [Ja/Nein]
+> Ja
+Okay, ich lösche aus dem Kalender: friseur (samstag).
+
+> Add dentist at 10
+Shall I add to the calendar: dentist, at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: dentist, at 10.
+> What's in my calendar?
+Your whole calendar: dentist (at 10).
+
+> Remind me in two weeks to call Tom
+Shall I add to the calendar: call Tom, in two weeks? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: call Tom, in two weeks.
+
+> Trag Essen mit Tom und Anna am Freitag ein
+Soll ich in den Kalender eintragen: Essen mit Tom und Anna, Freitag? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Essen mit Tom und Anna, Freitag.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Weck mich um 8
+Okay, ich stelle einen Wecker: um 8.
+> Lösche den ersten Wecker
+Soll ich den Wecker löschen: um 7? [Ja/Nein]
+> Ja
+Okay, ich lösche den Wecker: um 7.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Weck mich um 8
+Okay, ich stelle einen Wecker: um 8.
+> Lösche den Wecker
+Das sind mehrere Einträge. Soll ich alle löschen? [Ja/Nein]
+> 8
+Okay, ich lösche den Wecker: um 8.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Delete all alarms
+Okay, I'll delete all alarms.
+
+> Set an alarm for 7 am
+Okay, I'll set an alarm: 7 am.
+> Cancel that
+Okay, I'll delete the alarm: 7 am.
+
+> Add dentist tomorrow at 10
+Okay, I'll add to the calendar: dentist, tomorrow at 10.
+> Cancel my next appointment
+Shall I delete from the calendar: dentist (tomorrow at 10)? [Yes/No]
+> Yes
+Okay, I'll delete from the calendar: dentist (tomorrow at 10).
+
+> Add a meeting with Tom
+Shall I add to the calendar: meeting with Tom? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom.
+> Cancel the meeting with Anna
+Shall I delete from the calendar: meeting with Tom? [Yes/No]
+> Yes, cancel it
+Okay, I'll delete from the calendar: meeting with Tom.
+
+> Add a meeting with Tom
+Shall I add to the calendar: meeting with Tom? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom.
+> Add a meeting with Anna
+Shall I add to the calendar: meeting with Anna? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Anna.
+> Clear the meeting with Anna
+Okay, I'll delete from the calendar: meeting with Anna.
+> What is in my calendar?
+Your whole calendar: meeting with Tom.
+
+> Trag übermorgen Zahnarzt ein
+Soll ich in den Kalender eintragen: Zahnarzt, übermorgen? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Zahnarzt, übermorgen.
+> Trag morgen Friseur ein
+Soll ich in den Kalender eintragen: Friseur, morgen? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Friseur, morgen.
+> Lösche alle Termine morgen
+Soll ich aus dem Kalender löschen: Friseur (morgen)? [Ja/Nein]
+> Ja
+Okay, ich lösche aus dem Kalender: Friseur (morgen).
+> Was steht im Kalender?
+Dein ganzer Kalender: Zahnarzt (übermorgen).
+
+> Trag am Freitagabend Kino ein
+Soll ich in den Kalender eintragen: Kino, Freitagabend? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Kino, Freitagabend.
+> Trag am Montag Zahnarzt ein
+Soll ich in den Kalender eintragen: Zahnarzt, Montag? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Zahnarzt, Montag.
+> Was steht am Freitag an?
+Im Kalender steht: Kino (Freitagabend).
+
+> Delete the first one
+I found nothing to delete.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Delete the first one
+Shall I delete the alarm: at 7? [Yes/No]
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Add a meeting with Tom tomorrow at 9
+Shall I add to the calendar: meeting with Tom, tomorrow at 9? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, tomorrow at 9.
+> Delete the first one
+Shall I delete from the calendar: meeting with Tom (tomorrow at 9)? [Yes/No]
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Cancel the meeting
+I found nothing to delete.
+
+> Add a dentist appointment tomorrow at 9
+Okay, I'll add to the calendar: dentist appointment, tomorrow at 9.
+> Add a meeting with Tom on Monday at 10
+Shall I add to the calendar: meeting with Tom, Monday at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, Monday at 10.
+> Add a meeting with Anna on Tuesday at 10
+Shall I add to the calendar: meeting with Anna, Tuesday at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Anna, Tuesday at 10.
+> Delete the first meeting
+Shall I delete from the calendar: meeting with Tom (Monday at 10)? [Yes/No]
+> Yes
+Okay, I'll delete from the calendar: meeting with Tom (Monday at 10).
+
+> Delete all alarms
+I found nothing to delete.
+
+> Trag am 5. Januar um 10 Zahnarzt ein
+Okay, ich trage in den Kalender ein: Zahnarzt, 5. Januar um 10.
+> Nein, am 6. Januar
+Soll ich in den Kalender eintragen: Zahnarzt, 6. Januar um 10? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Zahnarzt, 6. Januar um 10.
+> Was habe ich am 6. Januar vor?
+Im Kalender steht: Zahnarzt (6. Januar um 10).
+> Lösch den Termin am 6. Januar
+Okay, ich lösche aus dem Kalender: Zahnarzt (6. Januar um 10).
+
+> Add dentist on 24 December at 10
+Okay, I'll add to the calendar: dentist, 24 December at 10.
+> No, at 11
+Shall I add to the calendar: dentist, 24 December at 11? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: dentist, 24 December at 11.
+> Cancel the one on 24 December
+Okay, I'll delete from the calendar: dentist (24 December at 11).
+
+> Trag am Freitag um 10 Zahnarzt ein
+Okay, ich trage in den Kalender ein: Zahnarzt, Freitag um 10.
+
+> Add an appointment
+What should I put into the calendar?
+> On January 5th at 10
+What should I put into the calendar?
+> Dentist
+Shall I add to the calendar: Dentist, January 5th at 10? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: Dentist, January 5th at 10.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Delete the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> Delete the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Weck mich um 8
+Okay, ich stelle einen Wecker: um 8.
+> Lösch den Wecker
+Das sind mehrere Einträge. Soll ich alle löschen? [Ja/Nein]
+> Lösch den Wecker
+Das sind mehrere Einträge. Soll ich alle löschen? [Ja/Nein]
+> Lösch alle Wecker
+Okay, ich lösche alle Wecker.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Weck mich um 8
+Okay, ich stelle einen Wecker: um 8.
+> Lösch den Wecker
+Das sind mehrere Einträge. Soll ich alle löschen? [Ja/Nein]
+> Ja, den um 7
+Okay, ich lösche den Wecker: um 7.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 8.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Delete the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> One of them
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> Which ones?
+Your alarms: at 7, at 8.
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> The first one
+Okay, I'll delete the alarm: at 7.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Delete the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> Yes, but keep the one at 8
+I do not understand exceptions. Please tell me one by one what I should do.
+> Which alarms are set?
+Your alarms: at 7, at 8.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Wake me up at 8
+Okay, I'll set an alarm: at 8.
+> Delete the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> Yes, delete the second one
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Add a meeting with Anna tomorrow
+Shall I add to the calendar: meeting with Anna, tomorrow? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Anna, tomorrow.
+> Add a meeting with Tom on Friday
+Shall I add to the calendar: meeting with Tom, Friday? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, Friday.
+> Delete the meeting
+That is more than one entry. Shall I delete all of them with “meeting”? [Yes/No]
+> The one with Anna
+Okay, I'll delete from the calendar: meeting with Anna (tomorrow).
+> What is on my calendar?
+Your whole calendar: meeting with Tom (Friday).
+
+> Set an alarm for 6
+Okay, I'll set an alarm: 6.
+> Set an alarm for 8
+Okay, I'll set an alarm: 8.
+> Delete the alarm
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> All but the one at 6
+I do not understand exceptions. Please tell me one by one what I should do.
+
+> Put the dentist at 10 and lunch at 12 in the calendar
+Shall I add to the calendar: lunch, 10 and 12? [Yes/No]
+> No
+Okay, then I do nothing.
+
+# Small talk
+> Hello, how are you?
+I am fine, thanks! What can I do for you?
+> What can you do?
+I am a small language model for commands in a car, and I only run on this computer.
+> Which languages do you speak?
+I understand German and English.
+> Thanks!
+You are welcome.
+
+> Hallo Auto, wie geht's?
+Gut, danke! Was soll ich machen?
+> Wer bist du?
+Ich bin ein kleines Sprachmodell für Befehle im Auto und laufe nur auf diesem Computer.
+> Sprichst du Englisch?
+Ich verstehe Deutsch und Englisch.
+> Danke, das war's
+Gern geschehen.
+
+> Is this a real car?
+No, the car is only simulated. This picture is all there is.
+> Hallo, wer bist du denn?
+Ich bin ein kleines Sprachmodell für Befehle im Auto und laufe nur auf diesem Computer.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Say that again
+Okay, I'll turn on the cabin light.
+
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> What?
+Shall I open the sunroof? [Yes/No]
+> Yes
+Okay, I'll open the sunroof.
+
+> Darf ich das Schiebedach öffnen?
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Wie bitte?
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+
+# German and English
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Navigate to München
+Okay, I'll start the navigation: München.
+> Mach die Musik aus
+Okay, ich beende die Wiedergabe.
+> Turn the light off
+Okay, I'll turn off the cabin light.
+> Stop die Musik
+Okay, ich beende die Wiedergabe.
+
+> Navigiere mich
+Wohin soll ich navigieren?
+> Berlin
+Soll ich die Navigation starten: Berlin? [Ja/Nein]
+> Wie weit komme ich noch?
+Du kommst noch 420 Kilometer weit.
+Soll ich die Navigation starten: Berlin? [Ja/Nein]
+(Ein fester Wert, denn das Auto ist nur simuliert.)
+
+# The driver takes something back
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Undo that
+Okay, everything is as it was before.
+> Undo that
+There is nothing that I can undo.
+
+> Mach die Musik lauter
+Okay, ich stelle den Ton lauter.
+> Licht an
+Okay, ich schalte das Innenlicht ein.
+> Mach das rückgängig
+Okay, es ist wieder wie vorher.
+> Rückgängig
+Okay, es ist wieder wie vorher.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Mach das rückgängig
+Okay, es ist wieder wie vorher.
+> Welche Wecker sind gestellt?
+Es ist kein Wecker gestellt.
+
+= speed 30
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Undo
+Okay, everything is as it was before.
+
+> Call Peter
+Okay, I'll call Peter.
+> Stop
+Okay, I'll hang up.
+> Hang up
+There is no call right now.
+
+> Navigiere nach Hamburg
+Okay, ich starte die Navigation: Hamburg.
+> Ja
+Schön. Was noch?
+> Navigation aus
+Okay, ich beende die Navigation.
+> Navigation beenden
+Es ist kein Ziel eingestellt.
+
+> Play some jazz
+Okay, I'll play jazz.
+> Stop
+Okay, I'll stop the music.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> And at 8
+Shall I set an alarm: at 8? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 8.
+> Cancel that
+Okay, I'll delete the alarm: at 8.
+> Which alarms are set?
+Your alarms: at 7.
+
+> Navigate to Ulm
+Okay, I'll start the navigation: Ulm.
+> Stop the music and the navigation
+Okay, I'll stop the music.
+Okay, I'll stop the navigation.
+
+> Call Anna
+Okay, I'll call Anna.
+> Hang up and turn on the light
+Okay, I'll hang up.
+Okay, I'll turn on the cabin light.
+
+> Call Anna
+Okay, I'll call Anna.
+> No, stop
+Okay, I'll hang up.
+
+> Navigate to Ulm
+Okay, I'll start the navigation: Ulm.
+> Please stop
+Okay, I'll stop the navigation.
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> Stop it
+Sorry. What should I do instead?
+
+> Spiel Musik
+Okay, ich spiele Musik.
+> Hör auf
+Okay, ich beende die Wiedergabe.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Cancel that
+Okay, everything is as it was before.
+
+> Make it louder
+Okay, I'll turn up the volume.
+> Stop
+Okay, I'll stop the music.
+
+> Cancel that
+I found nothing to delete.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Next song
+Okay, I'll play the next track.
+> Undo that
+Okay, everything is as it was before.
+> Which alarms are set?
+Your alarms: at 7.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Mach das Radio an
+Okay, ich spiele Radio.
+> Mach das rückgängig
+Okay, es ist wieder wie vorher.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Can I open the sunroof?
+Shall I open the sunroof? [Yes/No]
+> Undo
+Okay, then I do nothing.
+> Undo
+Okay, everything is as it was before.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Did you close the window?
+It is like that already: The driver's window is closed.
+> Undo that
+Okay, everything is as it was before.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Can I open the window?
+Shall I open the driver's window? [Yes/No]
+> No, the sunroof
+Shall I open the sunroof? [Yes/No]
+> Undo that
+Okay, then I do nothing.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> No
+Sorry. What should I do instead?
+> Undo that
+Okay, everything is as it was before.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Open the window
+Okay, I'll open the driver's window.
+> Undo everything
+Okay, everything is as it was before.
+> Undo that
+There is nothing that I can undo.
+
+> Licht an
+Okay, ich schalte das Innenlicht ein.
+> Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Alles rückgängig
+Okay, es ist wieder wie vorher.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Undo that
+Okay, everything is as it was before.
+
+# If nothing changes
+> Mach das Fenster zu
+Das ist schon so: Das Fahrerfenster ist zu.
+
+> Set the volume to 100
+Okay, I'll set the volume to 100 percent.
+> Louder
+That is the limit: The volume is at 100 percent.
+
+> Set the temperature to 28
+Okay, I'll set the temperature to 28 degrees.
+> Make it warmer
+That is the limit: It is 28 degrees inside.
+
+> Mach es 10 Grad wärmer
+Okay, ich stelle die Temperatur um 10 Grad höher. Weiter geht es nicht: Innen sind es 28 Grad.
+
+> Schiebedach auf
+Soll ich das Schiebedach öffnen? [Ja/Nein]
+> Ja
+Okay, ich öffne das Schiebedach.
+> Mach alle Fenster zu
+Das ist schon so: Alle Fenster sind zu.
+(Das Schiebedach ist noch offen.)
+
+> Open all windows
+Okay, I'll open all windows.
+> Yes
+Good. Anything else?
+> Open the rear windows
+It is like that already: The rear windows are open.
+
+> Mach das Licht vorne aus
+Das ist schon so: Das Innenlicht vorne ist aus.
+
+> Turn off the seat heating for the passenger
+It is like that already: The seat heating for the passenger is off.
+
+> Make it 10 degrees warmer for the driver
+Okay, I'll turn up the temperature by 10 degrees for the driver. That is the limit: It is 28 degrees for the driver.
+
+> Open the driver's window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Open the driver's window halfway
+It is like that already: The driver's window is 50 percent open.
+
+> Close the window a bit
+It is like that already: The driver's window is closed.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Nur einen Spalt
+Okay, ich schließe das Fahrerfenster bis auf einen Spalt.
+
+> Heizung
+Soll ich die Heizung einschalten? [Ja/Nein]
+> Ja
+Das ist schon so: Die Heizung ist an.

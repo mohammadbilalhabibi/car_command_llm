@@ -1,17 +1,17 @@
 # Car commands: a small language model that also knows when not to act
 
-![The demo page: a sentence is clicked, the model answers, the car changes](docs/demo.gif)
+![The demo page: somebody types sentences, and the car acts, asks back or answers a question](docs/demo.gif)
 
-*Real answers of the model. The third sentence is Bavarian for "turn the heating down a little": the model does not understand
-it, but it is unsure and asks.*
+*Typed sentences and the real answers of the model. It is not sure about the sunroof, so the car asks first.*
 
-You say something to a car in German, English or Bavarian. A language model with 350 million parameters decides what to do:
-**act** (call a function of the car), **ask** (something is missing) or **decline** (the car cannot do this, or nobody wanted
-it). Then ordinary code, the validator, checks the answer before the simulated car does anything. I trained the model on my own
-laptop, and it also runs there: on the processor, without internet.
+You say something to a car in German or English. A language model with 350 million parameters decides what to do: **act** (call
+a function of the car), **ask** (something is missing) or **decline** (the car cannot do this, or nobody wanted it). Then
+ordinary code, the validator, checks the answer before the simulated car does anything. I trained the model on my own laptop,
+and it also runs there: on the processor, without internet.
 
 **My question:** how often would the car do something wrong, and does the model know when it should ask or decline? Does that
-still hold when the driver speaks Bavarian dialect, which the model has never seen in the training?
+still hold when the driver speaks Bavarian dialect, which the model has never seen in the training? (The model is made for
+German and English. Bavarian is only a hard test for it.)
 
 **Short answer:** in German the model usually knows better than a small classifier and rules when it should not act. But for
 this it needs a threshold for its confidence, and the difference is not clear in every test. Most Bavarian commands are not
@@ -271,7 +271,8 @@ After the test run, a script sorted the mistakes by the kind of sentence. Nothin
    window, also with some doubt. In the training sentences, "auf der Fahrerseite zu" only appears in commands like "open it to
    60 percent". Four of the 3,707 sentences moved a part of the car without a good reason (two with the larger files). There is
    a fifth one that my tests count as right, because only the function is compared in T4: after "bring the sunroof all the way
-   back please" all three files *close* the sunroof. A real car needs a second check for such actions.
+   back please" all three files *close* the sunroof. A real car needs a second check for such actions. (The demo has a simple
+   one now, the keyword rules. The tests do not.)
 7. **Where the small classifier is better or equally good.** It is better in T3 (86.8 % right and 1.8 % wrong actions, against
    76.8 % and 7.9 %, p < 0.001 for the right and p < 0.001 for all unwanted actions; there my model mixes up switching and
    dimming the light, or resuming and starting music) and with impossible values in T5 (3.3 % against 16.7 % false actions, but
@@ -360,13 +361,19 @@ other programs still used 3 % to 9 % of the processor. After 20 sentences to war
 development sentences, one after the other, the two small ones three times (the table shows the middle one of the three values).
 The ready-made models got 50 sentences, because they are slower.
 
-- The version of the demo needs 136 ms for half of the sentences and 292 ms or less for 95 %, with 445 MB of memory. This is
-  only the language model. A speech recognition would come on top.
+- My 4-bit file, the one in the demo, needs 136 ms for half of the sentences and 292 ms or less for 95 %, with 445 MB of memory
+  (measured with the stored beginning of the prompt, see below; I did not measure it the way the demo works). This is only the
+  language model. A speech recognition would come on top.
 - The short prompt pays off. With files of the same size (8 bit), the ready-made 350M model needs 1,029 ms and mine 204 ms,
   although the program had already read and stored its long prompt with the list of all functions. Its answers are about twice
   as long, and every new word has to take the long prompt into account.
 - If this prompt has to be read first (5 sentences), one answer of the ready-made 350M model takes 12,267 ms, and one of the 1B
   model 35,123 ms.
+- The same sentence can get a slightly different answer. In the tests, llama.cpp kept the beginning of the last prompt and only
+  read the new words. I noticed later that this changes the probabilities a little, so an answer also depends on the sentence
+  before. When the model reads from the beginning instead ([stored.py](car_llm/stored.py)), the car decides differently for 8 of
+  300 development sentences, and in 7 of these it acts in only one of the two cases. The demo always reads from the beginning,
+  so there the same sentence always gets the same answer.
 - The memory of the laptop was almost full when the 1B model ran (only 0.2 GB free at the lowest point), so its times may be too
   high.
 
@@ -403,6 +410,39 @@ flowchart LR
    windows. These last two checks are only in the demo, not in the numbers above.)
 5. **Car** ([car.py](car_llm/car.py)). A simulated car with windows, seats, light, media and so on. It also decides in the tests
    whether two answers mean the same: "a bit warmer" and "one degree warmer" have the same effect.
+6. **Conversation, only in the demo.** The model reads one sentence at a time, and it only knows commands. Ordinary code around
+   it makes a conversation out of this. The tests do not measure any of it.
+   - **Half sentences.** [conversation.py](car_llm/conversation.py) makes whole commands out of "Turn it off again", "And in the
+     back too", "A bit more" or two commands in one sentence. [commands.py](car_llm/commands.py) and
+     [positions.py](car_llm/positions.py) help with this. So the model still reads whole commands.
+   - **Answers and corrections.** [answers.py](car_llm/answers.py) knows what belongs to a question of the car: "Yes, please"
+     after "Shall I open the sunroof?", or "To Munich" after "Where do you want to go?". It also understands "No, at 8" after an
+     alarm for 7.
+   - **What the model has no function for.** [questions.py](car_llm/questions.py) answers questions about things on the page
+     ("Is the light on?") and makes a proposal if you say "I am cold" or "A bit loud". [actions.py](car_llm/actions.py) does
+     "Undo that", "Hang up" and "Stop the navigation".
+   - **A second reader.** [reader.py](car_llm/reader.py) also reads the sentence with the keyword rules. If the model is not
+     sure but the rules find exactly the same command, the car does it. If they find another one, the car asks about that one.
+     If the model is sure, its answer counts, unless the rules clearly contradict it, for example with "off" instead of "on".
+     Then the car asks as well. It also asks after a question like "How do I open the sunroof?", because that is no command.
+   - **Where the model is sure and wrong.** [overlooked.py](car_llm/overlooked.py) looks for words that the model left out: a
+     time like "in 5 minutes", an exception like "except the rear ones", or a small word that turns the command around, like the
+     "not" in "Don't wake me up at 7". [directions.py](car_llm/directions.py) looks for the words that say more or less, on or
+     off. The model takes "Zu viel Licht" (too much light) for "brighter". If the words of the sentence say something else than
+     the model, or if none of them says it, the car asks first. But these are lists of words, so other words can still slip
+     through.
+   - **It asks before it does something else than the model.** If this code finds another function than the model, the car asks
+     first. Only two things happen at once. A question gets an answer ("If you mean the range: ..."). And the car does what only
+     makes sense after the last sentences: "Undo that", "Hang up", "Stop the navigation", "Cancel that" right after a new alarm,
+     and "The first one" after "Shall I delete all of them?".
+
+   Does the second reader help? In 213 development sentences from my own grammar the model was not sure, or its answer did not
+   match the words. There the car now names the right command 185 times, with the model alone 68 times (titles, names and times
+   not compared). But the rules were tuned to the words of these sentences. In the 70 sentences of this kind that people wrote,
+   it makes no difference (44 and 43 times). In 40 and 6 of these sentences the model and the rules found the same command, and
+   the car acts at once. None of these was wrong. If the model is sure, the rules can still object: in 388 sentences of my
+   grammar the car now asks 13 times, each time with good reason, but in 323 sentences by people 8 times, each time without
+   need. I chose all this with the same sentences, so it is not a test ([second_reader.py](car_llm/second_reader.py)).
 
 <details>
 <summary>All 24 functions</summary>
@@ -526,8 +566,9 @@ pip install -r requirements.txt
 python -m car_llm.demo
 ```
 
-The page opens in the browser. Without the model file it shows the saved, real answers of the model for the example sentences.
-To type your own sentences, build the model once (about 740 MB of downloads, no account needed):
+The page opens in the browser. Without the model file it only shows the saved, real answers of the model to some example
+sentences. **To write your own sentences**, build the model once. No account is needed. You download about 740 MB for the model
+and llama.cpp, and the Python packages with PyTorch. At the end all of this takes about 4 GB on the disk (on Windows).
 
 ```bash
 pip install -r requirements-train.txt
@@ -537,7 +578,23 @@ python -m car_llm.demo
 ```
 
 On Linux and macOS, install [llama.cpp](https://github.com/ggml-org/llama.cpp) yourself, so that `llama-server` and
-`llama-quantize` are found.
+`llama-quantize` are found. On Windows, a double click on `start_demo.bat` also starts the demo. The model is in the folder
+`work`. If you want another folder, write a line like `CAR_LLM_WORK=D:/car_llm` into a file with the name `.env`, next to this
+README, before you download the model.
+
+Then write what you would say in a car, in German or English:
+
+- **Commands**, also two in one sentence: "Open the window a bit and turn off the radio". If something is missing, or if the
+  model is not sure and the keyword rules do not agree, the car asks and you answer: "Navigiere mich" - "Wohin soll ich
+  navigieren?" - "Nach München".
+- **What comes next:** "Turn on the light in the front" - "And in the back too" - "A bit brighter" - "Turn it off again", or
+  "Undo that".
+- **Corrections:** "Wake me up at 7" - "No, at 8", or "Navigate to Ulm" - "I meant Bonn".
+- **Questions about the car and the time:** "How far can I still drive?", "Is the light on?", "Wie spät ist es?". The answers
+  come from the simulated car (and the time from the clock of your computer), so some of them never change, for example the
+  fuel. For the weather, the traffic and places the car would need the internet, and it says so.
+- **How you feel:** "Mir ist kalt" - "Soll ich die Temperatur höher stellen?".
+- It is not a chatbot. The model has only learned car commands, so it usually declines other questions.
 
 **For the training on a graphics card** you need a PyTorch that fits to the card; `requirements-train.txt` installs the one for
 the processor on Windows. For my old card (GeForce MX350) it was Python 3.9 with an older version:
@@ -551,7 +608,7 @@ pip install -r requirements-train.txt
 | --- | --- |
 | `pip install -r requirements-dev.txt`, then `pytest` and `ruff check .` | tests of the code, without downloads and without a graphics card |
 | `python -m car_llm.own examples/own_sentences.csv` | tests the model with your own sentences from a CSV file |
-| `python -m car_llm.report --check` | computes all numbers again from the saved answers in `results/answers` |
+| `python -m car_llm.report --check` | computes the test results (`results/scores.json`) again from the saved answers in `results/answers` |
 | `python -m car_llm.readme --check` | compares the tables in this file with `results/` |
 | `pip install -r requirements-data.txt`, `python -m car_llm.download data`, then `python -m car_llm.data.build --password ...` | builds the training data and compares the tests with their checksums. The Bavarian sentences need a password; the authors give it on [their page](https://github.com/mainlp/NaLiBaSID) |
 | `python -m car_llm.download model`, then `python -m car_llm.train --run mine --epochs 2` | trains the model again. It needs the training data from the row above and a graphics card with at least 2 GB; the first line says what it uses. After a break the same command continues, until it prints "finished" |
@@ -566,8 +623,7 @@ pip install -r requirements-train.txt
   from a language model (T4) and from a set that was made for this project (T5).
 - **No real car.** The car is simulated. Nothing here says that such a system is safe enough for a real one.
 - **Bavarian only without car functions.** T2 and T2b are about alarms, weather, music and similar things. Whether "windows
-  down" works in Bavarian is not shown. The Bavarian sentences in the demo were written for the demo page, not taken from
-  NaLiBaSID, and are only examples.
+  down" works in Bavarian is not shown.
 - **One training run.** I did not repeat the training with other random numbers, so I do not know how much the results would
   change.
 - **Labels without a check by a person.** They were made by scripts and checked in two automatic passes, but no person has
@@ -575,7 +631,9 @@ pip install -r requirements-train.txt
 - **The comparison has limits.** Somebody with more time could write better rules, and I did not test larger models than 1B. The
   ready-made models also had to do more, because they read the functions from the prompt. They answered only a quarter of the
   tests, and the 1B model was a 4-bit file.
-- **One sentence at a time.** After a question, the model does not connect the next sentence with the first one.
+- **One sentence at a time.** All numbers are about single sentences. The conversation in the demo is ordinary code around the
+  model, and I did not measure how often it is right. For example, "Weck mich um 7 und um 8" becomes one alarm and not two,
+  "Open the other window" opens the driver's window, and a new sentence can be taken for the answer to the question before.
 - **New functions need a new training.** The model does not read a list of functions.
 
 ## Next steps
@@ -584,7 +642,7 @@ pip install -r requirements-train.txt
    (`python -m car_llm.own`, columns separated by commas, saved as UTF-8).
 2. More words for places and devices in the training sentences, because unknown words are the weak point.
 3. Add a few hundred Bavarian sentences to the training and measure how much they help.
-4. Connect the answer of the driver with the question of the car.
+4. Measure the conversation of the demo with a test of its own: what do drivers answer when the car asks back?
 5. Repeat the training with other random numbers to see how stable the results are.
 
 ## Sources and licences

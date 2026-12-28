@@ -3,3 +3,5 @@
 *.png binary
 *.gif binary
 *.safetensors binary
+# The start file for Windows needs the line ends of Windows.
+*.bat text eol=crlf

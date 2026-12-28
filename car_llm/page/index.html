@@ -5,52 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Car commands</title>
 <style>
-:root { --back:#0f141a; --panel:#18202a; --line:#2b3746; --text:#e9eef3; --soft:#94a3b3; --run:#4cc38a; --ask:#f2b84b; --refuse:#e8797f; --code:#8cc0ff; }
+:root { --back:#0f141a; --panel:#18202a; --line:#2b3746; --text:#e9eef3; --soft:#94a3b3; --run:#4cc38a; --tell:#8cc0ff; --ask:#f2b84b; --refuse:#e8797f; --you:#2b4566; }
 * { box-sizing:border-box; margin:0; }
 body { background:var(--back); color:var(--text); font:15px/1.45 system-ui, "Segoe UI", sans-serif; }
-main { max-width:1180px; margin:0 auto; padding:18px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; }
-header { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:12px; }
-h1 { font-size:19px; font-weight:650; }
-h2 { font-size:12px; font-weight:600; color:var(--soft); margin:12px 0 6px; }
+main { max-width:1180px; margin:0 auto; padding:16px 18px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); grid-template-rows:auto auto 1fr; gap:14px 16px; }
+header { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:14px; }
+h1 { font-size:20px; font-weight:650; } h2 { font-size:15px; font-weight:650; } h3 { font-size:12px; font-weight:600; color:var(--soft); }
+header p, #talk > p { color:var(--soft); font-size:13.5px; }
 section { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; }
 .chip { font-size:12px; color:var(--soft); border:1px solid var(--line); border-radius:99px; padding:3px 10px; white-space:nowrap; }
-.car { display:grid; grid-template-columns:300px minmax(0,1fr); gap:14px; align-content:start; }
+button { background:#232e3b; color:var(--text); border:1px solid var(--line); border-radius:9px; padding:4px 10px; font:inherit; font-size:13px; cursor:pointer; text-align:left; }
+button:hover { border-color:var(--tell); } button:focus-visible { outline:3px solid var(--text); outline-offset:2px; }
+
+#talk { grid-column:2; grid-row:2/4; display:flex; flex-direction:column; gap:10px; }
+#chat { flex:1 1 300px; height:300px; min-height:240px; overflow-y:auto; display:flex; flex-direction:column; gap:8px; padding:2px 6px 2px 0; scrollbar-color:var(--line) transparent; }
+#chat > :first-child { margin-top:auto; }
+.bubble { max-width:88%; align-self:flex-start; background:var(--back); border:1px solid var(--line); border-left:4px solid var(--soft); border-radius:5px 14px 14px 5px; padding:7px 12px 9px; overflow-wrap:anywhere; }
+.bubble b { display:block; font-size:12px; color:var(--soft); } .bubble p { font-size:16.5px; font-weight:550; white-space:pre-line; } .bubble small { display:block; color:var(--soft); font-size:12.5px; margin-top:3px; }
+.bubble.you { align-self:flex-end; background:var(--you); border:1px solid transparent; border-radius:14px 14px 4px 14px; }
+.run { border-left-color:var(--run); } .run b { color:var(--run); } .tell { border-left-color:var(--tell); } .tell b { color:var(--tell); }
+.ask { border-left-color:var(--ask); } .ask b { color:var(--ask); } .refuse { border-left-color:var(--refuse); } .refuse b { color:var(--refuse); }
+.bubble button { margin:8px 8px 0 0; padding:5px 20px; font-size:15px; font-weight:650; background:var(--ask); color:var(--back); border-color:var(--ask); }
+.bubble button + button { background:none; color:var(--text); }
+form { display:flex; gap:8px; }
+#text { flex:1; min-width:0; background:var(--back); color:var(--text); border:2px solid var(--tell); border-radius:12px; padding:10px 14px; font:inherit; font-size:17px; }
+#text:disabled, #send:disabled { opacity:.45; cursor:default; } #text:focus { outline:3px solid #8cc0ff44; } #text::placeholder { color:var(--soft); }
+form button { background:var(--tell); color:var(--back); border:0; border-radius:12px; font-weight:700; font-size:16px; padding:0 22px; }
+#groups { display:grid; gap:7px; } .examples { display:flex; flex-wrap:wrap; gap:5px; align-items:center; } .examples h3 { width:100%; } .examples button { font-size:12.5px; padding:3px 9px; }
+
+.car { display:grid; grid-template-columns:206px minmax(0,1fr); gap:10px 14px; align-content:start; }
 svg text { font:600 13px system-ui, "Segoe UI", sans-serif; fill:var(--text); text-anchor:middle; }
 svg .small { font-size:10.5px; font-weight:500; fill:var(--soft); }
 svg * { transition:all .45s; }
-.still * { transition:none !important; animation:none !important; }
-dl { display:grid; gap:7px; align-content:start; }
-dl div { border:1px solid var(--line); border-radius:9px; padding:6px 10px; min-height:47px; }
+.still * { transition:none !important; animation:none !important; scroll-behavior:auto !important; } .still #groups { display:none; }
+dl { display:grid; gap:5px; align-content:space-between; }
+dl div { border:1px solid var(--line); border-radius:9px; padding:2px 10px 3px; line-height:1.35; }
 dl div.changed { border-color:var(--run); box-shadow:0 0 0 1px var(--run); }
 dt { font-size:11px; color:var(--soft); }
 dd { font-weight:550; overflow-wrap:anywhere; }
-form { display:flex; gap:8px; }
-input[type=text] { flex:1; min-width:0; background:var(--back); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:11px 12px; font-size:16px; }
-button { background:#232e3b; color:var(--text); border:1px solid var(--line); border-radius:9px; padding:5px 10px; font:inherit; font-size:13px; cursor:pointer; text-align:left; }
-button:hover, button:focus-visible { border-color:var(--code); outline:none; }
-form button { background:var(--text); color:var(--back); font-weight:650; font-size:15px; padding:0 18px; }
-.examples { display:flex; flex-wrap:wrap; gap:6px; }
-#result { margin-top:14px; border:1px solid var(--line); border-left:5px solid var(--soft); border-radius:10px; padding:12px 14px; min-height:216px; }
-#result.run { border-left-color:var(--run); } #result.ask { border-left-color:var(--ask); } #result.refuse { border-left-color:var(--refuse); }
-#what { font-weight:700; font-size:14px; } .run #what { color:var(--run); } .ask #what { color:var(--ask); } .refuse #what { color:var(--refuse); }
-#reply { font-size:20px; font-weight:600; margin:2px 0 8px; }
-table { width:100%; border-collapse:collapse; font-size:13.5px; }
-td { padding:4px 0; vertical-align:top; } td:first-child { color:var(--soft); width:118px; }
-code { font:13px ui-monospace, Consolas, monospace; color:var(--code); overflow-wrap:anywhere; }
-.bar { display:inline-block; position:relative; width:130px; height:8px; border-radius:4px; background:var(--back); margin-right:8px; vertical-align:1px; }
-.bar i { position:absolute; inset:0 auto 0 0; border-radius:4px; background:var(--code); } .bar b { position:absolute; top:-4px; width:2px; height:16px; background:var(--text); }
-label { display:flex; align-items:center; gap:8px; font-size:13px; } input[type=range] { width:100%; accent-color:var(--code); } input[type=checkbox] { accent-color:var(--code); width:16px; height:16px; }
-.controls { grid-column:1/-1; display:flex; gap:18px; align-items:center; border-top:1px solid var(--line); padding-top:11px; }
+label { display:flex; align-items:center; gap:8px; font-size:13px; } input[type=range] { width:100%; accent-color:var(--tell); } input[type=checkbox] { accent-color:var(--tell); width:16px; height:16px; }
+.controls { grid-column:1/-1; display:flex; gap:18px; align-items:center; border-top:1px solid var(--line); padding-top:10px; }
 .controls label:first-child { flex:1; white-space:nowrap; }
-@media (max-width:900px) { main { grid-template-columns:minmax(0,1fr); } header { order:-2; } #talk { order:-1; } }
-@media (max-width:520px) { header, .controls { flex-wrap:wrap; } .controls label:first-child { flex-basis:100%; } .car { grid-template-columns:minmax(0,1fr); } svg { max-width:230px; margin:auto; } dl { grid-template-columns:1fr 1fr; } }
+
+table { width:100%; border-collapse:collapse; font-size:13.5px; margin-top:4px; }
+td { padding:3px 0; vertical-align:top; } td:first-child { color:var(--soft); width:122px; }
+code { font:13px ui-monospace, Consolas, monospace; color:var(--tell); overflow-wrap:anywhere; }
+code, #heard { white-space:pre-line; }
+.bar { display:inline-block; position:relative; width:130px; height:8px; border-radius:4px; background:var(--back); margin-right:8px; vertical-align:1px; }
+.bar i { position:absolute; inset:0 auto 0 0; border-radius:4px; background:var(--tell); } .bar u { position:absolute; top:-4px; width:2px; height:16px; background:var(--text); }
+@media (max-width:900px) { main { grid-template-columns:minmax(0,1fr); grid-template-rows:none; } #talk { grid-column:1; grid-row:auto; order:-1; } header { order:-2; } #chat { flex-basis:auto; height:clamp(130px, 100vh - 235px, 320px); min-height:0; } }
+@media (max-width:560px) { header p, .chip { display:none; } .controls { flex-wrap:wrap; } .controls label:first-child { flex-basis:100%; } .car { grid-template-columns:minmax(0,1fr); } svg { max-width:230px; margin:auto; } dl { grid-template-columns:1fr 1fr; } }
 @media (prefers-reduced-motion:reduce) { svg * { transition:none; animation:none; } }
 @keyframes heat { 50% { opacity:.35; } } .heat { animation:heat 1.4s infinite; }
 </style>
 </head>
 <body>
 <main>
-<header><h1>The car acts, asks or declines</h1><span class="chip" id="mode"></span></header>
+<header>
+  <div><h1>Talk to a simulated car</h1><p>A small language model reads your sentence, ordinary code checks its answer, and the car acts, asks or does nothing.</p></div>
+  <span class="chip" id="mode"></span>
+</header>
 
 <section class="car" aria-label="Simulated car">
 <svg viewBox="0 0 250 470" role="img" aria-label="The car from above">
@@ -90,37 +104,54 @@ label { display:flex; align-items:center; gap:8px; font-size:13px; } input[type=
   <div id="c-phone"><dt>Phone</dt><dd></dd></div>
   <div id="c-alarms"><dt>Alarms</dt><dd></dd></div>
   <div id="c-events"><dt>Calendar</dt><dd></dd></div>
-  <div id="c-screen"><dt>Screen</dt><dd></dd></div>
+  <div id="c-fuel"><dt>Fuel</dt><dd></dd></div>
 </dl>
 <div class="controls">
   <label>Speed <input type="range" id="speed" min="0" max="130" step="10"><span id="speed-text" style="min-width:58px"></span></label>
   <label><input type="checkbox" id="lock"> Child lock</label>
-  <button id="reset" type="button">Reset car</button>
+  <button id="reset" type="button">Start again</button>
 </div>
 </section>
 
 <section id="talk">
-  <form id="form"><input type="text" id="text" maxlength="200" autocomplete="off" placeholder="German, English or Bavarian ..." aria-label="What you say to the car"><button>Say it</button></form>
-  <div id="result" aria-live="polite">
-    <div id="what">Click a sentence or type one</div><div id="reply"></div>
-    <table id="details" hidden>
-      <tr><td>Model heard</td><td id="heard"></td></tr>
-      <tr><td>Model answered</td><td><code id="answer"></code></td></tr>
-      <tr><td>Sure</td><td id="sure"></td></tr>
-      <tr><td>Validator</td><td id="reason"></td></tr>
-      <tr><td>Time</td><td id="ms"></td></tr>
-    </table>
-  </div>
+  <h2 id="invite">Write anything you would say in a car, in German or English</h2>
+  <div id="chat" role="log" aria-live="polite"></div>
+  <form id="form"><input type="text" id="text" maxlength="200" autocomplete="off" autofocus aria-label="What you say to the car"><button id="send">Send</button></form>
+  <p id="examples-only" hidden>You cannot write your own sentences yet, because the model is not running. The README says how to start it.</p>
   <div id="groups"></div>
+</section>
+
+<section id="inside">
+  <h2>How the last answer was made</h2>
+  <table>
+    <tr><td>1 Your sentence</td><td id="heard">without capital letters and punctuation</td></tr>
+    <tr><td>2 The model</td><td id="answer">answers with one function of the car, with “ask” or with “decline”</td></tr>
+    <tr><td>3 How sure is it?</td><td id="sure">If it is not sure enough and simple rules do not agree, the car asks you first.</td></tr>
+    <tr><td>4 Code checks</td><td id="reason">Did you really say every word and number? Is it allowed now?</td></tr>
+  </table>
 </section>
 </main>
 <script>
 const $ = id => document.getElementById(id);
-const REASONS = { ok:"everything is fine, the car acts", cannot:"the model declined", missing:"the needed part is missing", unsure:"not sure enough, the car asks first",
-  out_of_range:"the value is outside of the limits", not_said:"the model invented a word or a number", other_place:"the driver named another place than the model", driving:"not while driving", child_lock:"the child lock is on", not_understood:"the answer is not a known function" };
+const ACTIONS = { run:"The car acts", tell:"The car answers", ask:"The car asks", refuse:"The car does nothing" };
+const REASONS = { ok:"everything is fine", cannot:"nothing to check, the model declined", missing:"an important part is missing, so the car asks", unsure:"not sure enough, so the car asks first",
+  both:"the model is not quite sure, but simple keyword rules read exactly the same command", already:"allowed, but it is like that already, so nothing changes", limit:"allowed, but only as far as it goes",
+  rules:"the model is not sure, and simple keyword rules read this command, so the car asks", second_try:"a second try, only with words that you said, so the car asks first",
+  disagree:"the model is sure, but simple keyword rules read something else, so the car asks", question:"you asked something, so the car does not simply act", feeling:"not a command, but the car has an idea",
+  left_out:"the model left out some of your words, so the car asks first", looked:"a question about the car, found by simple rules", meant:"only a guess, but an answer does no harm, so the car does not ask first",
+  answered:"your answer was the missing part", said_on:"you said “on”, the model understood “brighter” or “higher”", changed:"you changed the command, so the car asks again", several:"more than one entry fits, so the car asks first",
+  two_commands:"more than one command, read one after the other", said_yes:"you said yes", said_no:"you said no", nothing_there:"there is nothing to delete", out_of_range:"the value is outside of the limits",
+  not_said:"the model used a word or a number that you did not say", other_place:"you named another place than the model", driving:"not while driving", child_lock:"the child lock is on",
+  not_understood:"nothing that makes sense as a command", has_not:"this simulated car does not have that", colors:"the light does not have this colour", exception:"an exception like “all but this one” is too difficult, so the car does nothing",
+  only_now:"the car can do something now, but not later", sorry:"you said no to what the car has just done", undone:"one step back, for this the model is not needed", not_undone:"nothing has changed yet",
+  call_ended:"found by simple rules, for this the model is not needed", destination_ended:"found by simple rules, for this the model is not needed", small_talk:"a fixed answer of the demo",
+  not:"a word like “not” or “without” can turn the command around, so the car asks first",
+  no_direction:"no word says in which direction, so the car asks first" };
 const HEAT = ["#26313e", "#7a4a3a", "#b05a36", "#e0692c"], LAMPS = { white:"#fff3d6", red:"#ff4d4d", green:"#4be07b", blue:"#4d8dff", yellow:"#ffe04d", orange:"#ff9a3d", purple:"#a86bff", pink:"#ff7ac8" };
+const HELLO = "Hello! Tell me what to do, or ask me something. Use your own words, for example: “Open the window a bit” or “Wie weit komme ich noch?”";
+const DETAILS = ["heard", "answer", "sure", "reason"], EXPLAINED = DETAILS.map(id => $(id).textContent);
 const post = (url, body) => fetch(url, { method:"POST", body:JSON.stringify(body) }).then(r => r.json());
-let before = {}, live = false;
+let before = {};
 
 function card(name, value) {
   const box = $("c-" + name), changed = name in before && before[name] !== value;
@@ -144,42 +175,69 @@ function draw(car) {
   card("climate", car.climate ? "on" : "off"); card("media", (car.playing ? "▶ " : "❚❚ ") + car.media);
   card("volume", car.muted ? "muted" : car.volume + " %"); card("navigation", car.destination ? "→ " + car.destination : "no destination");
   card("phone", car.call ? "calling " + car.call : "–"); card("alarms", car.alarms.join(", ") || "none"); card("events", car.events.join(", ") || "empty");
-  card("screen", car.screen || "–");
+  card("fuel", car.fuel || "–");
   $("speed").value = car.speed; $("speed-text").textContent = car.speed + " km/h"; $("lock").checked = car.child_lock;
 }
-function show(r) {
-  $("result").className = r.error ? "" : r.action; $("details").hidden = !!r.error;
-  $("what").textContent = r.error ? "No answer" : { run:"The car acts", ask:"The car asks", refuse:"The car does nothing" }[r.action];
-  $("reply").textContent = r.error || r.reply;
-  if (!r.error) {
-    $("heard").textContent = r.heard; $("answer").textContent = r.answer; $("reason").textContent = REASONS[r.reason]; $("ms").textContent = r.ms + (live ? " ms on this computer" : " ms on the processor of my laptop");
-    $("sure").innerHTML = `<span class="bar"><i style="width:${100 * r.sure}%"></i><b style="left:${100 * r.threshold}%"></b></span>`;
-    $("sure").append(`${(100 * r.sure).toFixed(1)} % (acts from ${(100 * r.threshold).toFixed(0)} %)`);
-  }
-  draw(r.car);
-}
-async function say(text) { $("text").value = text; show(await post("/say", { text })); }
 
-$("form").onsubmit = e => { e.preventDefault(); if ($("text").value.trim()) say($("text").value); };
+const showLast = () => { $("chat").scrollTop = $("chat").scrollHeight; };
+function bubble(kind, title, text, note, buttons = []) {
+  document.querySelectorAll(".bubble button").forEach(b => b.remove());              // only the last question can be answered
+  const box = document.createElement("div"); box.className = "bubble " + kind;
+  const add = (tag, content) => { const part = document.createElement(tag); part.textContent = content; if (content) box.append(part); return part; };
+  add("b", title); add("p", text); add("small", note);
+  for (const word of buttons) { const b = add("button", word); b.type = "button"; b.onclick = () => say(word); }
+  $("chat").append(box); showLast();
+}
+function explain(r) {
+  $("heard").textContent = r.heard; $("reason").textContent = REASONS[r.reason] || "–"; $("answer").textContent = "not asked this time"; $("sure").textContent = "–";
+  if (!r.answer) return;
+  const code = text => { const c = document.createElement("code"); c.textContent = text; return c; };
+  $("answer").replaceChildren(code(r.answer)); if (r.ms) $("answer").append(`  in ${r.ms} ms`);
+  if (r.second) $("answer").append(document.createElement("br"), "Second try, only with your words: ", code(r.second));
+  $("sure").innerHTML = `<span class="bar"><i style="width:${100 * r.sure}%"></i><u style="left:${100 * r.threshold}%"></u></span>`;
+  const digits = Math.abs(r.sure - r.threshold) < 0.005 ? 2 : 1;                     // 90.73 % and 90.74 %, not twice 90.7 %
+  const [sure, enough] = [r.sure, r.threshold].map(value => (100 * value).toFixed(digits));
+  $("sure").append(`${sure} %${sure === enough && r.sure < r.threshold ? " (just below)" : ""}, enough from ${enough} %`);
+}
+async function say(text) {
+  bubble("you", "", text); $("text").value = "";
+  try {
+    const r = await post("/say", { text });
+    if (r.error) bubble("", "No answer", r.error); else { bubble(r.action, ACTIONS[r.action], r.reply, r.note, r.buttons); explain(r); }
+    draw(r.car); $("text").placeholder = r.action === "ask" && !$("text").disabled ? "Your answer ..." : "Your own sentence ...";
+  } catch { bubble("", "No answer", "The program of the demo is not running any more. Please start it again."); }
+  showLast(); $("text").focus();                                                     // the boxes above may have changed their height
+}
+async function restart(car) {
+  before = {}; draw((await post("/car", { ...car, reset:true })).car);
+  document.querySelectorAll(".bubble:not(:first-child)").forEach(b => b.remove());
+  DETAILS.forEach((id, n) => { $(id).textContent = EXPLAINED[n]; });
+  $("text").placeholder = "Your own sentence ..."; $("text").focus();
+}
+
+$("form").onsubmit = e => { e.preventDefault(); if ($("text").value.trim()) say($("text").value.trim()); };
 $("speed").oninput = async e => draw((await post("/car", { speed:+e.target.value })).car);
 $("lock").onchange = async e => draw((await post("/car", { child_lock:e.target.checked })).car);
-$("reset").onclick = async () => { before = {}; draw((await post("/car", { reset:true })).car); };
+$("reset").onclick = () => restart({});
+addEventListener("resize", showLast);
 
 (async () => {
-  const start = await fetch("/start").then(r => r.json()), all = Object.values(start.examples).flat();
-  live = start.live; $("mode").textContent = live ? "the model runs on this computer" : "saved answers of the model (examples only)";
+  const start = await fetch("/start").then(r => r.json());
+  $("mode").textContent = start.live ? "runs on this computer, without internet" : "saved answers of the model"; $("examples-only").hidden = start.live;
+  if (!start.live) { $("invite").textContent = "Click an example: these are saved, real answers of the model"; $("text").disabled = $("send").disabled = true; }
   for (const [name, list] of Object.entries(start.examples)) {
-    const title = document.createElement("h2"), box = document.createElement("div"); title.textContent = name; box.className = "examples";
+    const title = document.createElement("h3"), box = document.createElement("div"); box.className = "examples";
+    title.textContent = `${start.live ? "Or click" : "Click"} an example (${name})`; box.append(title);
     for (const text of list) { const b = document.createElement("button"); b.type = "button"; b.textContent = text; b.onclick = () => say(text); box.append(b); }
-    $("groups").append(title, box);
+    $("groups").append(box);
   }
-  draw(start.car);
-  // For the pictures in the README: ?play=0,8,3 says these examples one after the other; &typed=5 only writes the next one.
+  bubble("", "The car", start.live ? HELLO : "Hello! Click an example below."); $("text").placeholder = "Your own sentence ..."; draw(start.car);
+  // For the pictures in the README: ?say=Play+jazz|Louder says these sentences one after the other, &write=... only writes one.
   const query = new URLSearchParams(location.search);
-  if (query.has("play")) {
-    document.body.classList.add("still"); before = {}; draw((await post("/car", { reset:true, speed:+(query.get("speed") || 0) })).car);
-    for (const n of query.get("play").split(",").filter(Boolean)) await say(all[+n]);
-    if (query.has("typed")) $("text").value = all[+query.get("typed")].slice(0, +(query.get("letters") || 200));
+  if (query.has("say")) {
+    document.body.classList.add("still"); await restart({ speed:0 });
+    for (const text of query.get("say").split("|").filter(Boolean)) await say(text);
+    $("text").value = query.get("write") || "";
   }
   document.body.dataset.ready = "yes";
 })();
