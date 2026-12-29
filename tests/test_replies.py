@@ -166,6 +166,16 @@ def test_how_it_is_already(function, args, german, english):
     assert [state_of(function, args, car, language, NOW) for language in (True, False)] == [german, english]
 
 
+def test_more_than_one_alarm():
+    assert i_do("set_alarm", {"when": "Monday and Tuesday at 7:30"}, False) == (
+        "Okay, I'll set two alarms: Monday at 7:30 and Tuesday at 7:30.")
+    assert shall_i("cancel_alarm", {"when": "um 7, um 8 und um 9"}, True) == "Soll ich den Wecker löschen: um 7, um 8 und um 9?"
+    assert shall_i("cancel_alarm", {"when": "um 7 und um 8 und um 9"}, True) == (
+        "Soll ich drei Wecker löschen: um 7, um 8 und um 9?")
+    assert i_do("set_alarm", {"when": "at 11, 12 and 1"}, False) == "Okay, I'll set an alarm: at 11, 12 and 1."
+    assert i_do("set_alarm", {"when": "at 7 and 7:30 pm"}, False) == "Okay, I'll set two alarms: at 7 pm and at 7:30 pm."
+
+
 def test_time_alarms_and_calendar():
     car = Car().state()
     assert told("get_time", {}, car, True, NOW)[0] == "Es ist 09:05 Uhr, Montag, der 28. Dezember 2026."

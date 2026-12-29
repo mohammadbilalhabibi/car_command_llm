@@ -11,7 +11,7 @@ from car_llm import second_reader
 from car_llm.car import Car
 from car_llm.collect import answer_file
 from car_llm.functions import json_schema
-from car_llm.overlooked import later, without
+from car_llm.overlooked import at_clock, later, without
 from car_llm.reader import Reader, only_words_of, read_by_rules
 from car_llm.replies import TELLS
 from car_llm.report import OURS
@@ -232,6 +232,13 @@ def test_a_time_and_something_that_is_missing():
 ])
 def test_a_number_can_be_a_time_or_a_value(said, function, args, time):
     assert later(said, function, args) == time
+
+
+def test_a_clock_time_in_the_middle_of_a_sentence():
+    assert at_clock("kannst du das fenster um acht weiter öffnen") == "um acht"
+    assert at_clock("open the window at half past 8 a bit more") == "at half past 8"
+    for said in ("mach das fenster um 20 prozent weiter auf", "set the volume at half", "turn it down by half", "um die hälfte"):
+        assert at_clock(said) == ""
 
 
 @pytest.mark.parametrize("said, time, rest", [

@@ -432,8 +432,8 @@ flowchart LR
      the model, or if none of them says it, the car asks first. But these are lists of words, so other words can still slip
      through.
    - **It asks before it does something else than the model.** If this code finds another function than the model, the car asks
-     first. Only two things happen at once. A question gets an answer ("If you mean the range: ..."). And the car does what only
-     makes sense after the last sentences: "Undo that", "Hang up", "Stop the navigation", "Cancel that" right after a new alarm,
+     first. Only three things happen at once. A question gets an answer ("If you mean the range: ..."). "Half the music" changes
+     the volume. And the car does what only makes sense after the last sentences: "Undo that", "Hang up", "Stop the navigation", "Cancel that" right after a new alarm,
      and "The first one" after "Shall I delete all of them?".
 
    Does the second reader help? In 213 development sentences from my own grammar the model was not sure, or its answer did not
@@ -632,8 +632,9 @@ pip install -r requirements-train.txt
   ready-made models also had to do more, because they read the functions from the prompt. They answered only a quarter of the
   tests, and the 1B model was a 4-bit file.
 - **One sentence at a time.** All numbers are about single sentences. The conversation in the demo is ordinary code around the
-  model, and I did not measure how often it is right. For example, "Weck mich um 7 und um 8" becomes one alarm and not two,
-  "Open the other window" opens the driver's window, and a new sentence can be taken for the answer to the question before.
+  model, and I did not measure how often it is right. For example, after "Open the window" and "I meant the passenger window"
+  the car asks and then opens the second window, but the first one stays open, "Play No, No, No" is taken for a no, and a new
+  sentence can be taken for the answer to the question before.
 - **New functions need a new training.** The model does not read a list of functions.
 
 ## Next steps

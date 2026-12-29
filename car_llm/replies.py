@@ -7,10 +7,11 @@ from dataclasses import replace
 from datetime import datetime
 
 from car_llm.decision import ASK
+from car_llm.entries import each_time
 from car_llm.facts import COLORS, WINDOWS, told
 from car_llm.functions import BY_NAME, EFFECTS
 from car_llm.positions import parts_of
-from car_llm.text import FILLER
+from car_llm.text import FILLER, normalise
 from car_llm.validator import RUN, WITHOUT_PLACE, Verdict
 from car_llm.words import SORRY
 
@@ -62,6 +63,7 @@ PHRASES = {
     ("cancel_event", ""): ("aus dem Kalender löschen", "delete from the calendar"),
     ("cancel_event", "all"): ("alle Termine löschen", "delete all calendar entries"),
 }
+SEVERAL = {"set_alarm": ("{} Wecker stellen", "set {} alarms"), "cancel_alarm": ("{} Wecker löschen", "delete {} alarms")}
 GLASS = {None: ("die Scheiben", "the windscreen and the rear window"), "front": ("die Frontscheibe", "the windscreen"),
          "rear": ("die Heckscheibe", "the rear window")}
 ITEMS = {
@@ -127,6 +129,8 @@ REASONS = {
     "said_no": ("Okay, dann mache ich nichts.", "Okay, then I do nothing."),
     "sorry": SORRY,
     "other_part": ("Den anderen Teil kann ich nicht.", "I cannot do the other part."),
+    "which": ("Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“",
+              "Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”"),
     "nothing_there": ("Ich habe nichts gefunden, was ich löschen könnte.", "I found nothing to delete."),
     "undone": ("Okay, es ist wieder wie vorher.", "Okay, everything is as it was before."),
     "not_undone": ("Es gibt nichts, was ich zurücknehmen kann.", "There is nothing that I can undo."),
@@ -176,7 +180,10 @@ def as_written(words: str, said: str) -> str:
     """Words of the driver in the way they were written: "münchen" -> "München", "6 januar" -> "6. Januar"."""
     every = words.split()
     for end in range(len(every), 0, -1):                                    # the words do not have to stand side by side
-        found = re.search(r"(?<!\w)" + r"[\W_]+".join(map(re.escape, every[:end])) + r"(?!\w)", said, re.IGNORECASE)
+        if end < len(every) and every[end - 1].isdigit() and re.fullmatch(r"[0-5]\d", every[end]):       # "7 30" stays together
+            continue
+        letters = r"[\W_]+".join(map(re.escape, every[:end])).replace(r"\.", "[.,]")                    # "7,15" is "7.15" here
+        found = re.search(rf"(?<!\w){letters}(?!\w)", said, re.IGNORECASE)
         if found:
             at_start = found.start() == 0 and every[0] in FILLER            # "At 7": only a capital letter because it comes first
             first = found[0][0].lower() + found[0][1:] if at_start else found[0]
@@ -250,6 +257,14 @@ def phrase(function: str, args: dict, german: bool) -> tuple[str, str]:
         item=ITEMS[args.get("item")][not german], value=_number(args.get("value", 0), german), what=texts.get("what"),
         name=texts.get("name"))
     details = [value for name, value in texts.items() if f"{{{name}}}" not in template]
+    when = texts.get("when", "")
+    times = each_time(normalise(when, "de" if german else "en"), when) if function in SEVERAL else []
+    if len(times) > 1:                                                      # "Wake me up on Monday and Tuesday at 7"
+        number = {2: ("zwei", "two"), 3: ("drei", "three")}.get(len(times), (len(times), len(times)))
+        words = SEVERAL[function][not german].format(number[not german])
+        parts = [re.split(r"(?<=\b(?:at|um))\s", time) for time in times]  # "at 7 and 7:30": here "at 7:30" stands nowhere
+        *first, last = [" ".join(as_written(part, when) for part in time) for time in parts]
+        details = [f"{', '.join(first)} {'und' if german else 'and'} {last}"]
     return words, ": " + ", ".join(details) if details else ""
 
 

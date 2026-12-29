@@ -193,6 +193,92 @@ Soll ich die Navigation starten: nach Hause? [Ja/Nein]
 > Set a third alarm for 9
 Okay, I'll set an alarm: 9.
 
+> Half the volume
+Okay, I'll set the volume to 15 percent.
+> Turn the volume down by half
+Okay, I'll set the volume to 8 percent.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Halve the brightness
+Okay, I'll set the cabin light to 25 percent.
+
+> Don't halve the volume
+I do nothing. That was not a command, or I cannot do it.
+
+> Halbiere die Lautstärke nicht
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Did you halve the volume?
+Shall I set the volume to 15 percent? [Yes/No]
+
+> Halve the volume in ten minutes
+I cannot plan anything, I can only do it right now. Shall I set the volume to 15 percent? [Yes/No]
+> Yes
+Okay, I'll set the volume to 15 percent.
+
+> Turn the music down in half an hour
+I cannot plan anything, I can only do it right now. Shall I turn down the volume? [Yes/No]
+
+> Erhöhe die Lautstärke um die Hälfte
+Okay, ich stelle den Ton um 50 Prozent lauter.
+
+> Turn the volume down, but not by half
+Shall I turn down the volume? [Yes/No]
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Turn off the light in the front
+Okay, I'll turn off the cabin light in the front.
+> Halve the light in the back
+Okay, I'll set the cabin light to 25 percent in the back.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Dim the headlights to half
+This simulated car does not have that.
+
+> Turn on the light in the back
+Okay, I'll turn on the cabin light in the back.
+> Halve the brightness
+Okay, I'll set the cabin light to 25 percent in the back.
+> And the volume
+How loud should it be?
+
+> Turn it down by half
+Okay, I'll set the volume to 15 percent.
+> Again
+Okay, I'll set the volume to 8 percent.
+> No, by 10
+Shall I turn down the volume by 10 percent? [Yes/No]
+
+> Kannst du die Lautstärke um acht halbieren?
+Ich kann nichts planen, das geht nur sofort. Soll ich den Ton auf 15 Prozent stellen? [Ja/Nein]
+> Nein
+Okay, dann mache ich nichts.
+
+> Remind me to halve the volume
+Shall I add to the calendar: halve the volume? [Yes/No]
+
+= volume 60
+> Can you half the volume?
+Okay, I'll set the volume to 30 percent.
+
+= volume 60
+> Half the volume at 8
+I cannot plan anything, I can only do it right now. Shall I set the volume to 30 percent? [Yes/No]
+
+= volume 60
+> Half the volume in ten minutes
+I cannot plan anything, I can only do it right now. Shall I set the volume to 30 percent? [Yes/No]
+
+> Open all windows except the driver's in ten minutes
+I cannot plan anything, I can only do it right now. Shall I open the rear windows? [Yes/No]
+(After that I will go on with the rest.)
+
+> Hang up except the window
+I do nothing. That was not a command, or I cannot do it.
+
 # The driver only says how it feels
 > Mir ist kalt
 Soll ich die Temperatur höher stellen? [Ja/Nein]
@@ -2449,6 +2535,45 @@ Shall I call Lisa? [Yes/No]
 > Yes
 Okay, I'll call Lisa.
 
+> Turn on the light and wake me up at 7 and 8
+Okay, I'll turn on the cabin light.
+Okay, I'll set two alarms: at 7 and at 8.
+
+> Open the window and close the other window
+Okay, I'll open the driver's window.
+It is like that already: The passenger's window is closed.
+
+> Halve the volume and turn on the light
+Okay, I'll set the volume to 15 percent.
+Okay, I'll turn on the cabin light.
+
+> Open the other windows and turn on the light
+Okay, I'll turn on the cabin light.
+Shall I open all windows? [Yes/No]
+
+> Open the window and close the other windows
+Okay, I'll open the driver's window.
+It is like that already: The rear windows are closed.
+It is like that already: The passenger's window is closed.
+
+> Halbiere die Lautstärke und mach das Licht an
+Okay, ich stelle den Ton auf 15 Prozent.
+Okay, ich schalte das Innenlicht ein.
+
+> Set the temperature to 22 and 50 percent light
+Okay, I'll set the temperature to 22 degrees.
+Okay, I'll set the cabin light to 50 percent.
+
+> Turn on the light, wake me up at 7, 8 and 9 and play music
+Okay, I'll turn on the cabin light.
+Okay, I'll set three alarms: at 7, at 8 and at 9.
+Okay, I'll play music.
+
+> Cancel the alarm and set the temperature to 22 and 20 in the back
+I found nothing to delete.
+Okay, I'll set the temperature to 22 degrees.
+Okay, I'll set the temperature to 20 degrees in the back.
+
 # "And" does not always stand between two commands
 > Play rock and roll
 Okay, I'll play rock and roll.
@@ -3032,6 +3157,268 @@ Okay, ich stelle den Ton leiser.
 > Reicht
 Okay, dann lasse ich es so.
 
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Now the other one
+Okay, I'll open the passenger's window to 50 percent.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Mach das andere Fenster auf
+Okay, ich öffne das Beifahrerfenster.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Mach die anderen Fenster auf
+Okay, ich öffne die hinteren Fenster.
+Okay, ich öffne das Beifahrerfenster.
+
+> Open the other window
+Shall I open the passenger's window? [Yes/No]
+> Yes
+Okay, I'll open the passenger's window.
+
+> Open the other windows
+Shall I open all windows? [Yes/No]
+
+> Sitzheizung an
+Okay, ich schalte die Sitzheizung beim Fahrer ein.
+> Auf dem anderen Sitz auch
+Okay, ich schalte die Sitzheizung beim Beifahrer ein.
+
+> Turn on the seat heating on the other seat
+Shall I turn on the seat heating for the passenger? [Yes/No]
+
+> Open the sunroof
+Okay, I'll open the sunroof.
+> The other one
+I do nothing. That was not a command, or I cannot do it.
+
+> Open the rear left window
+Okay, I'll open the rear left window.
+> Turn on the seat heating
+Okay, I'll turn on the seat heating for the driver.
+> And the other seat
+Okay, I'll turn on the seat heating for the passenger.
+
+> The window
+Open or close the window?
+> The passenger's window
+Open or close the window?
+> Open
+Okay, I'll open the passenger's window.
+
+> Das Fenster
+Soll ich das Fenster öffnen oder schließen?
+> Das andere
+Soll ich das Fenster öffnen oder schließen?
+> Auf
+Okay, ich öffne das Beifahrerfenster.
+
+> The window
+Open or close the window?
+> Open
+Okay, I'll open the driver's window.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Don't open the window a bit more
+I do nothing. That was not a command, or I cannot do it.
+
+> Mach das Fenster halb auf
+Okay, ich öffne das Fahrerfenster auf 50 Prozent.
+> Mach das Fenster nicht noch weiter auf
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Open the window a bit more when we arrive
+I cannot plan anything, I can only do it right now. Shall I open the driver's window to 70 percent? [Yes/No]
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Open the window a bit more, but not all the way
+Okay, I'll open the driver's window to 70 percent.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Did you open the window a bit more?
+Shall I open the driver's window to 70 percent? [Yes/No]
+
+> Open the window
+Okay, I'll open the driver's window.
+> Turn on the other light
+Okay, I'll turn on the cabin light.
+
+> Open the window
+Okay, I'll open the driver's window.
+> On the other hand, it's cold
+If you mean the weather: That does not work here, because this demo runs without the internet.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Open the other ones
+Okay, I'll open the rear windows.
+Okay, I'll open the passenger's window.
+
+> Open all windows
+Okay, I'll open all windows.
+> Close the other window
+Shall I close the passenger's window? [Yes/No]
+
+> Open all windows
+Okay, I'll open all windows.
+> Close the other windows
+Shall I close all windows? [Yes/No]
+
+> Open the other ones
+Shall I play other? [Yes/No]
+
+> Are the other windows open?
+All windows and the sunroof are closed.
+
+> Open the passenger's window halfway
+Okay, I'll open the passenger's window to 50 percent.
+> Open the window
+Okay, I'll open the driver's window.
+> Open the other window a bit more
+Okay, I'll open the passenger's window to 70 percent.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Mach die anderen Fenster etwas weiter auf
+Okay, ich öffne die hinteren Fenster einen Spalt.
+Okay, ich öffne das Beifahrerfenster einen Spalt.
+
+> Open the window to 30 percent
+Okay, I'll open the driver's window to 30 percent.
+> The other windows too
+Okay, I'll open the rear windows to 30 percent.
+Okay, I'll open the passenger's window to 30 percent.
+
+> Open all windows
+Okay, I'll open all windows.
+> Open the driver's window
+It is like that already: The driver's window is open.
+> Close all other windows
+Okay, I'll close the rear windows.
+Okay, I'll close the passenger's window.
+
+> Das Beifahrerfenster
+Soll ich das Fenster öffnen oder schließen?
+> Mach das andere auf
+Okay, ich öffne das Fahrerfenster.
+
+> Can I open the passenger's window?
+Shall I open the passenger's window? [Yes/No]
+> The other one
+Shall I open the driver's window? [Yes/No]
+> Yes
+Okay, I'll open the driver's window.
+
+> Es ist stickig hier
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+> Ja, das andere
+Soll ich das Beifahrerfenster öffnen? [Ja/Nein]
+> Ja
+Okay, ich öffne das Beifahrerfenster.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Tell Anna to open the other window
+Shall I open the passenger's window? [Yes/No]
+
+> Turn on the seat heating
+Okay, I'll turn on the seat heating for the driver.
+> And the other one
+Okay, I'll turn on the seat heating for the passenger.
+> The other one
+It is like that already: The seat heating for the driver is at level 1.
+
+> Mach das Fenster halb auf
+Okay, ich öffne das Fahrerfenster auf 50 Prozent.
+> Mach das Fenster weiter auf, aber nicht zu weit
+Okay, ich öffne das Fahrerfenster auf 70 Prozent.
+> Mach das Fenster um 8 noch etwas weiter auf
+Ich kann nichts planen, das geht nur sofort. Soll ich das Fahrerfenster auf 90 Prozent öffnen? [Ja/Nein]
+
+= volume 60
+> Can I halve the volume?
+Shall I set the volume to 30 percent? [Yes/No]
+> No, 40
+Shall I set the volume to 40 percent? [Yes/No]
+
+= light {"driver": 100, "passenger": 100, "rear": 20}
+> Halve the light in the front
+Okay, I'll set the cabin light to 50 percent in the front.
+> And in the back too
+Okay, I'll set the cabin light to 10 percent in the back.
+
+> Turn on the light
+Okay, I'll turn on the cabin light.
+> Turn it down by half
+Okay, I'll set the cabin light to 25 percent.
+
+> Sitzheizung an
+Okay, ich schalte die Sitzheizung beim Fahrer ein.
+> Den anderen Sitz auf Stufe 2
+Okay, ich stelle die Sitzheizung beim Beifahrer auf Stufe 2.
+
+> Turn on the seat heating
+Okay, I'll turn on the seat heating for the driver.
+> Put the other seat back
+I do nothing. That was not a command, or I cannot do it.
+
+> Open the window
+Okay, I'll open the driver's window.
+> The other one
+Okay, I'll open the passenger's window.
+> Close the other one
+Shall I close the driver's window? [Yes/No]
+
+> Open the window
+Okay, I'll open the driver's window.
+> Can I open the other one?
+Shall I open the passenger's window? [Yes/No]
+
+> Open the window
+Okay, I'll open the driver's window.
+> Is the other window open?
+Open: the driver's window (100 %).
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Das andere nicht
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> The rear left window
+Open or close the window?
+> Open the other windows
+Okay, I'll open the front windows.
+Okay, I'll open the rear right window.
+
+> Kann ich das Fenster öffnen?
+Soll ich das Fahrerfenster öffnen? [Ja/Nein]
+> Ja, das andere auch
+Okay, ich öffne das Fahrerfenster.
+Okay, ich öffne das Beifahrerfenster.
+
+> Can I open the window?
+Shall I open the driver's window? [Yes/No]
+> Yes, open the other one
+Shall I open the passenger's window? [Yes/No]
+
+> Add an appointment
+What should I put into the calendar?
+> The heating
+Shall I add to the calendar: heating? [Yes/No]
+
+= windows {"driver": 50, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Open the window a bit more
+Okay, I'll open the driver's window to 70 percent.
+> And the rear left window
+Okay, I'll open the rear left window to 70 percent.
+
 # Questions about the car
 > Is the light on?
 The cabin light is off.
@@ -3478,6 +3865,175 @@ Shall I add to the calendar: lunch, 10 and 12? [Yes/No]
 > No
 Okay, then I do nothing.
 
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Lösche die Wecker um 7 und um 8
+Okay, ich lösche den Wecker: um 7.
+Okay, ich lösche den Wecker: um 8.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Undo that
+Okay, everything is as it was before.
+
+> Set two alarms, at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+
+> Weck mich am Montag und am Dienstag um 7
+Okay, ich stelle zwei Wecker: Montag um 7 und Dienstag um 7.
+
+> Weck mich
+Für wann soll ich den Wecker stellen?
+> Um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Nein, um 8 und um 9
+Soll ich zwei Wecker stellen: um 8 und um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle zwei Wecker: um 8 und um 9.
+
+> Weck mich jeden Tag um 7 und um 8
+Okay, ich stelle zwei Wecker: jeden Tag um 7 und jeden Tag um 8.
+
+> Wake me up between 7 and 8
+Shall I set two alarms: 7 and 8? [Yes/No]
+
+> Weck mich um 7 und um 7
+Okay, ich stelle einen Wecker: um 7 und um 7.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7.
+
+> Wake me up at 11 and at 1 pm
+Okay, I'll set two alarms: at 11 and at 1 pm.
+
+> Wake me up at 7 and 8 pm
+Okay, I'll set two alarms: at 7 pm and at 8 pm.
+
+> Weck mich am Montag und Dienstag um 7 und um 8
+Okay, ich stelle einen Wecker: Montag und Dienstag um 7 und um 8.
+
+> Wake me up at 7 and play Simon & Garfunkel
+Okay, I'll set an alarm: at 7.
+Okay, I'll play Simon & Garfunkel.
+
+> Don't wake me up at 7 and at 8
+Shall I set two alarms: at 7 and at 8? [Yes/No]
+
+> Wake me up at 6, 7 and 8
+Okay, I'll set three alarms: at 6, at 7 and at 8.
+
+> Weck mich um 7,15 Uhr
+Okay, ich stelle einen Wecker: um 7,15 Uhr.
+
+> Weck mich am Montag um 7
+Okay, ich stelle einen Wecker: Montag um 7.
+> Und um 8 und um 9
+Soll ich zwei Wecker stellen: Montag um 8 und Montag um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle zwei Wecker: Montag um 8 und Montag um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: Montag um 7, Montag um 8, Montag um 9.
+
+> Wake me up tomorrow at 7 and at 8
+Okay, I'll set two alarms: tomorrow at 7 and tomorrow at 8.
+> No, at 9 and at 10
+Shall I set two alarms: tomorrow at 9 and tomorrow at 10? [Yes/No]
+> Yes
+Okay, I'll set two alarms: tomorrow at 9 and tomorrow at 10.
+> Which alarms are set?
+Your alarms: tomorrow at 9, tomorrow at 10.
+
+> Weck mich morgen früh um 7 und um 20 Uhr
+Okay, ich stelle zwei Wecker: morgen früh um 7 und morgen um 20 Uhr.
+> Lösch das wieder
+Okay, ich lösche zwei Wecker: morgen früh um 7 und morgen um 20 Uhr.
+> Welche Wecker sind gestellt?
+Es ist kein Wecker gestellt.
+
+> Set an alarm for tomorrow
+What time should the alarm be?
+> At 7 and at 8
+Okay, I'll set two alarms: tomorrow at 7 and tomorrow at 8.
+> Delete both
+Shall I delete all alarms? [Yes/No]
+> Yes
+Okay, I'll delete all alarms.
+
+> Wake me up on Monday and Tuesday at 7
+Okay, I'll set two alarms: Monday at 7 and Tuesday at 7.
+> Delete the alarms on Monday and Tuesday
+Okay, I'll delete the alarm: Monday at 7.
+Okay, I'll delete the alarm: Tuesday at 7.
+
+> Kannst du mich um sechs, sieben und acht wecken?
+Okay, ich stelle drei Wecker: um sechs, um sieben und um acht.
+
+> Wake me up at 11, 12 and 1
+Okay, I'll set an alarm: at 11, 12 and 1.
+
+> How do I set an alarm for Monday and Tuesday at 7?
+Shall I set two alarms: Monday at 7 and Tuesday at 7? [Yes/No]
+> No
+Okay, then I do nothing.
+
+> Set an alarm
+What time should the alarm be?
+> No alarm at 7
+Okay, then I do nothing.
+
+> Set an alarm
+What time should the alarm be?
+> I have meetings at 7 and at 8
+If you mean the calendar: Your calendar is empty.
+What time should the alarm be?
+
+> Add a meeting with Tom on Thursday at 8
+Shall I add to the calendar: meeting with Tom, Thursday at 8? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting with Tom, Thursday at 8.
+> No, on Friday at 7,15 with Anna
+Shall I add to the calendar: meeting with Anna, Friday at 7,15? [Yes/No]
+
+> Can you wake me up at 7am and 8am?
+Okay, I'll set two alarms: at 7 am and at 8 am.
+
+> Mach das Licht an und weck mich um 7 und um 8 danke
+Okay, ich schalte das Innenlicht ein.
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+
+> Weck mich um 7, 15 Uhr
+Okay, ich stelle einen Wecker: um 7, 15 Uhr.
+
+> Wake me up at 11, 12 and 1
+Okay, I'll set an alarm: at 11, 12 and 1.
+> Which alarms are set?
+Your alarms: at 11, 12 and 1.
+
+> Set three alarms for 6, 7 and 8
+Okay, I'll set three alarms: 6, 7 and 8.
+> Delete both alarms
+That is more than one entry. Shall I delete all of them? [Yes/No]
+
+> Wecker um 7 und um 8?
+Soll ich zwei Wecker stellen: um 7 und um 8? [Ja/Nein]
+
+> Weck mich um 7, um 8, um 10
+Okay, ich stelle drei Wecker: um 7, um 8 und um 10.
+
+> Weck mich am Montag und Dienstag
+Für wann soll ich den Wecker stellen?
+> Um 7
+Okay, ich stelle zwei Wecker: Montag um 7 und Dienstag um 7.
+> Welche Wecker sind gestellt?
+Deine Wecker: Montag um 7, Dienstag um 7.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, wake me up at 8 and at 9
+Okay, I'll set two alarms: at 8 and at 9.
+
 # Small talk
 > Hello, how are you?
 I am fine, thanks! What can I do for you?
@@ -3776,3 +4332,913 @@ Okay, ich schließe das Fahrerfenster bis auf einen Spalt.
 Soll ich die Heizung einschalten? [Ja/Nein]
 > Ja
 Das ist schon so: Die Heizung ist an.
+
+# The other window
+= windows {"driver": 80, "passenger": 20, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Close the window a bit
+Okay, I'll set the driver's window to 60 percent.
+> The other one too
+Okay, I'll close the passenger's window.
+> The other one too
+Shall I set the driver's window to 40 percent? [Yes/No]
+
+= windows {"driver": 50, "passenger": 80, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Mach das Fenster etwas weiter auf
+Okay, ich öffne das Fahrerfenster auf 70 Prozent.
+> Das andere auch
+Okay, ich öffne das Beifahrerfenster.
+
+> Open the window
+Okay, I'll open the driver's window.
+> The other one too?
+Shall I open the passenger's window? [Yes/No]
+
+> Open the window
+Okay, I'll open the driver's window.
+> Open the other windows?
+Shall I open the rear windows? [Yes/No]
+(After that I will go on with the rest.)
+> Yes
+Okay, I'll open the rear windows.
+Shall I open the passenger's window? [Yes/No]
+
+> Open the window
+Okay, I'll open the driver's window.
+> Tell Anna to open the other windows
+Shall I open the rear windows? [Yes/No]
+(After that I will go on with the rest.)
+
+> Open the window
+Okay, I'll open the driver's window.
+> Ok open the other windows
+Open or close the window?
+(After that I will go on with the rest.)
+
+> Open the rear left window
+Okay, I'll open the rear left window.
+> The other one
+Okay, I'll open the rear right window.
+
+> Turn up the seat heating
+Okay, I'll turn up the seat heating for the driver.
+> The other one too
+Okay, I'll turn up the seat heating for the passenger.
+> The other one too
+Shall I turn up the seat heating for the driver? [Yes/No]
+
+> Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Sitzheizung an
+Okay, ich schalte die Sitzheizung beim Fahrer ein.
+> Das andere auch
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Open the other half
+I do nothing. That was not a command, or I cannot do it.
+
+> Open the window
+Okay, I'll open the driver's window.
+> The other one please and the light on
+Okay, I'll turn on the cabin light.
+
+> Can I open all windows except the driver's?
+Shall I open the rear windows? [Yes/No]
+(After that I will go on with the rest.)
+> Yes
+Okay, I'll open the rear windows.
+Shall I open the passenger's window? [Yes/No]
+> Yes
+Okay, I'll open the passenger's window.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Open the other windows in 5 minutes
+I cannot plan anything, I can only do it right now. Shall I open the rear windows? [Yes/No]
+(After that I will go on with the rest.)
+> Yes
+Okay, I'll open the rear windows.
+I cannot plan anything, I can only do it right now. Shall I open the passenger's window? [Yes/No]
+> Yes
+Okay, I'll open the passenger's window.
+
+= windows {"driver": 80, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Mach das Fenster halb zu
+Okay, ich stelle das Fahrerfenster auf 50 Prozent.
+> Die anderen Fenster auch
+Soll ich die hinteren Fenster auf 50 Prozent öffnen? [Ja/Nein]
+(Danach geht es mit dem Rest weiter.)
+
+= windows {"driver": 80, "passenger": 20, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Close the window halfway
+Okay, I'll set the driver's window to 50 percent.
+> The other one too
+Shall I open the passenger's window to 50 percent? [Yes/No]
+> Yes
+Okay, I'll open the passenger's window to 50 percent.
+
+= windows {"driver": 0, "passenger": 80, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> The other one too
+Shall I set the passenger's window to 50 percent? [Yes/No]
+
+= windows {"driver": 70, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Open the window a bit more
+Okay, I'll open the driver's window to 90 percent.
+> The other one too
+Okay, I'll open the passenger's window a little.
+
+> Open the window
+Okay, I'll open the driver's window.
+> Not so far
+Okay, I'll set the driver's window to 80 percent.
+> The other one too
+Okay, I'll open the passenger's window to 80 percent.
+
+= windows {"driver": 80, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Close the window a bit
+Okay, I'll set the driver's window to 60 percent.
+> A bit more?
+Shall I set the driver's window to 40 percent? [Yes/No]
+
+= windows {"driver": 80, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Close the window almost completely
+Okay, I'll close the driver's window almost completely.
+> The other one too
+Shall I open the passenger's window a little? [Yes/No]
+
+# Half of it
+= volume 60
+> Halve the volume?
+Shall I set the volume to 30 percent? [Yes/No]
+
+= volume 60
+> It's half as loud now
+Shall I set the volume to 30 percent? [Yes/No]
+
+= light {"driver": 80, "passenger": 80, "rear": 80}
+> Dim the light by half except in the back
+Okay, I'll set the cabin light to 40 percent in the front.
+
+= volume 60
+> Turn it down by half
+Okay, I'll set the volume to 30 percent.
+> And the fan
+Which level for the fan?
+
+> Halve the volume
+Okay, I'll set the volume to 15 percent.
+> Turn it up
+Okay, I'll turn up the volume.
+> set the volume to 15 percent
+Okay, I'll set the volume to 15 percent.
+> A bit more
+Okay, I'll turn up the volume.
+
+= light {"driver": 80, "passenger": 80, "rear": 80}
+> Halve the light
+Okay, I'll set the cabin light to 40 percent.
+> No, the volume
+Shall I set the volume to 15 percent? [Yes/No]
+> Yes
+Okay, I'll set the volume to 15 percent.
+
+= volume 60
+> Halve the volume
+Okay, I'll set the volume to 30 percent.
+> Again?
+Shall I set the volume to 15 percent? [Yes/No]
+
+= volume 60
+> Halve the volume and the light?
+Shall I set the volume to 30 percent? [Yes/No]
+(I cannot do the other part.)
+
+= volume 60
+> Halve the volume
+Okay, I'll set the volume to 30 percent.
+> set the volume to 30 percent
+It is like that already: The volume is at 30 percent.
+> A bit more
+Okay, I'll turn up the volume.
+
+> Halve the volume?
+Shall I set the volume to 15 percent? [Yes/No]
+> Yes
+Okay, I'll set the volume to 15 percent.
+> Again
+Okay, I'll set the volume to 8 percent.
+
+# A bit more
+= windows {"driver": 50, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Close the window a bit
+Okay, I'll set the driver's window to 30 percent.
+> A bit more open
+Okay, I'll open the driver's window to 50 percent.
+
+> Mach das Fenster auf
+Okay, ich öffne das Fahrerfenster.
+> Nicht so weit
+Okay, ich stelle das Fahrerfenster auf 80 Prozent.
+> Etwas weiter auf
+Okay, ich öffne das Fahrerfenster.
+
+= windows {"driver": 50, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Mach die Seitenscheibe ein bisschen weiter auf
+Okay, ich öffne das Fahrerfenster auf 70 Prozent.
+
+= windows {"driver": 50, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Mach mein Fenster um ein bisschen weiter auf
+Okay, ich öffne das Fahrerfenster auf 70 Prozent.
+
+= windows {"driver": 50, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Open the window a bit more, not completely
+Okay, I'll open the driver's window to 70 percent.
+
+= windows {"driver": 50, "passenger": 0, "rear_left": 0, "rear_right": 0, "sunroof": 0}
+> Hab ich das Fenster noch offen?
+Offen: das Fahrerfenster (50 %).
+
+> Open the window halfway
+Okay, I'll open the driver's window to 50 percent.
+> Undo
+Okay, everything is as it was before.
+> A bit more
+Shall I turn up the volume? [Yes/No]
+
+# Several alarms
+> Weck mich jeden Samstag und Sonntag um 9
+Okay, ich stelle einen Wecker: jeden Samstag und Sonntag um 9.
+
+> Weck mich heute um 23 Uhr und um 6 Uhr
+Okay, ich stelle einen Wecker: heute um 23 Uhr und um 6 Uhr.
+
+> Weck mich um 7 und um 8 am Montag und um 9 am Dienstag
+Okay, ich stelle drei Wecker: um 7 am Montag, um 8 am Montag und um 9 am Dienstag.
+
+> Weck mich um 5 und 10 nach 7
+Okay, ich stelle einen Wecker: um 5 und 10 nach 7.
+
+> Weck mich um 6 und um 7, 15
+Okay, ich stelle einen Wecker: um 6 und um 7, 15.
+
+> Wecker um 7 und 8 an
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Mach die Wecker um 7 und um 8 aus
+Soll ich den Wecker löschen: um 7? [Ja/Nein]
+(Danach geht es mit dem Rest weiter.)
+> Ja
+Okay, ich lösche den Wecker: um 7.
+Soll ich den Wecker löschen: um 8? [Ja/Nein]
+> Ja
+Okay, ich lösche den Wecker: um 8.
+
+> Wake me up at 7:15, 7:30 and 7:45
+Okay, I'll set three alarms: at 7:15, at 7:30 and at 7:45.
+> Which alarms are set?
+Your alarms: at 7:15, at 7:30, at 7:45.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Kannst du die Wecker um 7 und um 8 löschen?
+Soll ich den Wecker löschen: um 7? [Ja/Nein]
+(Danach geht es mit dem Rest weiter.)
+> Ja
+Okay, ich lösche den Wecker: um 7.
+Soll ich den Wecker löschen: um 8? [Ja/Nein]
+> Ja
+Okay, ich lösche den Wecker: um 8.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Can I delete the alarms at 7 and at 8?
+Shall I delete the alarm: at 7? [Yes/No]
+(After that I will go on with the rest.)
+> Yes
+Okay, I'll delete the alarm: at 7.
+Shall I delete the alarm: at 8? [Yes/No]
+> No
+Okay, then I do nothing.
+
+= alarms ["at 7", "at 8", "at 9"]
+> Delete both alarms
+That is more than one entry. Shall I delete all of them? [Yes/No]
+> Yes
+Okay, I'll delete all alarms.
+
+> Can I set an alarm tomorrow morning at 7?
+Shall I set an alarm: tomorrow morning at 7? [Yes/No]
+> No, at 8 and at 9 pm
+Shall I set two alarms: tomorrow morning at 8 and tomorrow at 9 pm? [Yes/No]
+> Yes
+Okay, I'll set two alarms: tomorrow morning at 8 and tomorrow at 9 pm.
+
+> Can I set an alarm at 7?
+Shall I set an alarm: at 7? [Yes/No]
+> Yes, at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+
+> Wake me up tomorrow at 7 and at 8
+Okay, I'll set two alarms: tomorrow at 7 and tomorrow at 8.
+> No, at 8 and at 9
+Shall I set two alarms: tomorrow at 8 and tomorrow at 9? [Yes/No]
+> Yes
+Okay, I'll set two alarms: tomorrow at 8 and tomorrow at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Not at 8, at 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 7, at 9.
+
+> Wake me up tomorrow at 7 and at 8
+Okay, I'll set two alarms: tomorrow at 7 and tomorrow at 8.
+> Move the alarm at 7 to 9
+Shall I set an alarm: tomorrow at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: tomorrow at 9.
+> Which alarms are set?
+Your alarms: tomorrow at 8, tomorrow at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker auf 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+> Verschieb den Wecker um 8 auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7, um 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Mach den Wecker um 7 aus
+Soll ich den Wecker löschen: um 7? [Ja/Nein]
+> Ja
+Okay, ich lösche den Wecker: um 7.
+
+> Wake me up at 7 am and at 7 pm
+Okay, I'll set two alarms: at 7 am and at 7 pm.
+> Not at 7 am, at 9 am
+Shall I set an alarm: at 9 am? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9 am.
+> Which alarms are set?
+Your alarms: at 7 pm, at 9 am.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Not at 7
+Sorry. What should I do instead?
+> At 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 8, at 9.
+
+> Volume 40
+Okay, I'll set the volume to 40 percent.
+> Not 40, 50
+Shall I set the volume to 50 percent? [Yes/No]
+> Yes
+Okay, I'll set the volume to 50 percent.
+
+> Can I set an alarm at 7?
+Shall I set an alarm: at 7? [Yes/No]
+> No, 7,15
+Shall I set an alarm: 7,15? [Yes/No]
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Nein, nicht um 8 Uhr, sondern um 9 Uhr
+Soll ich einen Wecker stellen: um 9 Uhr? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9 Uhr.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7, um 9 Uhr.
+
+> Weck mich morgen um 7 und am Montag um 8
+Okay, ich stelle zwei Wecker: morgen um 7 und Montag um 8.
+> Nicht am Montag, am Dienstag
+Soll ich einen Wecker stellen: Dienstag um 8? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: Dienstag um 8.
+> Welche Wecker sind gestellt?
+Deine Wecker: morgen um 7, Dienstag um 8.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move the alarm at 7 to quarter to 9
+Shall I set an alarm: at quarter to 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at quarter to 9.
+> Which alarms are set?
+Your alarms: at 8, at quarter to 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Add a meeting tomorrow at 3
+Okay, I'll add to the calendar: meeting, tomorrow at 3.
+> Move the alarm at 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 8, at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Add a meeting tomorrow at 3
+Okay, I'll add to the calendar: meeting, tomorrow at 3.
+> Move the alarm to 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> The one at 8
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 7, at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Kannst du den Wecker um 8 auf 9 verschieben?
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 7, um 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Set the alarm at 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 8, at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Mach die Wecker um 7 und um 8 bitte aus
+Soll ich den Wecker löschen: um 7? [Ja/Nein]
+(Danach geht es mit dem Rest weiter.)
+> Ja
+Okay, ich lösche den Wecker: um 7.
+Soll ich den Wecker löschen: um 8? [Ja/Nein]
+> Ja
+Okay, ich lösche den Wecker: um 8.
+
+> Wake me up every day at 7 and at 8
+Okay, I'll set two alarms: every day at 7 and every day at 8.
+> Move the alarm at 8 to 9
+Shall I set an alarm: every day at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: every day at 9.
+
+> Wake me up at 10
+Okay, I'll set an alarm: at 10.
+> Make it 10 to 9
+Shall I set an alarm: at 10 to 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 10 to 9.
+
+> Wake me up at 5
+Okay, I'll set an alarm: at 5.
+> Move the alarm to 5 to 8
+Shall I set an alarm: at 5 to 8? [Yes/No]
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker auf 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+> Den Wecker um 7
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 8, um 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Den Wecker lieber um 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+> Den ersten
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: um 8, um 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move it to 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> Delete the first one
+Shall I delete the alarm: at 7? [Yes/No]
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Change the alarm at 6 to 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> The first one
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich morgen um 7 und am Montag um 7
+Okay, ich stelle zwei Wecker: morgen um 7 und Montag um 7.
+> Verschieb den Wecker um 7 auf 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+
+> Weck mich um halb 8 und um 8
+Okay, ich stelle zwei Wecker: um halb 8 und um 8.
+> Verschieb den Wecker um 8 auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+> Welche Wecker sind gestellt?
+Deine Wecker: um halb 8, um 9.
+
+> Wake me up at 7:30 and at 8
+Okay, I'll set two alarms: at 7:30 and at 8.
+> Move the alarm at 7 to 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+
+> Volume 40
+Okay, I'll set the volume to 40 percent.
+> Not 40,50
+Shall I set the volume to 50 percent? [Yes/No]
+
+> Can I set an alarm at 7?
+Shall I set an alarm: at 7? [Yes/No]
+> Not 7, 8
+Shall I set an alarm: 8? [Yes/No]
+
+> Wake me up at 10
+Okay, I'll set an alarm: at 10.
+> Set the alarm at 10 to 9
+Okay, I'll set an alarm: at 10 to 9.
+
+> Wake me up at 10
+Okay, I'll set an alarm: at 10.
+> Move the alarm 10 to 9
+Shall I set an alarm: at 10 to 9? [Yes/No]
+
+> Wake me up on Monday at 10
+Okay, I'll set an alarm: Monday at 10.
+> Make it Monday at 10 to 9
+Shall I set an alarm: Monday at 10 to 9? [Yes/No]
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move the alarm at 7 to the kitchen
+I do nothing. That was not a command, or I cannot do it.
+
+> Weck mich am Freitag um 7 und um 8
+Okay, ich stelle zwei Wecker: Freitag um 7 und Freitag um 8.
+> Verschieb den Wecker um 8 auf 9
+Soll ich einen Wecker stellen: Freitag um 9? [Ja/Nein]
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker auf 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+> Mach das Licht an
+Okay, ich schalte das Innenlicht ein.
+> Um 7
+Ich mache nichts. Das war kein Auftrag, oder ich kann es nicht.
+
+> Weck mich um 7
+Okay, ich stelle einen Wecker: um 7.
+> Nicht um 7, mach 9 draus
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Not at 7, move it to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Not at 7, set it to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Not at 7, make it 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Nein, nicht um 7, mach 9 draus
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Not at 7. At 9.
+Shall I set an alarm: at 9? [Yes/No]
+
+> Weck mich um 8
+Okay, ich stelle einen Wecker: um 8.
+> Weck mich um 8.30
+Okay, ich stelle einen Wecker: um 8.30.
+> Nicht um 8.30
+Entschuldigung. Was soll ich stattdessen machen?
+> Um 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Weck mich um 8 und um 8.30
+Okay, ich stelle zwei Wecker: um 8 und um 8.30.
+> Nicht um 8.30, um 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7.15 and at 7
+Okay, I'll set two alarms: at 7.15 and at 7.
+> Not at 7.15, at 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7 a.m.
+Okay, I'll set an alarm: at 7 a.m.
+> Not at 7 a.m., at 9 a.m.
+Shall I set an alarm: at 9 a.m? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9 a.m.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Trag einen Termin morgen um 10 ein: Zahnarzt
+Okay, ich trage in den Kalender ein: Zahnarzt, morgen um 10.
+> Verschieb den Wecker um 7 auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Nein
+Okay, dann mache ich nichts.
+> Verschieb den Termin auf 11
+Soll ich in den Kalender eintragen: Zahnarzt, morgen um 11? [Ja/Nein]
+> Ja
+Okay, ich trage in den Kalender ein: Zahnarzt, morgen um 11.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Add a meeting tomorrow at 3
+Okay, I'll add to the calendar: meeting, tomorrow at 3.
+> Move the alarm at 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> No
+Okay, then I do nothing.
+> Move the meeting to 4
+Shall I add to the calendar: meeting, tomorrow at 4? [Yes/No]
+> Yes
+Okay, I'll add to the calendar: meeting, tomorrow at 4.
+
+> Wake me up on Friday at 7
+Okay, I'll set an alarm: Friday at 7.
+> Add a meeting on Friday at 3
+Okay, I'll add to the calendar: meeting, Friday at 3.
+> Move it from Friday to Monday
+Shall I add to the calendar: meeting, from Friday to Monday at 3? [Yes/No]
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Volume 7
+Okay, I'll set the volume to 7 percent.
+> Change it from 7 to 9
+I do nothing. That was not a command, or I cannot do it.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move it from 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker um 7 auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Verschieb den Wecker um 8 auf 10
+Soll ich einen Wecker stellen: um 10? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 10.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Navigate
+Where do you want to go?
+> Move the alarm at 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Stell den Wecker um 7 bitte auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker um 7 doch auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Okay, move the alarm at 7 to 9 thanks
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Ich möchte den Wecker um 7 auf 9 verschieben, danke
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7am and at 8am
+Okay, I'll set two alarms: at 7 am and at 8 am.
+> Move the alarm at 7am to 9am
+Shall I set an alarm: at 9 am? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9 am.
+
+> Wake me up at 7am
+Okay, I'll set an alarm: at 7am.
+> Not at 7am, at 9am
+Shall I set an alarm: at 9 am? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9 am.
+
+> Wake me up at 7am and at 8am
+Okay, I'll set two alarms: at 7 am and at 8 am.
+> Move the alarm to 9am
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> The one at 8am
+Shall I set an alarm: at 9 am? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9 am.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker auf 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+> Den zweiten
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move it to 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> I mean the one at 7
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich um 7 und um 8
+Okay, ich stelle zwei Wecker: um 7 und um 8.
+> Verschieb den Wecker auf 9
+Welchen Wecker meinst du? Sag zum Beispiel: „Verschieb den Wecker um 7 auf 9.“
+> Nein, den um 8
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Delete the first one
+Shall I delete the alarm: at 7? [Yes/No]
+> Yes
+Okay, I'll delete the alarm: at 7.
+> Move the alarm to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Cancel both alarms
+Okay, I'll delete all alarms.
+> Move the alarm to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move the alarm at 7 to 9 instead
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Weck mich um 7.30 und um 8
+Okay, ich stelle zwei Wecker: um 7.30 und um 8.
+> Verschieb den Wecker um 7:30 auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Weck mich um 7:30 und um 8
+Okay, ich stelle zwei Wecker: um 7:30 und um 8.
+> Verschieb den Wecker um 7.30 Uhr auf 9
+Soll ich einen Wecker stellen: um 9? [Ja/Nein]
+> Ja
+Okay, ich stelle einen Wecker: um 9.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Move the alarm at 7 to 7
+Sorry. What should I do instead?
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Move the alarm at 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Undo that
+Okay, everything is as it was before.
+> Move the alarm to 10
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> The first one
+Shall I set an alarm: at 10? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 10.
+
+> Wake me up at 7 am and at 7 pm
+Okay, I'll set two alarms: at 7 am and at 7 pm.
+> Not at 7, at 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> The first one
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Not at 6, at 9
+Which alarm do you mean? Say for example: “Move the alarm at 7 to 9.”
+> The one at 8
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> No, 8am
+Shall I set an alarm: 8 am? [Yes/No]
+> Yes
+Okay, I'll set an alarm: 8 am.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> No, at 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Wake me up at 7
+Okay, I'll set an alarm: at 7.
+> Move the alarm at 7 to 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 9.
+
+> Wake me up at 7 and at 8
+Okay, I'll set two alarms: at 7 and at 8.
+> Not the one at 7, at 9
+Shall I set an alarm: at 9? [Yes/No]
+> Yes
+Okay, I'll set an alarm: at 9.
+> Which alarms are set?
+Your alarms: at 8, at 9.

@@ -63,6 +63,26 @@ def talk(dialog, *sentences):
     return [dialog.say(sentence) for sentence in sentences][-1]
 
 
+# --- more than one alarm --------------------------------------------------------------------------------
+
+def test_two_alarms_only_if_the_model_reads_an_alarm():
+    """This code finds the two times, but what the sentence is about is still the model's decision."""
+    alarm = act("set_alarm", when="at 7")
+    for said, first, call, alarms in (("Wake me up at 7 and at 8", "wake me up at 7", alarm, ["at 7", "at 8"]),
+                                      ("Wake me up at 7 and at 8", "wake me up at 7", act("set_volume", value=7), []),
+                                      ("At 7 and at 8", "at 7", alarm, [])):
+        dialog = Dialog(TableModel({first: call}))
+        dialog.say(said)
+        assert dialog.car.alarms == alarms
+
+
+def test_two_times_after_a_calendar_entry_are_no_alarms():
+    dialog = Dialog(TableModel({"add a meeting at 7": act("add_event", what="meeting", when="at 7"),
+                                "wake me up at 8": act("set_alarm", when="at 8")}))
+    talk(dialog, "Add a meeting at 7", "No, at 8 and at 9", "Yes")
+    assert not dialog.car.alarms
+
+
 # --- a question of the car ------------------------------------------------------------------------------
 
 def test_nothing_happens_before_the_yes(dialog):
@@ -233,7 +253,8 @@ def test_a_complaint_is_an_answer(dialog):
     warmer = talk(dialog, "I'm cold", "It's not warm enough")
     assert (warmer["reason"], warmer["car"]["temperature"]["driver"]) == ("said_yes", 22)
     assert talk(dialog, "Change the temperature", "Warm")["car"]["temperature"]["driver"] == 23
-    assert talk(dialog, "Not warm enough", "Not warm enough")["reason"] == "said_yes"                    # this "not" is no no
+    dialog.set_car(reset=True)
+    assert talk(dialog, "Zu laut", "Nicht so laut")["reason"] == "said_yes"     # this "nicht" is no "no"
 
 
 def test_the_same_reply_once_more(dialog):

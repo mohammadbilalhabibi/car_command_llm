@@ -149,6 +149,16 @@ def later(text: str, function: str | None, args: dict) -> str:
     return found[0] if clock or args.get("value") != value else ""
 
 
+def at_clock(text: str) -> str:
+    """The words of a clock time anywhere in the sentence: "Kannst du das Fenster um acht weiter öffnen?". Not "um 20 Prozent"."""
+    for found in re.finditer(_CLOCK, text):
+        if numbers(found[0]) and not re.match(r" (?:percent|prozent|grad|degrees?|levels?|stufen?|"
+                                              r"(?:klein\w* )?(?:bisschen|wenig|stück\w*))\b", text[found.end():]):
+            if not re.search(r" (?:half|halb)$", found[0]):                 # "Set the volume at half"
+                return found[0]
+    return ""
+
+
 def without(said: str, words: str) -> str:
     """The sentence without the words of a time. A condition at the beginning ends where the command starts."""
     pattern = r"[\W_]+".join(map(re.escape, words.split()))

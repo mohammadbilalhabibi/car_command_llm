@@ -12,28 +12,42 @@ from __future__ import annotations
 import re
 from dataclasses import replace
 
-from car_llm.commands import answer_and_command, by_how_much, change_of_mind, complete, find_command, how_much, two_commands
-from car_llm.conversation import NOT_SO_FAR, Conversation, place, understood
+from car_llm.commands import (
+    answer_and_command,
+    by_how_much,
+    change_of_mind,
+    complete,
+    find_command,
+    goes_on,
+    how_much,
+    two_commands,
+)
+from car_llm.conversation import AM_PM, NOT_SO_FAR, OTHER_ONE, Conversation, place, understood
 from car_llm.decision import ACT, ASK, Decision
 from car_llm.entries import (
     ALL,
     FIRST_LAST,
     changed_time,
     day_and_clock,
+    each_time,
     first_or_last,
     impossible,
     is_time,
+    is_times,
     meant,
+    named_alarm,
     other_words,
     time_in,
+    with_date,
 )
 from car_llm.functions import BY_NAME
 from car_llm.overlooked import later, turned
+from car_llm.positions import HALF_OF
 from car_llm.questions import feels
 from car_llm.reader import DIRECTION, SURE, Turn, is_question
 from car_llm.replies import CONFIRM, LOOK_UP, TELLS, as_written, asked
 from car_llm.rules import decide, when
-from car_llm.text import normalise, numbers
+from car_llm.text import FILLER, normalise, numbers
 from car_llm.validator import REFUSE, RUN, Verdict, check
 from car_llm.words import ALL_THE_WAY, HOW_MUCH, STOP, answer_first, short_answer
 
@@ -63,6 +77,7 @@ _AROUND_WORDS = re.compile(r"^(?:(?:nach|to|zu|zum|zur|in|im|an|for|für|the|der
 # "Nein, Papa", "No, to Bonn", "Not Anna, Peter".
 _NO_FIRST = re.compile(r"\W*(?:(?:nein|nee|nö)\b|(?:no|nope)(?:\s*[,.!]|\s+(?=(?:at|on|in|to|the|for|with)\b|\d))|"
                        r"(?:nicht|not)\b[^,.]+[,.])\W*\w", re.IGNORECASE)
+_NO_ALARM = re.compile(r"\W*no (?:alarms?|appointments?|reminders?|entry)\b", re.IGNORECASE)
 # "Or rather to Bonn", "Ich meinte Papa"; and for a time also "Make it 8", "Verschieb ihn auf 8 Uhr".
 _RATHER = re.compile(r"^\W*(?:(?:oder|or|sondern|aber|but|doch|lieber|besser|eher|actually|rather|better|ich meint?e|"
                      r"i meant?)\b\W*)+(?=\w)", re.IGNORECASE)
@@ -73,6 +88,24 @@ _MAKE_IT = re.compile(
     r"(?:(?P<alarm>alarm|wecker)|(?P<event>termin|appointment|meeting|reminder|erinnerung))|"
     rf"(?:make|set|mache?|stelle?|lege?|{_MOVES})\s(?:it|that|this|es|das|ihn|den))\s"
     r"(?:(?:lieber|doch|schon|bitte|to|auf|zu)\s)*", re.IGNORECASE)
+# "Move the alarm at 7 to 9", "Kannst du den Wecker um 7 auf 9 verschieben?", and "Not at 7, at 9".
+_FROM_TO = re.compile(
+    rf"^(?:(?:(?:can|could|would|will) you|(?:can|could|may) i|i want to|i'd like to|(?:kannst|könntest|würdest) du|kann ich|"
+    r"ich (?:möchte|will)|bitte|please|okay|ok|now|jetzt)[\s,]+)*"
+    rf"(?:(?P<verb>{_MOVES}|set|make|stelle?|setze?|lege?|mache?)\s)?(?:(?:bitte|please|doch|mal|mir)\s)*"
+    r"(?:(?:(?:den|the|my|meinen)\s)?(?:wecker|alarm)|(?P<it>it|ihn|den))\s(?:(?:bitte|please|doch|mal|lieber)\s)*(?P<times>.+?)"
+    r"(?:\s(?:verschieben|verlegen|ändern|(?:um)?stellen|legen|setzen))?"
+    r"(?:[\s,]+(?:bitte|please|danke|thanks|thank you|instead|stattdessen))*[\s.!?]*$", re.IGNORECASE)
+# The dot in "7.30" and in "7 a.m." is not the end.
+_NOT_THIS_TIME = re.compile(r"\W*(?:(?:no|nein)\W+)?(?:not|nicht)\s(.+?)"
+                            r"(?:,(?!\d)|\.(?=\s)|\s(?=(?:but|sondern)\b)|\W*$)", re.IGNORECASE)
+_SMALL_WORD = re.compile(r"(?:\s(?:bitte|please|doch|mal|lieber))+$")
+_I_MEAN = re.compile(r"^(?:(?:no|nein|i meant?|ich meine?) )+")
+_SECOND = re.compile(r"(?:(?:the|den|der|das) )?(?:second|zweiten?)")
+_MOVE = {"de": "Verschieb den Wecker", "en": "Move the alarm"}
+_TO = {"de": "auf", "en": "to"}
+_MINUTES = (5, 10, 20, 25)
+_THE_ALARM = re.compile(r"\b(?:den|the) (?:wecker|alarm)\b", re.IGNORECASE)
 _OTHER_TIME = re.compile(r"\b(?:wecker|alarm|weck\w*|wake me)\b.*\b(?:lieber|doch|stattdessen|instead|um)$|"
                          r"\bwecker (?:lieber|doch)\b", re.IGNORECASE)
 _OUT_OF_IT = re.compile(r"^mache?\s(.+)\sdraus$", re.IGNORECASE)         # "Mach 8 draus"
@@ -151,8 +184,14 @@ class Answers(Conversation):
     def yes_or_no_first(self, said: str, question: Turn) -> tuple[bool | None, str]:
         """A yes or a no at the beginning of the sentence, and the rest of it: "Nicht Mama, Papa" is a no and "Papa"."""
         for cut in reversed(list(re.finditer(r"[,.;!?]\s*|\s+(?=(?:und|and|aber|but|sondern)\s)", said))):
+            before, behind = said[:cut.start()], normalise(said[cut.end():], self.language)
+            digits = cut[0] == "," and (before[-1:] + behind[:1]).isdigit() and question.verdict.function in WITH_TIME
+            if is_times(behind) and (not cut[0].strip() or digits):         # "No, at 8 and at 9", "No, 7,15"
+                continue
             if (yes := self.yes_or_no(said[:cut.start()], question)) is not None:
                 return yes, said[cut.end():]
+        if _NO_ALARM.match(said):                                           # "No alarm at 7" is not "No, an alarm at 7"
+            return False, ""
         yes, words = answer_first(normalise(said, self.language))
         for word in words.split():
             said = re.sub(rf"^\W*{re.escape(word)}\W*", "", said, flags=re.IGNORECASE)
@@ -177,18 +216,42 @@ class Answers(Conversation):
 
         Also "Lieber um 8", only a time ("Remind me to buy milk" - "Tomorrow"), and one more: "Wake me up at 7" - "And at 8".
         """
-        if self.entry and self.entry.verdict.function == "set_alarm" and _OTHER_TIME.search(said.rstrip(" .!")):
+        entry, about, said = self.entry, done or self.entry or self.last, AM_PM.sub(" ", said)
+        found, not_this = self.moved(said, done or entry), self.not_this_one(said, done)
+        if about and found:                                                 # "Move the alarm at 7 to 9"
+            done = entry = self.as_alarm(about, found[0])
+            said = f"{_MOVE[self.language]} {_TO[self.language]} {found[1]}"
+        elif not_this:                                                      # "Not at 7, at 9"
+            done, said = not_this
+            entry = done
+        if entry and entry.verdict.function == "set_alarm" and _OTHER_TIME.search(said.rstrip(" .!")):
             other = [turn for turn in self.commands(said, done) if turn.verdict.function == "set_alarm"]
-            return self.in_its_place(other, self.to_change(self.entry), said)
+            one = len(other) == 1 and len(self.each(other[0])) == 1
+            if one and len(self.each(entry)) > 1 and _THE_ALARM.search(said):                            # "Den Wecker auf 9"
+                return self.which(entry, other[0].verdict.args.get("when", ""))
+            return self.in_its_place(other, self.to_change(entry), said)
         moves = _MAKE_IT.match(said)
-        if moves and self.entry and (moves["alarm"] if self.entry.verdict.function == "set_alarm" else moves["event"]):
-            done = self.entry                                               # "Move the alarm to 8"
+        if moves and entry and (moves["alarm"] if entry.verdict.function == "set_alarm" else moves["event"]):
+            done = entry                                                    # "Move the alarm to 8"
+        an_alarm = bool(done) and done.verdict.function == "set_alarm"
+        time = _MAKE_IT.sub("", said) if moves and (an_alarm or moves["alarm"]) else ""
+        no_match = _NOT_THIS_TIME.match(said) if an_alarm and not not_this and len(self.each(done)) > 1 else None
+        if no_match and is_time(normalise(no_match[1], self.language)):     # "Not at 6, at 9"
+            time = self.new_time(_RATHER.sub("", said[no_match.end():].strip()))
+        if about and self.car.alarms and not (found or not_this) and is_time(normalise(time, self.language)):
+            own = [one.verdict.args["when"] for one in self.each(done)] if an_alarm else []
+            left = list(dict.fromkeys(alarm for alarm in self.car.alarms if alarm in own)) or self.car.alarms
+            if len(left) > 1:
+                return self.which(done or about, self.from_to(said)[-1][1] if self.from_to(said) else time)
+            done = done if own == left else self.as_alarm(about, left[0])
         if not done:
             return []
         question, function = self.to_change(done), done.verdict.function
         more = _AND_FIRST.match(said) if function in ("set_alarm", "call_contact") else None
         only_time = function in WITH_TIME and is_time(normalise(self.new_time(said), self.language))
-        if no := bool(_NO_FIRST.match(said)):
+        if no := bool(not_this):
+            pass
+        elif no := bool(_NO_FIRST.match(said)):
             _, said = self.yes_or_no_first(said, question)
             if how_much(said) == "more":                                    # "Make it warmer" - "No, a lot more"
                 return self.commands(said, done)
@@ -198,16 +261,70 @@ class Answers(Conversation):
             return []
         turns, _ = self.new_or_answer(_RATHER.sub("", said, count=1), question, agrees=False)
         turns = [turn for turn in turns if understood(turn) and turn.call != done.call and not self.only_a_reason(turn)]
-        if no and not turns:
+        if (no or found) and not turns:
             return [done.but(REFUSE, "sorry")]
         return turns if more else self.in_its_place(turns, question, said)
+
+    @staticmethod
+    def each(turn: Turn) -> list[Turn]:
+        """"Wake me up at 7 and at 8" is one command, but the car has two alarms then."""
+        alarms = turn.verdict.function in ("set_alarm", "cancel_alarm") and "when" in turn.verdict.args
+        times = each_time(turn.verdict.args["when"], turn.said) if alarms else []
+        return [turn.but(*turn.end, args={"when": time}) for time in times] or [turn]
+
+    def from_to(self, said: str) -> list[tuple[str, str]]:
+        """The old and the new time in "Move the alarm at 7 to quarter to 9", for every "to" that can stand between them."""
+        if not (found := _FROM_TO.match(said)):
+            return []
+        verb, times, cuts = (found["verb"] or "").lower(), found["times"], []
+        for cut in re.finditer(r"\s(to|auf)\s", times, re.IGNORECASE):
+            old, new = normalise(_SMALL_WORD.sub("", times[:cut.start()]), self.language), times[cut.end():]
+            value, first, _ = (numbers(old) or [(0, -1, 0)])[-1]
+            minutes = cut[1].lower() == "to" and (first == 0 or (value in _MINUTES and verb in ("", "set", "make")))
+            if not (minutes or re.match(r"(?:to|auf)\b", old)) and is_time(normalise(new, self.language)):
+                cuts.append((old, new))                                     # but "Make it 10 to 9" is only one time
+        return cuts
+
+    def moved(self, said: str, last: Turn | None) -> tuple[str, str] | None:
+        """The alarm that the driver names, and its new time: "Move the alarm at 7 to 9". "It" can also be the last meeting."""
+        said, sentence = AM_PM.sub(" ", said), _FROM_TO.match(said)
+        if sentence and sentence["it"] and not (last and last.verdict.function == "set_alarm"):
+            return None
+        named = [(named_alarm(old, self.car.alarms), new) for old, new in self.from_to(said)]
+        return next((pair for pair in named if pair[0]), None)
+
+    def as_alarm(self, about: Turn, alarm: str) -> Turn:
+        """An alarm of the car as if the driver had just said it."""
+        said = f"{'Weck mich' if self.language == 'de' else 'Wake me up'} {self.written.get(alarm, alarm)}"
+        turn = about.but(RUN, "ok", function="set_alarm", args={"when": " ".join(alarm.split())})
+        return replace(turn, said=said, text=normalise(said, self.language), instead=None)
+
+    def not_this_one(self, said: str, done: Turn | None) -> tuple[Turn, str] | None:
+        """The alarm in "Not at 7, at 9", and the rest of the sentence. None: the driver names none, or has not just set one."""
+        found = _NOT_THIS_TIME.match(said) if done and done.verdict.function == "set_alarm" else None
+        alarm = named_alarm(normalise(found[1], self.language), self.car.alarms) if found else None
+        return (self.as_alarm(done, alarm), said[found.end():].strip()) if alarm else None
+
+    def which(self, about: Turn, time: str) -> list[Turn]:
+        """The question which alarm the driver means. The car remembers the new time."""
+        self.moving = time
+        return [about.but(REFUSE, "which")]
+
+    def which_alarm(self, said: str) -> str:
+        """"Move the alarm to 9" - "Which alarm do you mean?" - "The one at 7": the whole sentence."""
+        moving, self.moving, text = self.moving, "", _I_MEAN.sub("", normalise(said, self.language))
+        words, rest = (re.sub(r"\b(?:alarm|wecker|ones?|please|bitte)\b", "", part) for part in (text, FIRST_LAST.sub("", text)))
+        listed = first_or_last(self.car.alarms, text) if set(rest.split()) <= FILLER else []
+        listed = self.car.alarms[1:2] if _SECOND.fullmatch(words.strip()) else listed
+        alarm = listed[0] if listed else named_alarm(words, self.car.alarms)
+        return f"{_MOVE[self.language]} {alarm} {_TO[self.language]} {moving}" if moving and alarm else said
 
     @staticmethod
     def in_its_place(turns: list[Turn], question: Turn, said: str) -> list[Turn]:
         """"Wake me up at 7" - "No, at 8": before the car sets the new alarm it deletes the wrong one."""
         same = turns and turns[0].verdict.function == question.verdict.function
         if same and not _ALSO.search(said):
-            return [replace(turns[0], instead=question.instead), *turns[1:]]
+            return [replace(turns[0], instead=turns[0].instead or question.instead), *turns[1:]]
         return turns
 
     @staticmethod
@@ -240,6 +357,8 @@ class Answers(Conversation):
 
     def answers(self, said: str, question: Turn) -> tuple[list[Turn], bool]:
         """What a sentence after a question means; and whether it belongs to the question, or is something new."""
+        if self.moved(said, None) and (turns := self.correction(said, None)):                            # not an answer
+            return turns, False
         first, better = change_of_mind(said)
         if better and self.yes_or_no(first, question) is None:
             if not complete(first):                                         # "Anna, no, Peter"
@@ -268,7 +387,13 @@ class Answers(Conversation):
             return turns, belongs
         if not good:                                                        # "Yes, and make me a coffee"
             return [self.confirmed(question), turns[0].but(REFUSE, "other_part")] if turns else [question], True
-        more = bool(re.match(r"(?:und|and)\b", rest, re.IGNORECASE)) or not (belongs or re.match(r"\W*ok", said, re.IGNORECASE))
+        both = re.match(r"(?:und|and)\b", rest, re.IGNORECASE) or _ALSO.search(rest)
+        if OTHER_ONE.search(rest):                                          # "Shall I open it?" - "Yes, (and) the other one"
+            end = (RUN, "ok") if both else CHANGED
+            turns = [turn.but(*end) if turn.end in ((RUN, "ok"), CHANGED) else turn for turn in turns]
+            if not both:
+                return turns, True
+        more = bool(both) or not (belongs or re.match(r"\W*ok", said, re.IGNORECASE))
         added = more and all(turn.about != question.about for turn in turns)                        # but not "Yes, only a bit"
         return ([self.confirmed(question)] if added else []) + turns, True                          # "Yes, and turn on the radio"
 
@@ -302,6 +427,14 @@ class Answers(Conversation):
         said = self.new_time(said) if asked.function in WITH_TIME else said
         if not (text := normalise(said, self.language)):                    # "No, rather ..."
             return [question], True
+        first = question.said if asked.reason == "missing" else "Weck mich" if self.language == "de" else "Wake me up"
+        alarms = self.several_alarms(joined(first, said)) if asked.function == "set_alarm" and is_times(text) else []
+        for turn in alarms:                                                 # "Wake me up tomorrow at 7" - "No, at 8 and at 9"
+            times = turn.verdict.args["when"]
+            whole = with_date(asked.args.get("when", ""), times)
+            date = as_written(whole.removesuffix(times).strip(), question.said)
+            turn = replace(turn, said=joined(first, f"{date} {said}".strip()))
+            return [turn.but(*(CHANGED if confirm and not agrees else turn.end), args={"when": whole})], True
         filled = self.only_a_number(said, text, question, agrees) or self.only_a_time(said, text, question, agrees)
         if filled := filled or self.one_word(text, question):
             return [self.confirmed(question) if filled.call == question.call else filled], True
@@ -311,6 +444,10 @@ class Answers(Conversation):
         alone = self.commands(said, question)
         if asked.reason == "out_of_range" or not alone:
             return alone, False
+        if confirm and OTHER_ONE.search(said) and alone[0].end == CHANGED:  # "Shall I open it?" - "The other one"
+            return alone, True
+        if asked.reason == "missing" and alone[0].verdict.reason == "missing" and place(asked.function, alone[0].text):
+            return alone, True                                              # "The window" - "The passenger's window" - "Open"
         same = [turn.call == question.call and turn.verdict.reason != "only_now" for turn in alone]
         if any(same):
             return [self.said_again(turn, question) if again else turn for turn, again in zip(alone, same)], True
@@ -353,6 +490,11 @@ class Answers(Conversation):
         """The model reads the first sentence with the answer in it: "Navigiere mich nach München". But "Call Anna" and "Peter"
         are "Call Peter"."""
         (function, args), confirm = question.call, question.verdict.reason in CONFIRM
+        if question.said == self.made[0] and HALF_OF.search(normalise(self.made[1], self.language)):    # "Halve the light?"
+            part = f"{_AND[self.language]} {_AND_FIRST.sub('', said)}"      # "No, the volume"
+            half = self.from_here(goes_on(part, self.made[1].rstrip(" ?")), question)
+            if not half or half.verdict.function != function:
+                return half.but(ASK, "changed") if half and half.verdict.action == RUN else half
         old = next((value for name, value in args.items() if BY_NAME[function].arg(name).kind == "text"), None)
         whole, other = joined(question.said, said), two_commands(f"{question.said} {_AND[self.language]} {said}")[1:]
         agrees = agrees and not _CHOICE.search(question.text)               # "Call Anna or Peter" - "Yes, Peter"
@@ -384,12 +526,14 @@ class Answers(Conversation):
         time = time_in(text, clock=True)
         written = as_written(time, said)
         rest = re.sub(rf"(?:\b{_PREPOSITION.pattern})?{re.escape(written)}", "", said, flags=re.IGNORECASE).strip()
-        changed = self.only_a_time(written, time, question, agrees=False)
+        changed = self.only_a_time(written, time, question, agrees=False) if rest != said else None      # or it would never end
         return self.together(rest, normalise(rest, self.language), changed, agrees=False) if changed else None
 
     def only_a_number(self, said: str, text: str, question: Turn, agrees: bool) -> Turn | None:
         """The answer is just a number, so ordinary code can fill it in: "In the back, please" - "How warm?" - "22"."""
         function, args = question.call
+        if question.said == self.made[0] and by_how_much(text) is not None and function in ("set_volume", "set_cabin_light"):
+            args = {**args, "change": "down"}                               # "Turn it down by half" - "No, by 10"
         found, words = numbers(text), text.split()
         if not BY_NAME[function].arg("value") or len(found) != 1:
             return None

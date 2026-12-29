@@ -97,6 +97,8 @@ class Dialog(Actions):
     def meaning(self, said: str, text: str) -> tuple[list[Turn], list[Reply]] | None:
         """What the sentence means, after the car has done it, and the replies. None: there is no model to ask."""
         done, self.done = self.done, None
+        said = self.which_alarm(said)
+        text = normalise(said, self.language)
         if _STOPS.fullmatch(text):
             said = text = "stop"
         refused = [turn for turn in self.questions if turn.verdict.reason == "out_of_range"]
@@ -113,6 +115,7 @@ class Dialog(Actions):
         if small and how_much(said) == "only":                              # "Leiser" - "Nur etwas"
             talk = ENOUGH
         if done and (talk == NOT_ASKED or (not talk and self.about_it(said, text, done))):
+            done = (self.not_this_one(said, done) or [done])[0]             # "Wake me up at 7 and at 8" - "Not at 7"
             likes = self.yes_or_no(said, self.to_change(done))              # "Turn on the light" - "Good", or "No, not the light"
             talk = SORRY if likes is False else GLAD if likes else talk
         if yes is not None:
@@ -195,7 +198,7 @@ class Dialog(Actions):
     def start(self) -> dict:
         """A new or reloaded page does not show the last question any more, so the car forgets it."""
         with self.lock:
-            self.questions, self.replies = [], []
+            self.questions, self.replies, self.moving = [], [], ""
             return self.state()
 
     def set_car(self, reset: bool = False, speed: object = None, child_lock: object = None) -> dict:
@@ -203,7 +206,8 @@ class Dialog(Actions):
         with self.lock:
             if reset:
                 self.car, self.questions, self.last, self.done, self.entry, self.person = Car(), [], None, None, None, ""
-                self.written, self.steps, self.replies = {}, [], []
+                self.written, self.steps, self.replies, self.other, self.made = {}, [], [], "", ("", "")
+                self.moving = ""
             with suppress(TypeError, ValueError, OverflowError):
                 self.car.speed = max(0, min(200, int(speed)))
             if child_lock is not None:

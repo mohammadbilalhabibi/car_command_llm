@@ -16,7 +16,7 @@ from dataclasses import replace
 from car_llm.answers import DELETES, WITH_TIME, Answers
 from car_llm.car import Car
 from car_llm.decision import ASK
-from car_llm.entries import ALL, first_or_last, meant, names_kind, other_words, singular
+from car_llm.entries import ALL, BOTH, first_or_last, meant, names_kind, other_words, singular
 from car_llm.functions import BY_NAME
 from car_llm.llama import LlamaServer
 from car_llm.questions import ends
@@ -37,7 +37,6 @@ class Actions(Answers):
         self.questions: list[Turn] = []         # what the car wants to know, one after the other
         self.done: Turn | None = None           # what the car has done after the last sentence
         self.steps: list[Car] = []              # the car before every change: "Undo that"
-        self.written: dict[str, str] = {}       # words of the driver as they were written: "münchen" -> "München"
 
     def carried_out(self, turns: list[Turn]) -> list[Turn]:
         """Does everything, one after the other. The car asks one question at a time, and the others wait."""
@@ -76,8 +75,10 @@ class Actions(Answers):
         if function in DELETES:
             name, hit = DELETES[function][0], self.deletes(turn)
             setattr(self.car, name, [entry for entry in getattr(self.car, name) if entry not in hit])
-        else:
-            self.car.apply(function, args)
+        for one in self.each(turn) if function not in DELETES else ():
+            self.car.apply(function, one.verdict.args)
+            if function == "set_alarm":
+                self.written[one.verdict.args["when"]] = as_written(one.verdict.args["when"], turn.said)
         texts = [name for name in args if BY_NAME[function].arg(name).kind == "text"]
         written = {name: as_written(args[name], turn.said) for name in texts}
         self.written.update({args[name]: value for name, value in written.items()})
@@ -149,8 +150,9 @@ class Actions(Answers):
         function, args = turn.call
         name, word = DELETES[function]
         exact = f"{args['what']} ({args['when']})" if {"what", "when"} <= args.keys() else args.get(word)
-        if exact in getattr(self.car, name):
-            return [exact]
+        exact = [exact] if exact in getattr(self.car, name) else [one.verdict.args.get("when") for one in self.each(turn)]
+        if hit := [entry for entry in getattr(self.car, name) if entry in exact]:
+            return hit
         left = getattr(self.after(turn), name)
         return [entry for entry in getattr(self.car, name) if entry not in left]
 
@@ -162,6 +164,8 @@ class Actions(Answers):
         entries = getattr(self.car, name)
         if (what := args.get("what", "")) != singular(what):                # "Delete all meetings"
             hit = self.deletes(turn.but(action, reason, args={**args, "what": singular(what)}))
+        if len(hit) > 2 and BOTH.search(turn.text) and reason != "said_yes":
+            return turn.but(ASK, "several")
         found = hit if len(hit) == 1 else first_or_last(hit or entries, turn.text)
         found = found or meant(entries, hit, " ".join(args.values()), turn.text)
         if len(hit) > 1 and (reason == "said_yes" or (not found and ALL.search(turn.text))):

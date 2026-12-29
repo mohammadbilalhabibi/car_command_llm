@@ -27,10 +27,10 @@ _SHARED = _any("""(?:mach|schalt|stell|dreh|schließ|lösch|pausier|beend|stopp|
                   is are ist sind (?:tell|show)_me (?:sag|zeig)e?_mir
                   (?:what|how|was|wie)(?:'s|_(?:is|are|ist|sind|hoch_ist|wird))""")
 _OTHER = _any("""(?:setz|spiel|ruf|navigier|fahr|bring|führ|trag|füg|weck|erinner|such|find|sag|zeig|erzähl)(?:e|en|t)?
-                 (?:erklär|start|leg|lass|erhöh|senk|reduzier|änder|wiederhol|überspring|wähl|notier|plan)(?:e|en|t)?
+                 (?:erklär|start|leg|lass|erhöh|senk|reduzier|halbier|änder|wiederhol|überspring|wähl|notier|plan)(?:e|en|t)?
                  (?:entfern|heiz|schreib|schick|send|bestell|kauf|hol|koch|park|sing|lach)(?:e|en|t)? lies gib
                  order buy cook play call navigate drive take bring go get give add remind wake mute unmute lock start skip
-                 resume continue raise lower increase decrease reduce warm heat cool show tell read find search look dim
+                 resume continue raise lower increase decrease reduce halve warm heat cool show tell read find search look dim
                  change ring phone dial hang let keep leave clear schedule create book repeat shuffle adjust remove send write
                  check don't do_not""")
 _ASKING = _any("""wie was wann welche[mnrs]? wo wohin wer wen warum gibt hab(?:e|en)? ich wir läuft
